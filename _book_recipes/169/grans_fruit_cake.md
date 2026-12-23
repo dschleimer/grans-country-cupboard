@@ -28,8 +28,8 @@ categories:
 | Orange Peel             |         | Combined 1 lb with Lemon Peel |
 | Candied Cherries        | 1 lb    | |
 | Candied Pineapple       | ½ lb    | |
-| Chopped Pecans          | 1 lb    | |
-| Chopped Walnuts         | 1 lb    | Or use instead of pecans |
+| Chopped Pecans          | 1 lb    | Use pecans or walnuts, not both |
+| Chopped Walnuts         | 1 lb    | Use pecans or walnuts, not both |
 | Figs                    | ½ lb    | |
 | Peeled and Diced Apples | 4       | |
 | Molasses                | 1 Tbsp  | |
