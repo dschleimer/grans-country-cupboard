@@ -78,7 +78,10 @@ while read -r cidr; do
 done < <(echo "$gh_ranges" | jq -r '(.web + .api + .git)[]' | aggregate -q)
 
 # Resolve and add other allowed domains
+# (codeload.github.com serves the Jekyll remote_theme, and isn't always inside
+# the GitHub ranges above)
 for domain in \
+    "codeload.github.com" \
     "registry.npmjs.org" \
     "rubygems.org" \
     "api.anthropic.com" \
