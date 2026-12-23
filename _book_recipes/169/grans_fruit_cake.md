@@ -71,4 +71,3 @@ categories:
 * Currants here are the tiny dried grapes sold near the raisins, not fresh red or black currants -- Claude (AI)
 * The lemon and orange peel are candied peel. Citron is the candied peel of a large, thick-skinned citrus fruit. It is sold with the other candied fruit, mostly around the winter holidays -- Claude (AI)
 * Gran does not say when to add the salt, so it is mixed with the flour here -- Claude (AI)
-* The citron amount reads as 1½ lb, but there is a stray mark across the 1, so ½ lb is possible -- Claude (AI)
