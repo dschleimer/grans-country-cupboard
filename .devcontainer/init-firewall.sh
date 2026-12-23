@@ -86,6 +86,8 @@ for domain in \
     "rubygems.org" \
     "api.anthropic.com" \
     "sentry.io" \
+    "claude.ai" \
+    "platform.claude.com" \
     "statsig.com" \
     "marketplace.visualstudio.com" \
     "vscode.blob.core.windows.net" \
