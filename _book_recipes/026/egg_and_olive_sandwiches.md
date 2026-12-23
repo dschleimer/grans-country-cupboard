@@ -8,6 +8,8 @@ categories:
   - Cold Sandwich
   - Finger Food
   - No Cook
+  - Eggs
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Egg and Olive Sandwiches
@@ -18,7 +20,7 @@ categories:
 | ------------------------------ | -------- | ----- |
 | Eggs                           | 4        | Hard Boiled - Chopped |
 | Chopped Pimento Stuffed Olives | ½ cup    | |
-| Chopped Fine Celery            | ½ cup    | |
+| Finely Chopped Celery          | ½ cup    | |
 | Mayonnaise                     | ¼ cup    | |
 | Chili Sauce                    | 1 Tbsp   | |
 | Dry Mustard                    | ¼ tsp    | |
@@ -36,7 +38,7 @@ categories:
 
 ## Notes From Gran
 
-* Good on a lettuce leaf
+* Good with a lettuce leaf
 
 ## Modern Notes
 

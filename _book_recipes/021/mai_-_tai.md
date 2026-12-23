@@ -27,7 +27,10 @@ categories:
 
 ## Method
 
+1. Squeeze the lime half
+1. Combine lime juice, orgeat, curacao and both rums
 1. Serve in double old-fashion glass on chopped ice
+1. Use stick of sugar cane for stirrer
 1. Float orchid on top
 
 ## Notes From Gran
@@ -36,5 +39,7 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Orgeat is a sweet almond syrup, sold with cocktail mixers. It contains almonds, so check for nut allergies. -- Claude (AI)
+* A shot is usually 1½ oz. A double old-fashioned glass is a short, wide tumbler holding about 12 to 14 oz. -- Claude (AI)
+* Gran gives no mixing instructions, so the first two steps are filled in. -- Claude (AI)
+* Florist orchids may have been treated with pesticides. Use one sold as an edible flower. -- Claude (AI)

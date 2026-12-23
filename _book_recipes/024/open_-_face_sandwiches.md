@@ -9,6 +9,8 @@ categories:
   - Hot Sandwich
   - Finger Food
   - Broiled
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Open-Face Sandwiches
@@ -34,14 +36,14 @@ categories:
 1. Cover with sliced tomatoes
 1. Add Salt and Pepper to taste
 1. Add cheese slice
-1. Add about 3 half-slices of bacon
+1. Add about 3 half-slices of bacon, or more
 1. Put back under broiler - not too close
 1. Brown bacon
 1. Turn bacon pieces over and brown until done
 
 ## Notes From Gran
 
-1. Serve hot
+* Serve hot
 
 ## Modern Notes
 

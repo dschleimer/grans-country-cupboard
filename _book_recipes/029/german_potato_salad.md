@@ -9,6 +9,8 @@ categories:
   - Hot Salad
   - Cold Salad
   - Pan Fried
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # German Potato Salad
@@ -39,6 +41,7 @@ categories:
 1. Slice potatoes
 1. Add salt to taste and plenty of pepper
 1. Finely slice celery and add to potatoes
+1. Add some celery seed
 1. Slice onion very fine and add to potatoes
 1. Add bacon mixture
 
@@ -46,9 +49,6 @@ categories:
 
 * Serve hot or cold
 
-* 
-
 ## Modern Notes
 
-* 
-
+* The eggs are cooked only by the heat of the bacon and vinegar. To be safer, keep the pan over low heat and stir until the mixture thickens and reaches 160°F -- Claude (AI)

@@ -5,9 +5,10 @@ recipe: 030/macaroni_+_cheese_salad
 page_order: 1
 categories:
   - Salad
-  - Cold Salad
+  - Chilled
   - Boiled
   - Pasta
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Macaroni + Cheese Salad
@@ -30,6 +31,7 @@ categories:
 | Vinegar                | 2 tsp    | Sweet Pickle Juice |
 
 ## Method
+
 1. Cook macaroni as directed on box
 1. Shred cheese if in block
 1. Chop peppers and celery

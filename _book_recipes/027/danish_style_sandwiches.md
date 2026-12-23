@@ -16,7 +16,7 @@ categories:
 ## Method
 
 1. Select Bread
-1. Sliced thin if not already sliced
+1. Slice thin if not already sliced
 1. Trim crusts 
 1. Cut into a variety of small shapes
 1. Spread with softened butter or margarine
@@ -45,7 +45,9 @@ categories:
 
 ## Notes From Gran
 
+*
+
 ## Modern Notes
 
 * It's unclear if thin slice is meant to apply to the roast beef or Roquefort Cheese in the second toppings list.  The original is missing a comma and I could see it as either.  I assumed deli meat would always be sliced thin, whereas Cheese might not be able applied it to the cheese. --David S
-
+* Liederkranz is a soft, strong-smelling American cheese similar to Limburger. It is hard to find now; Limburger is the closest substitute -- Claude (AI)

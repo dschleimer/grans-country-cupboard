@@ -31,7 +31,7 @@ categories:
 
 ## Notes From Gran
 
-* 
+* Will not cloud
 
 ## Modern Notes
 

@@ -11,6 +11,8 @@ categories:
   - Spicy
   - Finger Food
   - Broiled
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Devilburgers
@@ -23,12 +25,13 @@ categories:
 | Finely Chopped Onion  | ½ cup    | |
 | Chili Sauce           | ¼ cup    | |
 | Horseradish           | 2 tsp    | |
-| Worcestershire Sauce  | 1 tsp    | |
+| Worcestershire Sauce  | 1 Tbsp   | |
 | Salt                  | 1¼ tsp   | |
 | Pepper                | To Taste | |
 | Accent                | ¼ tsp    | This is MSG, sold as [Ac'cent](https://accentflavor.com/) today |
 | Prepared Mustard      | 2 tsp    | |
 | French Bread          | 1 loaf   | |
+| Butter                |          | For spreading on the bread |
 
 ## Method
 
@@ -46,5 +49,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Ground beef should reach 160°F in the middle. Check with an instant-read thermometer, since broilers vary a lot -- Claude (AI)

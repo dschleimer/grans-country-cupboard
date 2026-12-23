@@ -5,9 +5,9 @@ recipe: 029/grans_potato_salad
 page_order: 2
 categories:
   - Salad
-  - Cold Salad
   - Chilled
   - Boiled
+  - Side Dish
   - Human Transcribed
 ---
 # Gran's Potato Salad
@@ -23,9 +23,9 @@ categories:
 | Cayenne               | dash       | |
 | Water                 | 2 Tbsp     | |
 | Vinegar               | 2 Tbsp     | |
-| Mayonnaise            | 6 Tbsp     | |
+| Mayonnaise            | 6 Tbsp     | Plus more as needed for the right consistency |
 | Eggs                  | 3          | Hard Boiled - sliced |
-| Finely Chopped Celery                | 1 cup      |  |
+| Finely Chopped Celery | 1 cup      | |
 | Minced Parsley        | ⅛ cup      | |
 | Sliced Pimento Olives | 12         | |
 | Prepared Mustard      | 1 tsp      | |
@@ -36,7 +36,7 @@ categories:
 1. Cook Potatoes
 1. Peel and slice
 1. Mince onion, add to potatoes
-1. Add salt and pepper to taste
+1. Add salt and pepper to taste, and a dash of cayenne
 1. Set aside
 1. Blend Water, Vinegar, and Mayonnaise
 1. Toss with potatoes and chill

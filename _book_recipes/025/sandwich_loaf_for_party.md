@@ -10,6 +10,8 @@ categories:
   - Finger Food
   - Chilled
   - No Cook
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Sandwich Loaf for Party
@@ -26,8 +28,9 @@ categories:
 | Pimento-Nut Filling |        | |
 | Curried Egg Filling |        | |
 | Deviled Ham Filling |        | |
-| Marinated mushrooms |        | Optional - for garnish - sliced |
-| Cucumber            |        | Optional - for garnish - crisp green cucumber wheels |
+| Marinated Mushrooms |        | Optional - for garnish - sliced |
+| Crisp Greens        |        | Optional - for garnish |
+| Cucumber            |        | Optional - for garnish - cut into wheels |
 | Other Garnish       |        | Your choice of garnish |
 
 #### Pimento-Nut Filling
@@ -55,7 +58,7 @@ categories:
 
 | Ingredient  | Amount   | Notes |
 | ----------- | -------- | ----- |
-| Deviled Ham | 1 can    | Recipe calls 4.5 oz but it appears to be sold in 4.25 oz cans |
+| Deviled Ham | 1 can    | Recipe calls for 4.5 oz but it appears to be sold in 4.25 oz cans |
 | Mustard     | To Taste | |
 | Pepper      | Dash     | |
 | Mayonnaise  |          | To Moisten |
@@ -70,7 +73,7 @@ categories:
 1. Trim crusts off bread
 1. Slice loaf lengthwise into 4 layers
 1. Spread each layer with butter
-1. spread bottom layer with Pimento-Nut filling
+1. Spread bottom layer with Pimento-Nut filling
 1. Top with second layer of bread
 1. Spread Curried Egg filling on second layer of bread
 1. Arrange row of stuffed olives down center of second layer
@@ -79,13 +82,14 @@ categories:
 1. Top with remaining layer of bread, butter-side down
 1. Wrap firmly in foil and chill
 1. Unwrap
-1. spread with cream cheese, moistened with Mayonnaise
+1. Spread with cream cheese, moistened with Mayonnaise
 1. Chill until ready to serve
-1. Unwrap
-1. Garnish
+1. Garnish with sliced marinated mushrooms, crisp greens, cucumber wheels, or other garnishes
 1. Cut with sharp knife
 
 ## Notes From Gran
+
+*
 
 ## Modern Notes
 

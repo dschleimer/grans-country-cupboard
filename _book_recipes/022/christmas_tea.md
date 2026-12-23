@@ -16,15 +16,15 @@ categories:
 
 ## Ingredients
 
-| Ingredient           | Amount | Notes |
-| -------------------- | ------ | ----- |
-| Instant Lemonade Mix | ½ cup  | |
-| Instant Orange Mix   | 2½ cup | |
-| Instant Tea          | 1 cup  | |
-| Sugar                | 1½ cup | |
-| Cloves               | 1 tsp  | |
-| Allspice             | 1 tsp  | |
-| Cinnamon             | 2 tsp  | |
+| Ingredient           | Amount  | Notes |
+| -------------------- | ------- | ----- |
+| Instant Lemonade Mix | ½ cup   | |
+| Instant Orange Mix   | 2½ cups | |
+| Instant Tea          | 1 cup   | |
+| Sugar                | 1½ cups | |
+| Cloves               | 1 tsp   | |
+| Allspice             | 1 tsp   | |
+| Cinnamon             | 2 tsp   | |
 
 ## Method
 
@@ -38,5 +38,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Use ground spices. "Instant orange mix" is a powdered orange drink mix such as Tang. -- Claude (AI)
+* A coffee scoop is usually 2 Tbsp. -- Claude (AI)

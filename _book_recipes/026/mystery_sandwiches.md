@@ -9,6 +9,8 @@ categories:
   - Finger Food
   - No Cook
   - Chilled
+  - Eggs
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Mystery Sandwiches
@@ -29,7 +31,7 @@ categories:
 
 1. Hard boil eggs and allow to cool
 1. Combine all ingredients except for Mayonnaise
-1. Grind finely
+1. Grind finely and mix thoroughly
 1. Add enough Mayonnaise to make it spreadable
 1. Refrigerate a couple hours to blend flavors
 
@@ -39,5 +41,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Grind" means to put everything through a hand-cranked food grinder. Pulsing in a food processor does the same job -- Claude (AI)
