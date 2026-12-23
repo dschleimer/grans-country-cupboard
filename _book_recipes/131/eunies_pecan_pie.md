@@ -16,10 +16,10 @@ categories:
 
 | Ingredient              | Amount | Notes |
 | ----------------------- | ------ | ----- |
-| Dark Karo               | 1 Cup  | |
+| Dark Karo               | 1 Cup  | See modern notes |
 | Beaten Eggs             | 3      | |
-| Vanilla                 | ½ tsp  | |
-| Salt                    | ½ tsp  | |
+| Vanilla                 | 1 tsp  | |
+| Salt                    | ⅛ tsp  | |
 | Melted Butter           | 1 Tbsp | |
 | Sugar                   | ½ Cup  | |
 | Coarsely Chopped Pecans | 1 Cup  | |
@@ -27,6 +27,7 @@ categories:
 
 ## Method
 
+1. Preheat oven to 450 °F
 1. Combine Karo syrup, beaten eggs, vanilla, salt, melted butter, and sugar
 1. Stir in coarsely chopped pecans
 1. Pour into an unbaked pie shell
@@ -40,5 +41,6 @@ categories:
 ## Modern Notes
 
 * Karo is a brand of corn syrup — the dark label variety has a deeper, more molasses-like flavor than the light version -- Claude (AI)
+* The original recipe calls for "blue label Karo".  Googling suggests that the Karo variety with a blue label has a subtitle of Dark Corn Syrup under the brand name.  --David S
 * Starting at a higher temperature sets the crust quickly, then the lower temperature gently cooks the filling through -- Claude (AI)
 
