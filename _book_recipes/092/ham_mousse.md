@@ -17,21 +17,21 @@ categories:
 
 ## Ingredients
 
-| Ingredient         | Amount     | Notes |
-| ------------------ | ---------- | ----- |
-| Unflavored Gelatin | 1 envelope | |
-| Water              | ½ + ¼ cup  | |
-| Sour Cream         | 1 cup      | |
-| Mayonnaise         | ½ cup      | Extra for serving |
-| Cream Cheese       | 3 oz       | Original recipe called for  a "small" package, which was 3 oz |
-| Vinegar            | 2 Tbsp     | |
-| Salt               |            | |
-| Pepper             |            | |
-| Horseradish        | 2 Tbsp     | |
-| Ground Ham         | 1½ cups    | |
-| Chopped Celery     | 1 cup      | |
-| Chopped Parsley    | ¼ cup      | |
-| Onion Chopped Fine | 1 Tbsp     | |
+| Ingredient           | Amount     | Notes |
+| -------------------- | ---------- | ----- |
+| Unflavored Gelatin   | 1 envelope | |
+| Water                | ½ + ¼ cup  | |
+| Sour Cream           | 1 cup      | |
+| Mayonnaise           | ½ cup      | Extra for serving |
+| Cream Cheese         | 3 oz       | Original recipe called for a "small" package, which was 3 oz |
+| Vinegar              | 2 Tbsp     | |
+| Salt                 |            | |
+| Pepper               |            | |
+| Horseradish          | 2 Tbsp     | |
+| Ground Ham           | 1½ cups    | |
+| Chopped Celery       | 1 cup      | |
+| Chopped Parsley      | ¼ cup      | |
+| Finely Chopped Onion | 1 Tbsp     | |
 
 ## Method
 
@@ -45,8 +45,7 @@ categories:
 1. When it is lightly congealed, whip until fluffy
 1. Fold in ham, celery, parsley, and onion
 1. Pour into loaf mold
-1. Congeal until firm
-
+1. Congeal (chill in the refrigerator) until firm
 
 ## Notes From Gran
 

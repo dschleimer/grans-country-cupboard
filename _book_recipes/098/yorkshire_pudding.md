@@ -8,7 +8,7 @@ categories:
   - Baked
   - Savory
   - Roast
-  - Side
+  - Side Dish
   - Bread
   - Human Transcribed
 ---
@@ -22,8 +22,8 @@ categories:
 | Flour                | 1 cup  | |
 | Milk                 | 1 cup  | |
 | Salt                 | pinch  | |
-| Baking powder        | pinch  | |
-| Beef Roast drippings |        | |
+| Baking Powder        | pinch  | |
+| Beef Roast Drippings |        | |
 
 ## Method
 

@@ -10,6 +10,7 @@ categories:
   - Beef
   - Vegetables
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Connie's Chuck Roast
@@ -21,6 +22,7 @@ categories:
 | Boneless Chuck Roast   | 4 lb   | |
 | Cream of Mushroom Soup | 1 can  | |
 | Golden Mushroom Soup   | 1 can  | |
+| Water                  | 2 cans | Measured in the soup cans; more if needed |
 | Onion Soup Mix         | 1      | Lipton's brand |
 | Seasoned Salt          |        | Lawry's Brand |
 | Pepper                 |        | |
@@ -48,5 +50,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Stew vegetables" are ready-cut mixed vegetables for stew, typically potatoes, carrots, onions, and celery. Gran doesn't give the size of the bags -- Claude (AI)

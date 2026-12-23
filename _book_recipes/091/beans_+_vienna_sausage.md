@@ -18,10 +18,10 @@ categories:
 | Ingredient                   | Amount         | Notes |
 | ---------------------------- | -------------- | ----- |
 | Green beans                  | 16 oz          | Cut - Canned - Drained |
-| Kidney Beans                 | 16 oz          | Cut - Canned - Drained |
-| Butter Beans                 | 16 oz          | Cut - Canned - Drained |
-| Pork + Beans in Tomato Sauce | 16 oz          | Cut - Canned - Drained |
-| Horseradish             | 2 Tbsp         | |
+| Kidney Beans                 | 16 oz          | Canned - Drained |
+| Butter Beans                 | 16 oz          | Canned - Drained |
+| Pork + Beans in Tomato Sauce | 16 oz          | Canned - Not drained |
+| Horseradish                  | 2 Tbsp         | |
 | Salt                         | 1 tsp          | |
 | Pepper                       | ¼ tsp          | |
 | Vienna Sausage               | 10 oz (2 cans) | |
@@ -30,8 +30,9 @@ categories:
 ## Method
 
 1. Preheat oven to 350 °F
-1. Uncan and drain the beans
-1. Arrange beans in a 10 x 6 (inches) pan
+1. Uncan and drain the green beans, kidney beans, and butter beans
+1. Combine them with the undrained pork + beans, horseradish, salt, and pepper
+1. Arrange bean mixture in a 10 x 6 (inches) pan
 1. Uncan sausage
 1. Cut each sausage in half, lengthwise
 1. Place sausages cut side down on top of beans
@@ -44,5 +45,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Cans of beans that used to hold 16 oz now hold about 14.5 to 15.5 oz. One can of each is fine. -- Claude (AI)
+* Gran does not say when to add the horseradish, salt, and pepper. Mixing them into the beans is the natural reading. -- Claude (AI)

@@ -20,6 +20,7 @@ categories:
 | Stew Beef              | 1½ lbs | |
 | Stew Vegetables        | 2 bags | |
 | Cream of Mushroom Soup | 1 can  | |
+| Water                  | ½ can  | Measured in the soup can; more if needed |
 | Salt                   |        | |
 | Pepper                 |        | |
 | Worcestershire Sauce   | Dash   | |
@@ -41,5 +42,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Stew vegetables" are ready-cut mixed vegetables for stew, typically potatoes, carrots, onions, and celery. Gran doesn't give the size of the bags -- Claude (AI)

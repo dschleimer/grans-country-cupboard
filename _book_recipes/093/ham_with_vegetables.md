@@ -19,15 +19,15 @@ categories:
 | Ingredient     | Amount                      | Notes |
 | -------------- | --------------------------- | ----- |
 | Butter         | ¼ cup                       | |
-| Mushrooms      | 12 oz fresh or 8oz can      | |
+| Mushrooms      | 12 oz fresh or 8 oz can     | |
 | Flour          | 1 Tbsp                      | |
 | Sherry         | 1 Tbsp                      | |
 | Sour Cream     | 1 cup                       | |
 | Chopped Onions | 2 Tbsp                      | Use onions or Chives |
 | Chopped Chives | 2 Tbsp                      | Use onions or Chives |
 | Ham            | 2 cups                      | Cooked and cubed |
-| Peas           | 2 cups peas + carrots total | |
-| Carrots        | 2 cups peas + carrots total | |
+| Peas           | 2 cups peas + carrots total | Cooked |
+| Carrots        | 2 cups peas + carrots total | Cooked |
 
 ## Method
 
@@ -47,5 +47,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Keep the heat low once the sour cream is in; it can curdle if the sauce boils -- Claude (AI)

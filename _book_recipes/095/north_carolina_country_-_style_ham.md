@@ -8,6 +8,10 @@ categories:
   - Boiled
   - Baked
   - Roast
+  - Main
+  - Pork
+  - Meat
+  - Overnight Recipe
   - Human Transcribed
 ---
 # North Carolina Country-Style Ham
@@ -47,5 +51,6 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A country-style ham is dry-cured with salt, and often smoked and aged, so it is much saltier and drier than an ordinary supermarket ham. The long soak draws out some of the salt -- Claude (AI)
+* Soak the ham in the refrigerator rather than at room temperature -- Claude (AI)
+* The cooking water will be salty, so taste before adding any salt to vegetables or soup made with it -- Claude (AI)

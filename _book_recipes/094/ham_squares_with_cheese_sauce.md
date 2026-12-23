@@ -46,5 +46,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Processed cheese spread is a soft, pourable-when-warm cheese product sold in jars, such as Cheez Whiz -- Claude (AI)

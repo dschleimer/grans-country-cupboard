@@ -24,12 +24,13 @@ categories:
 | Dry Red Wine     | 1½ cup | |
 | Butter           | ¼ lb   | |
 | Minced Parsley   | 2 tsp  | |
-| Salt             | 1½ tsp  | |
+| Salt             | 1½ tsp | |
 | Black Pepper     | ¼ tsp  | Fresh Ground |
 
 ## Method
 
 #### Beef
+
 1. Preheat oven to 400 °F
 1. Trim the beef
 1. Roast 35 minutes or desired rareness

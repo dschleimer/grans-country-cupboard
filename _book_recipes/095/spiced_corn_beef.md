@@ -5,12 +5,12 @@ recipe: 095/spiced_corn_beef
 page_order: 2
 categories:
   - Stovetop
-  - Roast
   - Brisket
   - Beef
   - Boiled
   - Overnight Recipe
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Spiced Corn Beef
@@ -51,5 +51,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The simmering time is written over a correction in the original; 4 hours is the best reading. Go by whether the meat is tender -- Claude (AI)

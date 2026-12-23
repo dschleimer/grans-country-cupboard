@@ -11,6 +11,7 @@ categories:
   - Goulash
   - Beef
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Hungarian Goulash
@@ -26,7 +27,7 @@ categories:
 | Salt                |        | |
 | Pepper              |        | |
 | Cut Up Green Pepper | 1      | |
-| Onion               | 1 med  | |
+| Onion               | 1 med  | Cut up |
 | Creamettes          | 1 pkg  | This is a brand of pasta - Use Creamettes or Macaroni, not both |
 | Macaroni            | ½ pkg  | Use Creamettes or Macaroni, not both |
 | Parmesan Cheese     |        | |
@@ -38,7 +39,7 @@ categories:
 1. Cook pasta until tender
 1. Mix all ingredients in baking pan
 1. Bake until light brown
-1. Reduce to 275 °F
+1. Reduce to 225 °F
 1. Bake 3 hours uncovered, without stirring
 1. Add more water to keep it moist
 
@@ -48,5 +49,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give sizes for the cans or the pasta packages -- Claude (AI)

@@ -17,19 +17,19 @@ categories:
 
 ## Ingredients
 
-| Ingredient                | Amount  | Notes |
-| ------------------------- | ------- | ----- |
-| Mayonnaise                | ½ cup   | |
-| Flour                     | ¼ cup   | |
-| Salt                      | ½ tsp   | |
-| Pepper                    |         | |
-| Milk                      | 2 cups  | |
+| Ingredient            | Amount  | Notes |
+| --------------------- | ------- | ----- |
+| Mayonnaise            | ½ cup   | |
+| Flour                 | ¼ cup   | |
+| Salt                  | ½ tsp   | |
+| Pepper                | Dash    | |
+| Milk                  | 2 cups  | |
 | Cubed American Cheese | ¼ lb    | |
-| Chopped Shallot           | ¼ cup   | |
-| Diced Pimento             | ¼ cup   | |
-| Cooked Ham                | 1½ cups | Cubed |
-| Eggs                      | 4       | Hard boiled |
-| English Muffins           |         | Toasted - for serving |
+| Chopped Shallot       | ¼ cup   | |
+| Diced Pimento         | ¼ cup   | |
+| Cooked Ham            | 1½ cups | Cubed |
+| Eggs                  | 4       | Hard boiled |
+| English Muffins       |         | Toasted - for serving |
 
 ## Method
 
@@ -45,7 +45,7 @@ categories:
 1. Heat until cheese melts
 1. Add ham and eggs
 1. Heat
-1. Toast english muffins, and serve Ham and Cheese on muffins
+1. Toast English muffins, and serve Ham and Cheese on muffins
 
 ## Notes From Gran
 

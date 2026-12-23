@@ -24,6 +24,7 @@ categories:
 | Sliced Mushrooms    | ½ lb     | Fresh or Canned |
 | Light Cream         | 1½ cups  | |
 | Flour               | 1½ Tbsp  | |
+| Water               | a little | |
 | Cooked Ham          | 1 cup    | Diced |
 | Diced Pimento       | 1        | |
 | Egg                 | 1 yolk   | Slightly beaten |
@@ -56,5 +57,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Kettle" here means a large cooking pot, not a tea kettle -- Claude (AI)

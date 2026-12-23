@@ -9,6 +9,7 @@ categories:
   - Beef
   - Marinade
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Teriyaki
@@ -38,5 +39,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Marinade that has held raw beef should be boiled before it is brushed on cooked meat; or set some aside for basting before adding the beef -- Claude (AI)
+* If using bamboo skewers, soak them in water for about 30 minutes first so they don't burn -- Claude (AI)

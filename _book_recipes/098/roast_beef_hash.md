@@ -8,7 +8,7 @@ categories:
   - Leftovers
   - Beef
   - Main
-  - Fried
+  - Pan Fried
   - Stovetop
   - Meat
   - Human Transcribed
@@ -40,5 +40,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't mention any fat for frying; use a little oil, butter, or beef drippings if the pan is dry -- Claude (AI)
+* The potatoes go in raw, so fry slowly enough that they cook through before the outside gets too dark -- Claude (AI)

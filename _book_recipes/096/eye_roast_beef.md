@@ -18,7 +18,7 @@ categories:
 
 | Ingredient     | Amount | Notes |
 | -------------- | ------ | ----- |
-| Rib Eye Roast  |        | |
+| Eye Roast      |        | |
 | Onion Soup Mix |        | Lipton's Brand |
 
 ## Method
@@ -36,5 +36,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran wrote only "eye roast". This most likely means eye of round, a lean, inexpensive cut that suits being wrapped in foil and sliced thin, rather than the more expensive rib eye -- Claude (AI)
+* An hour per pound at this temperature will cook the meat well done -- Claude (AI)

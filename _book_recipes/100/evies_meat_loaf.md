@@ -9,6 +9,10 @@ categories:
   - Baked
   - Stovetop
   - Casserole
+  - Beef
+  - Veal
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Evie's Meat Loaf
@@ -19,7 +23,7 @@ categories:
 | ----------------- | ------- | ----- |
 | Ground Beef       | 2 lb    | |
 | Ground Veal       | 1 lb    | |
-| Ground Pork       | 1lb     | |
+| Ground Pork       | 1 lb    | |
 | Catsup            | little  | |
 | Eggs              | 2       | |
 | Parsley           |         | |
@@ -30,13 +34,14 @@ categories:
 | Celery            | 2 ribs  | |
 | Butter            | ⅛ lb    | |
 | Croutons          | 2 cups  | |
-| Gravy             |         | Recipe calls for France's American Mushroom Gravy |
+| Boiling Water     |         | Enough to mix filling |
+| Gravy             |         | Recipe calls for Franco-American mushroom gravy |
 
 ## Method
 
 1. Preheat oven to 450 °F
 1. Mix together the ground meat
-1. Add eggs, salt, pepper, and Italian Seasoning
+1. Add a little catsup, eggs, parsley, salt, pepper, and Italian Seasoning
 1. Cook onion and celery in butter
 1. Boil some water
 1. Add Croutons to celery and onions
@@ -53,5 +58,6 @@ categories:
 
 ## Modern Notes
 
-* The recipe first says "Spread meat with" followed by the talking about cooking the onions and celery.  It then says to "push meat over filling".  Based on the heating instructions apparently being set up to sear the meat, I assumed it would need to be on the outside when cooking so you should layer the vegetables/croutons and the meat in the baking dish, with the meat on top.  Please let me know how this works, or doesn't --David S
-
+* The recipe first says "Spread meat with" followed by talking about cooking the onions and celery.  It then says to "push meat over filling".  Based on the heating instructions apparently being set up to sear the meat, I assumed it would need to be on the outside when cooking so you should layer the vegetables/croutons and the meat in the baking dish, with the meat on top.  Please let me know how this works, or doesn't --David S
+* Franco-American was a brand of canned foods, including gravies. Any canned or homemade mushroom gravy will do -- Claude (AI)
+* Ground beef, veal, and pork should reach 160 °F in the center -- Claude (AI)

@@ -4,12 +4,13 @@ page: "096"
 recipe: 096/oven_beef_stew
 page_order: 2
 categories:
-  - Fried
+  - Pan Fried
   - Baked
   - Stew
   - Beef
   - Vegetables
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Oven Beef Stew
@@ -28,7 +29,7 @@ categories:
 | Chopped Onion | 1½ cups | |
 | Basil         | ½ tsp   | |
 | Potatoes      | 6       | pared, quartered |
-| Carrots       | 6       | pared |
+| Carrots       | 6       | pared, cut in pieces |
 | Red Wine      | ½ cup   | Dry Wine - May substitute with water |
 
 ## Method
@@ -45,8 +46,8 @@ categories:
 1. Cover
 1. Bake for 2 hours
 1. While baking:
- * pare and quarter potatoes
- * pare and cut up carrots
+   * pare (peel) and quarter potatoes
+   * pare (peel) and cut up carrots
 1. At the end of the first two hours, add the potatoes and carrots
 1. Add red wine or water, to make enough juice
 1. Cover and bake 1 additional hour or until tender

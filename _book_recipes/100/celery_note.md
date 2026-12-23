@@ -17,9 +17,8 @@ categories:
 ## Method
 
 ## Notes From Gran
-One piece of celery is a rib. A bunch of celery is a stalk. A rib and a stalk are frequently mis-used.
 
-* 
+* One piece of celery is a rib. A bunch of celery is a stalk. A rib and a stalk are frequently mis-used.
 
 ## Modern Notes
 

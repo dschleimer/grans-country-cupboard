@@ -9,6 +9,8 @@ categories:
   - Ham
   - Croquettes
   - Finger Food
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Ham Croquettes
@@ -48,5 +50,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran gives no recipe for the thick cream sauce. A typical one is 3 Tbsp butter and 3 Tbsp flour cooked together for a minute, then 1 cup milk stirred in and simmered until thick. Let it cool before mixing. -- Claude (AI)

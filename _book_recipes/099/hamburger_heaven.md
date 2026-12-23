@@ -17,18 +17,18 @@ categories:
 
 ## Ingredients
 
-| Ingredient        | Amount  | Notes |
-| ----------------- | ------- | ----- |
-| Ground Beef       | 1 lb    | |
-| Chopped Onion     | 2 large | |
-| Butter            | 2 Tbsp  | |
-| Tomatoes          | #2 can  | Approximately 2½ cups or 20 ounces |
-| Chopped Celery    | ½ cup   | |
-| Salt              | 1½ tsp  | |
-| Pepper            | ¼ tsp   | |
-| Basil             | Pinch   | |
-| Broad Egg Noodles | handful | |
-| Mushroom soup     | 1 can   | Optional |
+| Ingredient        | Amount   | Notes |
+| ----------------- | -------- | ----- |
+| Ground Beef       | 1 lb     | |
+| Chopped Onion     | 2 large  | |
+| Butter            | 2 Tbsp   | |
+| Tomatoes          | 1 #2 can | Approximately 2½ cups or 20 ounces |
+| Chopped Celery    | ½ cup    | |
+| Salt              | 1½ tsp   | |
+| Pepper            | ¼ tsp    | |
+| Basil             | Pinch    | |
+| Broad Egg Noodles | handful  | |
+| Mushroom Soup     | 1 can    | Optional |
 
 ## Method
 
@@ -47,6 +47,6 @@ categories:
 * 
 
 ## Modern Notes
-I added two minced garlic cloves with the celery, and used a can of fire-roasted tomatoes. With a side of toasted sourdough bread, it made a hearty meal-in-one.
-* 
+
+* I added two minced garlic cloves with the celery, and used a can of fire-roasted tomatoes. With a side of toasted sourdough bread, it made a hearty meal-in-one.
 

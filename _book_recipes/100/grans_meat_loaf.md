@@ -8,6 +8,8 @@ categories:
   - Main
   - Baked
   - Casserole
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Gran's Meat Loaf
@@ -37,6 +39,7 @@ categories:
 1. Cut up onions
 1. Mix together all ingredients, except Catsup and butter
 1. Place into buttered Casserole
+1. Pat down firmly
 1. Pour Catsup over top
 1. Bake for 1 hour
 
