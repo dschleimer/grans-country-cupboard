@@ -9,6 +9,8 @@ categories:
   - Soup
   - Beans
   - Boiled
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Lentil Soup
@@ -32,17 +34,16 @@ categories:
 ## Method
 
 1. Cook lentils and bacon in water about 2 hours
-1. Cut carrots, potatoes, onions, and celery ribs in pieces
+1. Cut carrots, potatoes, onions, and celery ribs in small pieces
 1. Optionally cut up frankfurters
-1. Add all vegetables and optional beef frankfurters
+1. Add all vegetables, garlic, and optional beef frankfurters
 1. Cook until vegetables are soft
 1. Add salt and pepper to taste
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give the size of the box; dried lentils are commonly sold in 1 lb packages today -- Claude (AI)

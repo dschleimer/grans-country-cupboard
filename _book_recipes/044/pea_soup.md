@@ -51,5 +51,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give an amount for the parsley -- Claude (AI)
+* Take out the bay leaves along with the bones, before pureeing -- Claude (AI)

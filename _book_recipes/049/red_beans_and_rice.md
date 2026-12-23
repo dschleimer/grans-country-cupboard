@@ -29,16 +29,16 @@ categories:
 | Bay Leaves           | 2            | Remove Before Serving |
 | Dried Parsley        | ½ tsp        | |
 | Tabasco Sauce        | Shake        | |
-| Maggis               | Shake        | Probably this [seasoning sauce](https://en.wikipedia.org/wiki/Maggi) |
+| Maggi                | Shake        | Probably this [seasoning sauce](https://en.wikipedia.org/wiki/Maggi) |
 | Seasoned Salt        | Shake        | |
 | Seasoned Pepper      | Shake        | |
 | Salt                 | To Taste     | |
-| Rice                 |              | At serving time
+| Rice                 |              | At serving time |
 
 ## Method
 
 1. Wash beans well
-1. Boil beans 2 minutes with lid on
+1. Cover beans with water and boil 2 minutes with lid on
 1. Let beans sit for 1 hour
 1. Keep all the water
 1. Add Salt Pork, Stewed Tomatoes, and Worcestershire Sauce
@@ -48,6 +48,7 @@ categories:
 1. Add salt to taste
 1. Turn off heat and let cool for 2 hours before serving
 1. Cook rice by directions on box
+1. Remove bay leaves and serve beans with rice
 
 ## Notes From Gran
 
@@ -55,5 +56,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give a size for the box of beans. Dried beans are usually sold in 1 lb packages -- Claude (AI)
+* Undercooked red kidney beans contain a natural toxin that can make you sick, and a slow simmer may not destroy it. Boil the beans hard for at least 10 minutes before turning the heat down to simmer -- Claude (AI)

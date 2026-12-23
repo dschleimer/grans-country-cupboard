@@ -8,6 +8,8 @@ categories:
   - Soup
   - Double Boiler
   - Boiled
+  - Chicken
+  - Poultry
   - Human Transcribed
 ---
 # Savoy Alp Soup
@@ -29,10 +31,11 @@ categories:
 | Pepper       | to taste | |
 | Heavy Cream  | ¾ cup    | |
 | Carrots      | 1        | |
-| Leeks        | 1        | |
+| Leeks        | 1        | White part only |
 | Mushrooms    | 5        | |
 
 ## Method
+
 1. Cut up onion as preferred
 1. Combine 2 qts water, hen, and onion to pot
 1. Add thyme, bay leaf, parsley and whole pepper to taste
@@ -56,5 +59,7 @@ categories:
 * Keep covered in double boiler for serving
 
 ## Modern Notes
-* The instructions around the broth are rather unclear in the original recipe.  "In 2 qts water cook \[ingredients\]" and then on a new line "Simmer 90 minutes - 1½ quarts broth".  Given this appears to be a fairly elevated recipe, I assume everything is from scratch and that the broth references are to the broth made by cooking the ingredients rather than pre-made broth.  -- David S
 
+* The instructions around the broth are rather unclear in the original recipe.  "In 2 qts water cook \[ingredients\]" and then on a new line "Simmer 90 minutes - 1½ quarts broth".  Given this appears to be a fairly elevated recipe, I assume everything is from scratch and that the broth references are to the broth made by cooking the ingredients rather than pre-made broth.  -- David S
+* "Whole pepper" means whole peppercorns -- Claude (AI)
+* Gran's wording is "add 1 cut up carrot, white part of 1 leek, + 5 mushrooms which have been cooked in ½ cup broth 10 min". This may mean that the carrot and leek are cooked in the ½ cup of broth along with the mushrooms, which would also soften them -- Claude (AI)

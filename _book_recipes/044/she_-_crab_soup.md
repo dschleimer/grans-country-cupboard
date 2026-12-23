@@ -13,7 +13,7 @@ categories:
   - Boiled
   - Human Transcribed
 ---
-# She - Crab Soup
+# She-Crab Soup
 
 ## Ingredients
 
@@ -49,5 +49,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* She-crabs are female blue crabs, traditionally used for this soup because of their orange roe (the "crab eggs"). Regular crab meat works if you can't get them; the soup will just lack the roe -- Claude (AI)
+* To avoid lumps, stir the flour into the butter and crab first, then add the milk and cream slowly while stirring -- Claude (AI)

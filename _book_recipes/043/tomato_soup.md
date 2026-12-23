@@ -41,5 +41,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran's directions stop at adding the ingredients. To thicken the soup, a typical way is to mash the soft butter and flour together into a paste, stir it in, and simmer for a few minutes until the soup thickens -- Claude (AI)
+* Fish out or strain out the whole cloves and peppercorns before serving -- Claude (AI)

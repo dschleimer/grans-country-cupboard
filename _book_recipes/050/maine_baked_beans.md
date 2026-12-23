@@ -10,6 +10,7 @@ categories:
   - Boiled
   - Baked
   - Meat
+  - Overnight Recipe
   - Human Transcribed
 ---
 # Maine Baked Beans
@@ -34,9 +35,9 @@ categories:
 
 1. Pick over beans
 1. Soak overnight in cold water
-1. In the morning parboil beans until skins cracks when blown on
+1. In the morning parboil beans until skins crack when blown on
 1. Preheat oven to 300 °F
-1. Quarter Onion and put into bottom of a new pot
+1. Quarter Onion and put into bottom of a bean pot (a deep, oven-safe pot)
 1. Add beans to pot on top of onion
 1. Put Salt pork on top of beans
 1. Boil 1 pint of water in a separate container
@@ -50,9 +51,10 @@ categories:
 1. Add more water as Beans cook
 
 ## Notes From Gran
+
 * Serve with steamed brown bread or hot Johnny cakes
 
 ## Modern Notes
 
-* 
-
+* "Parboil" means to partly cook by boiling -- Claude (AI)
+* Gran's "State of Maine" beans are dried beans grown in Maine. Any dried baking bean, such as navy, yellow eye, or soldier beans, will work -- Claude (AI)

@@ -18,15 +18,15 @@ categories:
 
 ## Ingredients
 
-| Ingredient    | Amount     | Notes |
-| ------------- | ---------- | ----- |
-| Asparagus     | 2 boxes    | |
-| Velveeta Cheese        | ½ lb       | Optional - use 1/2 lb total of cheese |
-| American Cheese        | ½ lb       | Optional - use 1/2 lb total of cheese |
-| Cheddar Cheese        | ½ lb       | Optional - use 1/2 lb total of cheese |
-| Melted Butter | ⅔ cup      | |
-| Salt          | To Taste   | |
-| Cayenne       | Few grains | |
+| Ingredient      | Amount     | Notes |
+| --------------- | ---------- | ----- |
+| Asparagus       | 2 boxes    | |
+| Velveeta Cheese | ½ lb       | Optional - use ½ lb total of cheese |
+| American Cheese | ½ lb       | Optional - use ½ lb total of cheese |
+| Cheddar Cheese  | ½ lb       | Optional - use ½ lb total of cheese |
+| Melted Butter   | ⅔ cup      | |
+| Salt            | To Taste   | |
+| Cayenne         | Few grains | |
 
 ## Method
 
@@ -44,5 +44,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give a size for the boxes of asparagus. Frozen vegetable boxes are usually about 8–10 oz today -- Claude (AI)
