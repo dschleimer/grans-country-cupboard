@@ -79,7 +79,7 @@ Meat:
         - Filet of Beef
         - name: Ground Beef
           see_also: [Ground Chuck]
-        - Rib Eye Roast
+        - Eye Roast
         - Rib Roast
         - Roast Beef
         - Roast Beef Bones
@@ -272,6 +272,7 @@ Fruits:
         - Apple Juice
         - Apples
         - Applesauce
+    - name: Apricots
     - name: Bananas
     - name: Blackberries
     - name: Blueberries
@@ -326,6 +327,7 @@ Fruits:
         - Oranges
     - name: Peaches
     - name: Peanut Butter
+    - name: Pears
     - name: Pineapple
       variations:
         - Crushed Pineapple
@@ -389,6 +391,7 @@ Seasonings and Spices:
         - Seasoned Pepper
         - White Pepper
     - name: Pickling Spices
+    - name: Poppy Seeds
     - name: Poultry Seasoning
     - name: Rosemary
     - name: Sage
@@ -473,9 +476,11 @@ Baking:
         - Chocolate Syrup
         - German Sweet Chocolate
         - Hershey Bars
+        - Semi-Sweet Chocolate
         - Sweet Chocolate
         - Unsweetened Chocolate
     - name: Cocoa
+    - name: Coconut Extract
     - name: Cornmeal
     - name: Cornstarch
     - name: Cream of Tartar
@@ -525,6 +530,7 @@ Sweeteners:
         - Raw Sugar
         - White Sugar
     - name: Sugar Cane
+    - name: Syrup
 
 Oils and Fats:
   see_also: [Butter]
@@ -711,6 +717,7 @@ Alcohol:
     - name: Wine
       variations:
         - Claret Wine
+        - Mateus
         - Port Wine
         - name: Red Wine
           variations:
@@ -753,12 +760,14 @@ Non-Food:
 
 Prepared Fillings:
   members:
+    - name: Brownie Batter
     - name: Cream of Coconut
     - name: Curried Egg Filling
+    - name: Meringue
     - name: Pimento-Nut Filling
+    - name: White Frosting
 
 Miscellaneous:
   members:
     - name: Liquid Drained From Canned Pickled Beets
-    - name: Mature
     - name: Protein
