@@ -3,6 +3,19 @@ set -euo pipefail  # Exit on error, undefined vars, and pipeline failures
 set -x
 IFS=$'\n\t'       # Stricter word splitting
 
+# Fail closed: if anything below goes wrong, block traffic rather than leaving
+# the container with unrestricted network access.
+lock_down() {
+    local status=$?
+    if [ "$status" -ne 0 ]; then
+        iptables -P INPUT DROP
+        iptables -P FORWARD DROP
+        iptables -P OUTPUT DROP
+        echo "ERROR: Firewall setup failed; network locked down. Fix the cause, then restart the container."
+    fi
+}
+trap lock_down EXIT
+
 # 1. Extract Docker DNS info BEFORE any flushing
 DOCKER_DNS_RULES=$(iptables-save -t nat | grep "127\.0\.0\.11" || true)
 
