@@ -22,7 +22,7 @@ categories:
 | Garlic     | 4 cloves | |
 | Salt       | Lots     | |
 | Pepper     | Lots     | |
-| Mateus     | 4 oz     | |
+| Mateus     | 4 oz     | A rosé wine - See modern notes |
 
 ## Method
 
@@ -30,7 +30,7 @@ categories:
 1. Bury garlic cloves in lamb leg.
 1. Season with lots of salt and pepper.
 1. Roast uncovered for 6 hours.
-1. Baste frequently with 4 oz Mateus.
+1. Baste frequently with 4 oz Mateus (rosé wine).
 
 ## Notes From Gran
 
