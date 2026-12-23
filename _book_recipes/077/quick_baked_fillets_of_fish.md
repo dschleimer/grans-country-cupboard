@@ -19,7 +19,7 @@ categories:
 | ---------------- | --------------- | ----- |
 | Filet of Fish    |                 | |
 | Milk             |                 | |
-| Bread Crumbs     |                 | Fine Italian bread Crumbs |
+| Bread Crumbs     |                 | Fine Italian Bread Crumbs |
 | Salt             |                 | |
 | Pepper           |                 | |
 | Italian Dressing | 1 tsp per piece | |
@@ -30,10 +30,10 @@ categories:
 1. Grease cookie sheet
 1. Cut filets into individual portions
 1. Dip each piece into milk, then into bread crumbs
-1. Salt and pepper filets
+1. Lay pieces on the greased cookie sheet
+1. Salt and pepper filets lightly
 1. Drizzle each piece with 1 tsp of Italian Dressing
 1. Bake until meat flakes; about 10 minutes for thin fillets and longer for thicker fillets
-
 
 ## Notes From Gran
 

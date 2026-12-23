@@ -20,7 +20,7 @@ categories:
 | Butter           | ¼ cup  | |
 | Light Cream      | 1 cup  | |
 | Flaked Crab Meat | 1 cup  | |
-| Salt             | ½ tsp  | |
+| Salt             | 1½ tsp | |
 | Pepper           | ¼ tsp  | |
 | Red Pepper       | Dash   | |
 | Eggs             | 12     | Lightly Beaten |
@@ -34,7 +34,7 @@ categories:
 1. Add Crab, Cream, Salt, Pepper, and Red Pepper
 1. Heat through
 1. Pour eggs into crab mixture
-1. Cook quickly, lifting (with spatula) from bottom and sides as it thickens
+1. Cook quickly, lifting (with spatula) from bottom and sides as it thickens; no need to stir
 1. Cook about 6-8 minutes until eggs are thickened but still moist
 1. Sprinkle with Parsley
 

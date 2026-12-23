@@ -31,7 +31,7 @@ categories:
 ## Method
 
 1. Peel shrimp
-1. Melt butter in pan 
+1. Melt butter in pan
 1. Sauté shrimp and Shallots in butter 5 minutes or until shrimp are pink
 1. Add mushrooms and cook 5 minutes longer
 1. Blend in flour, salt and pepper
@@ -46,5 +46,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Keep the heat low once the sour cream goes in; it can curdle if it boils -- Claude (AI)

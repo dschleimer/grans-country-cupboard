@@ -8,7 +8,6 @@ categories:
   - Seafood
   - Fish
   - Main
-  - Fried
   - Breaded
   - Deep Fried
   - Human Transcribed
@@ -24,6 +23,7 @@ categories:
 | Water         | 1¾ cups | |
 | Salt          | dash    | |
 | Filet of Fish |         | |
+| Oil           |         | For deep frying |
 
 ## Method
 

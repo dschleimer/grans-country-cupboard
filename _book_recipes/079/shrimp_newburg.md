@@ -51,5 +51,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Chili sauce here means the bottled American kind, a mild, sweet, chunky relative of catsup, not hot sauce -- Claude (AI)
+* Patty shells are small baked puff pastry cups, sold frozen -- Claude (AI)

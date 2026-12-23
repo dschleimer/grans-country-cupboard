@@ -35,7 +35,7 @@ categories:
 1. Dot filets with butter
 1. Combine shallots, parsley, salt, pepper, and bread crumbs
 1. Pour over top of filets
-1. Add white whine
+1. Add white wine
 1. Bake without turning for 30-40 minutes or until fish flakes
 
 ## Notes From Gran

@@ -11,6 +11,7 @@ categories:
   - Veal
   - Sautéed
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Veal Curry Casserole
@@ -27,8 +28,8 @@ categories:
 | Pepper                 | Dash        | |
 | Thyme                  | Pinch       | |
 | Marjoram               | Pinch       | |
-| Brazil Nuts            | 1 cup       | May use Almonds instead |
-| Almonds                | 1 cup       | May use Brazil nuts instead |
+| Chopped Brazil Nuts    | 1 cup       | May use Almonds instead |
+| Chopped Almonds        | 1 cup       | May use Brazil nuts instead |
 | Margarine              |             | |
 
 ## Method
@@ -36,6 +37,7 @@ categories:
 1. Preheat oven to 350 °F
 1. Cube Veal if not already
 1. Chop Onion
+1. Chop nuts if not already chopped
 1. Sauté Veal in Margarine
 1. Add chopped onions
 1. Brown
@@ -48,9 +50,9 @@ categories:
 1. Bake 45 minutes
 
 ## Notes From Gran
+
 * Serve with Brown Rice
 
 ## Modern Notes
 
-* 
-
+* A can of soup here means a standard can of condensed soup (about 10½ oz) -- Claude (AI)

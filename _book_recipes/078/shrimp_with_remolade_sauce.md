@@ -18,7 +18,7 @@ categories:
 
 | Ingredient             | Amount     | Notes |
 | ---------------------- | ---------- | ----- |
-| Shrimp                 | 3 lbs      | |
+| Shrimp                 | 3 lbs      | Cooked and shelled |
 | Mayonnaise             | 1 cup      | |
 | Eggs                   | 2          | Hard Boiled - Chopped |
 | Chopped Stuffed Olives | 6          | |
@@ -46,5 +46,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Remolade" is usually spelled "remoulade", a seasoned mayonnaise sauce -- Claude (AI)

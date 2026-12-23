@@ -17,22 +17,24 @@ categories:
 
 | Ingredient           | Amount | Notes |
 | -------------------- | ------ | ----- |
-| Crab meat            | 1 lb.  | |
+| Crab Meat            | 1 lb   | |
 | Beaten Egg           | 1      | |
-| Worcestershire sauce | 1 tsp. | |
-| Dry mustard          | 1 tsp. | |
+| Worcestershire Sauce | 1 tsp  | |
+| Dry Mustard          | 1 tsp  | |
 | Mayonnaise           | 1 cup  | |
-| Bread crumbs         |        | |
+| Bread Crumbs         |        | |
 | Butter               |        | |
+| Sherry               |        | For serving |
 
 ## Method
+
 1. Preheat oven to 350 °F.
-2. Mix all ingredients except bread crumbs and butter.
-3. Put into glass baking dish.
-4. Sprinkle bread crumbs on top.
-5. Dot with butter.
-6. Bake for ½ hour.
-7. Serve with sherry.
+1. Mix all ingredients except bread crumbs, butter, and sherry.
+1. Put into glass baking dish.
+1. Sprinkle bread crumbs on top.
+1. Dot with butter.
+1. Bake for ½ hour.
+1. Serve with sherry.
 
 ## Notes From Gran
 

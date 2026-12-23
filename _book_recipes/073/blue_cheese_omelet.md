@@ -8,6 +8,7 @@ categories:
   - Pan Fried
   - Breakfast
   - Eggs
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Blue Cheese Omelet
@@ -30,8 +31,8 @@ categories:
 1. Cook mushrooms light brown
 1. Separate egg whites and yolks
 1. Beat Egg Whites stiff
-1. Combine Egg Yolks, Cream and Pepper
-1. Beat until thick
+1. Combine Egg Yolks, Cream, Pepper, and Salt to taste
+1. Beat until thick and light
 1. Fold yolk mixture into whites
 1. Heat butter in 9 inch omelet pan on low heat
 1. Pour egg mixture into pan
@@ -46,5 +47,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran lists salt but never says when to add it; adding it with the pepper is a guess. Blue cheese is already salty, so go lightly -- Claude (AI)
