@@ -21,7 +21,7 @@ categories:
 | Sugar         | 1 tsp  | |
 | Baking Powder | 4 tsp  | |
 | Salt          | ½ tsp  | |
-| Shortening    | 1/2 Cup  | |
+| Shortening    | ½ Cup  | |
 | Beaten Egg    | 1      | |
 | Milk          | ⅔ Cup  | |
 
@@ -43,5 +43,5 @@ categories:
 
 ## Modern Notes
 
+* "Cut in" the shortening means chopping it into the flour in small bits, with two knives or a pastry blender, without melting or creaming it -- Claude (AI)
 * Not twisting the biscuit cutter helps the biscuits rise evenly — twisting seals the edges and prevents proper layering -- Claude (AI)
-

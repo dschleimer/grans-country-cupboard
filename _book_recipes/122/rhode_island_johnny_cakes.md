@@ -6,7 +6,7 @@ page_order: 1
 categories:
   - Machine Transcribed
   - Breakfast
-  - Cakes
+  - Stovetop
   - Ovo-Lacto Vegetarian
   - Bread
 ---
@@ -21,9 +21,9 @@ categories:
 | Beaten Eggs   | 3       | |
 | Milk          | 1 Cup   | |
 | Flour         | 1½ Cups | |
-| Corn Meal     | 1½ Cups  | |
+| Corn Meal     | 1½ Cups | |
 | Baking Powder | 1 tsp   | |
-| Salt          | 1 Tbsp   | |
+| Salt          | 1 Tbsp  | |
 
 ## Method
 
@@ -38,6 +38,6 @@ categories:
 
 ## Modern Notes
 
+* Gran clearly wrote 1 *tablespoon* of salt and 1 *teaspoon* of baking powder. That is a lot of salt for this much batter; you may want to start with 1 tsp -- Claude (AI)
 * Johnny cakes (also spelled "johnnycakes") are a traditional New England cornmeal flatcake, especially associated with Rhode Island -- Claude (AI)
 * These are more like corn pancakes than the thin, crispy johnnycakes some Rhode Islanders prefer — this version uses a thicker batter with flour added -- Claude (AI)
-

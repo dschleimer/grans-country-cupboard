@@ -14,20 +14,20 @@ categories:
 
 ## Ingredients
 
-| Ingredient              | Amount | Notes |
-| ----------------------- | ------ | ----- |
-| Flour                   | 2 Cups | |
-| Baking Powder           | 2 tsp  | |
-| Salt                    | ½ tsp  | |
-| Separated Eggs          | 3      |  |
-| Milk                    | 1 Cup  | |
-| Melted Butter           | 4 tsp  | |
+| Ingredient     | Amount | Notes |
+| -------------- | ------ | ----- |
+| Flour          | 2 Cups | |
+| Baking Powder  | 2 tsp  | |
+| Salt           | ½ tsp  | |
+| Separated Eggs | 3      | |
+| Milk           | 1 Cup  | |
+| Melted Butter  | 4 tsp  | |
 
 ## Method
 
-1. Separate eggs whites and yolks
+1. Separate egg whites and yolks
 1. Sift together flour, baking powder, and salt
-1. Beat beaten egg yolks well
+1. Beat egg yolks well
 1. Melt butter
 1. Combine egg yolks, butter, and milk
 1. Mix wet ingredients into the dry ingredients
@@ -41,4 +41,3 @@ categories:
 ## Modern Notes
 
 * Folding in the stiffly beaten egg whites separately is what makes these waffles light and crispy -- Claude (AI)
-

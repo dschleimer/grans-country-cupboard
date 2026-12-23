@@ -9,21 +9,21 @@ categories:
   - Bread
   - Baked
   - Ovo-Lacto Vegetarian
-  - Eggs
+  - Vegetarian
 ---
 # Raised Dinner Rolls
 
 ## Ingredients
 
-| Ingredient        | Amount | Notes |
-| ----------------- | ------ | ----- |
-| Scalded Milk      | 1 Cup  | |
-| Cake Yeast        | 1      | |
+| Ingredient        | Amount     | Notes |
+| ----------------- | ---------- | ----- |
+| Scalded Milk      | 1 Cup      | |
+| Cake Yeast        | 1 cake     | |
 | Flour             | 1 + 2 Cups | |
-| Sugar             | 1 1/2 Tbsp | |
-| Salt              | ½ tsp  | |
-| Melted Shortening | ¼ Cup  | |
-| Butter            |        | For brushing |
+| Sugar             | 1½ Tbsp    | |
+| Salt              | ½ tsp      | |
+| Melted Shortening | ¼ Cup      | |
+| Butter            |            | For brushing |
 
 ## Method
 
@@ -35,7 +35,7 @@ categories:
 1. Form into small rolls
 1. Let the rolls rise again in a warm place
 1. Preheat oven to 425°F
-1. Bake for 10–15 minutes
+1. Bake for 10–18 minutes
 1. Remove from oven and brush with butter
 
 ## Notes From Gran
@@ -43,7 +43,7 @@ categories:
 *
 
 ## Modern Notes
+
 * The ingredient list calls for 3 cups of flour, but the original method calls for 1 cup of flour at first, and then "enough flour to knead" later.  I interpret the latter as indicating you add flour while kneading until it reaches the right texture, and 3 is the maximum total amount of flour you're expected to need.  --David S
 * One cake of compressed yeast can be substituted with 1 packet (2¼ tsp) active dry yeast -- Claude (AI)
 * "Scald" milk means heating it to just below boiling — about 180°F — then cooling it before adding yeast -- Claude (AI)
-

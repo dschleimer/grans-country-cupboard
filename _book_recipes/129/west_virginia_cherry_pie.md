@@ -22,7 +22,7 @@ categories:
 | Salt                 | ⅛ tsp     | |
 | Almond Extract       | ¼ tsp     | |
 | Lemon Juice          | ½ tsp     | |
-| Molasses             | 1 Tbsp | Optional |
+| Molasses             | 1 Tbsp    | Optional |
 | Butter               | 1 Tbsp    | |
 | Pie Crust            | 2         | See the [Pie Crust](/book_recipes/127/pie_crust.html) recipe |
 
@@ -41,7 +41,7 @@ categories:
 
 ## Notes From Gran
 
-*
+* Try adding 1 Tbsp molasses to cherry mixture before baking
 
 ## Modern Notes
 

@@ -21,7 +21,7 @@ categories:
 | Egg         | 1      | |
 | Milk        | 1 Cup  | |
 | Sugar       | 4 Tbsp | |
-| Salt        | 1/2 tsp | |
+| Salt        | ½ tsp  | |
 | Blueberries | 1 pint | |
 
 ## Method
@@ -38,5 +38,6 @@ categories:
 
 ## Modern Notes
 
+* Bisquick is a ready-made baking mix of flour, shortening, baking powder, and salt -- Claude (AI)
+* Gran doesn't say how to prepare the butter; melting it first makes it easier to mix in -- Claude (AI)
 * Fresh or frozen blueberries both work; if using frozen, do not thaw before adding to the batter -- Claude (AI)
-

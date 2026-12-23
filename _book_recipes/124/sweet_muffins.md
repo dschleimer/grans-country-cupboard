@@ -18,7 +18,7 @@ categories:
 | Ingredient    | Amount | Notes |
 | ------------- | ------ | ----- |
 | Sugar         | ½ Cup  | |
-| Egg          | 1      | |
+| Egg           | 1      | |
 | Melted Butter | 2 Tbsp | |
 | Sweet Milk    | 1 Cup  | |
 | Flour         | 2 Cups | |
@@ -28,7 +28,7 @@ categories:
 ## Method
 
 1. Preheat oven to 400°F
-1. Combine all ingredient in mixing bowl
+1. Combine all ingredients in mixing bowl
 1. Beat hard
 1. Transfer to muffin tins
 1. Bake for 20–30 minutes
@@ -40,5 +40,3 @@ categories:
 ## Modern Notes
 
 * "Sweet milk" simply means regular whole milk, as opposed to buttermilk — a common distinction in older Southern recipes -- Claude (AI)
-* The instructions are minimal — combine wet and dry ingredients, mix well, and bake -- Claude (AI)
-

@@ -16,32 +16,35 @@ categories:
 
 | Ingredient               | Amount        | Notes |
 | ------------------------ | ------------- | ----- |
-| Crumbled Graham crackers | 10            | |
+| Crumbled Graham Crackers | 10            | |
 | Butter                   | ¼ lb          | |
 | Nutmeg                   | ⅛ tsp         | |
 | Cinnamon                 | ¼ tsp         | |
 | Cream Cheese             | 6 oz          | |
 | Beaten Egg               | 1             | |
-| Sugar                    | ¼ cup + 1 tsp | |
+| Sugar                    | ¼ Cup + 1 tsp | |
 | Vanilla                  | ½ tsp + 1 tsp | |
-| Sour cream               | 1 cup         | |
+| Sour Cream               | 1 Cup         | |
 
 ## Method
+
 1. Preheat oven to 350°F.
-2. Mix cracker crumbs, butter, nutmeg, and cinnamon.
-3. Press on bottom and sides of 7" pie pan to make crust.
-4. To make filling, beat well cream cheese, egg, ¼ cup sugar, and ½ tsp vanilla.
-5. Pour into crust and bake for 20 min.
-6. Mix sour cream, 1 tsp sugar, and 1 tsp vanilla to make topping.
-7. Cover pie with topping while hot.
-8. Return to oven for 5 min.
-9. Chill and serve.
- 
+1. Mix cracker crumbs, butter, nutmeg, and cinnamon.
+1. Press on bottom and sides of 7" pie pan to make crust.
+1. To make filling, beat well cream cheese, egg, ¼ cup sugar, and ½ tsp vanilla.
+1. Pour into crust and bake for 20 min.
+1. Mix sour cream, 1 tsp sugar, and 1 tsp vanilla to make topping.
+1. Cover pie with topping while hot.
+1. Return to oven for 5 min.
+1. Chill and serve.
+
 ## Notes From Gran
 
 * 
 
 ## Modern Notes
 
-* 
+* ¼ lb of butter is 1 stick, or ½ cup. Gran does not say to melt it, but melted butter mixes most easily with the crumbs -- Claude (AI)
+* 10 whole graham crackers make roughly 1½ cups of crumbs -- Claude (AI)
+* Let the cream cheese soften at room temperature first so that the filling beats smooth -- Claude (AI)
 

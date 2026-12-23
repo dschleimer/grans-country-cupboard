@@ -17,27 +17,28 @@ categories:
 | Ingredient                      | Amount | Notes |
 | ------------------------------- | ------ | ----- |
 | Sifted Flour                    | 2 cups | |
-| Baking powder                   | 3 tsp  | |
+| Baking Powder                   | 3 tsp  | |
 | Sugar                           | 1 tsp  | |
 | Salt                            | 1 tsp  | |
-| Coarsely Chopped Cheddar cheese | 1 cup  | |
+| Coarsely Chopped Cheddar Cheese | 1 cup  | |
 | Margarine                       | ⅓ cup  | Or oil |
 | Milk                            | ⅔ cup  | |
 
 ## Method
+
 1. Preheat oven to 450°F.
-2. Sift together flour, baking powder, salt, and sugar.
-3. Stir in cheese, margarine, and milk.
-4. Mix lightly with a fork to make a soft dough.
-5. Shape into a round, pat and knead 3-4 times.
-6. Pat out ½" thick.
-7. Cut out 12 large biscuits with a biscuit cutter.
-8. Bake on ungreased cookie sheet for 15 mins or until golden brown.
+1. Sift together flour, baking powder, salt, and sugar.
+1. Stir in cheese, margarine, and milk.
+1. Mix lightly with a fork to make a soft dough.
+1. Shape into a round, pat and knead 3-4 times.
+1. Pat out ½" thick.
+1. Cut out 12 large biscuits with a biscuit cutter.
+1. Bake on ungreased cookie sheet for 15 mins or until golden brown.
+
 ## Notes From Gran
 
-* 
+* Makes 12 large biscuits
 
 ## Modern Notes
 
-* 
-
+*

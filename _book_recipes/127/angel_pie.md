@@ -15,20 +15,19 @@ categories:
 
 ## Ingredients
 
-| Ingredient      | Amount | Notes |
-| --------------- | ------ | ----- |
-| Separated Eggs      | 3      |  |
-| Cream of Tartar | ¾ tsp  | |
-| Sugar           | ¾ + 1/2 Cup  |  |
-| Lemon           | 1      | Rind grated and juiced |
-| Egg Yolks       | 3      | For lemon custard |
-| Heavy Cream     | 1 Cup  | Whipped stiff |
-| Cinnamon        |        | For sprinkling |
-| Butter | | For greasing pan |
+| Ingredient      | Amount    | Notes |
+| --------------- | --------- | ----- |
+| Separated Eggs  | 3         | Whites for meringue, yolks for lemon custard |
+| Cream of Tartar | ¾ tsp     | |
+| Sugar           | ¾ + ½ Cup | |
+| Lemon           | 1         | Rind grated and juiced |
+| Heavy Cream     | 1 Cup     | Whipped stiff |
+| Cinnamon        |           | For sprinkling |
+| Butter          |           | For greasing pan |
 
 ## Method
 
-1. Prheat oven to 275°F
+1. Preheat oven to 275°F
 1. Butter 8-inch square pan
 1. Separate egg whites from yolks
 1. Beat egg whites until frothy
@@ -37,7 +36,7 @@ categories:
 1. Spread meringue into a buttered 8-inch square pan
 1. Bake for 60 minutes, then cool completely
 1. Grate lemon rind and juice lemon
-1. beat egg yolks
+1. Beat egg yolks
 1. Combine grated lemon rind, lemon juice, beaten egg yolks, and ½ cup sugar in a saucepan
 1. Cook over low heat, stirring constantly, until thick and smooth
 1. Cool the lemon custard
@@ -56,5 +55,3 @@ categories:
 
 * Angel pie is a meringue-shell dessert — the shell bakes into a crisp-on-the-outside, marshmallow-like base -- Claude (AI)
 * The 24-hour refrigeration is important — it allows the meringue to soften and meld with the cream and custard layers -- Claude (AI)
-* The custard sugar amount is estimated — the original handwriting is unclear on this detail -- Claude (AI)
-
