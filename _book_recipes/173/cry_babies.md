@@ -3,7 +3,7 @@ layout: recipe
 page: "173"
 recipe: 173/cry_babies
 page_order: 2
-from: Glendon School
+from: Shedaker School
 categories:
   - Machine Transcribed
   - Baked
@@ -21,22 +21,22 @@ categories:
 | Shortening  | 1 Cup  | |
 | Eggs        | 1      | |
 | Milk        | ½ Cup  | |
-| Baking Soda | 1 tsp  | |
+| Baking Soda | 2 tsp  | |
 | Nutmeg      | 1 tsp  | |
-| Cinnamon    | 2½ tsp | |
+| Cinnamon    | 2 tsp  | |
 | Salt        | ½ tsp  | |
 | Molasses    | 1 Cup  | |
 | Flour       | 4 Cups | |
 
 ## Method
 
-1. Cream sugar and shortening together
-1. Add egg and mix well
-1. Add milk, baking soda, nutmeg, cinnamon, and salt
-1. Add molasses and mix
-1. Add flour and mix until combined
-1. Drop on a greased sheet
-1. Bake at 350°F
+1. Preheat oven to 350°F
+1. Grease a cookie sheet
+1. Cream (beat together until light and fluffy) the sugar and shortening
+1. Add the egg, molasses, and milk and mix well
+1. Mix the flour, baking soda, nutmeg, cinnamon, and salt together, then stir into the batter
+1. Drop spoonfuls of the dough onto the cookie sheet
+1. Bake until done
 
 ## Notes From Gran
 
@@ -44,8 +44,5 @@ categories:
 
 ## Modern Notes
 
-* Cry babies are old-fashioned soft molasses cookies — the name comes from their crinkly, "crying" appearance when baked -- Claude (AI)
-* These are a New England classic, popular in school bake sales -- Claude (AI)
-* Drop by spoonfuls — they spread during baking -- Claude (AI)
-* From the Glendon School recipe collection -- Claude (AI)
-
+* Gran gives only the ingredients, "Drop on greased sheet", and the temperature. The mixing steps here are the usual ones for this kind of cookie -- Claude (AI)
+* Gran gives no baking time. Drop cookies at 350°F typically take about 10–12 minutes -- Claude (AI)

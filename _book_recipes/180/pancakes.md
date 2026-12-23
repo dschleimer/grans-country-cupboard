@@ -14,24 +14,28 @@ categories:
 
 ## Ingredients
 
-| Ingredient    | Amount  | Notes |
-| ------------- | ------- | ----- |
-| Eggs          | 2       | |
-| Milk          | 2½ Cups | Buttermilk or sweet milk |
-| Flour         | 2½ Cups | |
-| Sugar         | 2 Tbsp  | |
-| Shortening    | 4 Tbsp  | |
-| Baking Powder | 1 tsp   | |
-| Salt          | 1 tsp   | |
+| Ingredient      | Amount  | Notes |
+| --------------- | ------- | ----- |
+| Eggs            | 2       | |
+| Buttermilk      | 2½ Cups | |
+| Sour Milk       | 2½ Cups | Use instead of buttermilk, not both |
+| Baking Soda     | 1 tsp   | |
+| Flour           | 2½ Cups | |
+| Sugar           | 2 Tbsp  | |
+| Soft Shortening | 4 Tbsp  | |
+| Baking Powder   | 1 tsp   | |
+| Salt            | 1 tsp   | |
+| Butter          |         | For the griddle and for serving |
+| Syrup           |         | For serving |
 
 ## Method
 
-1. Beat eggs and add milk
-1. Sift together flour, sugar, baking powder, and salt
-1. Add dry ingredients to the egg and milk mixture
-1. Add shortening and mix
-1. Cook on a hot buttered griddle
-1. Serve with syrup and butter
+1. Beat the eggs well.
+1. Beat in the buttermilk (or sour milk) and the baking soda.
+1. Beat in the flour, sugar, soft shortening, baking powder, and salt.
+1. Beat until smooth.
+1. Cook on a hot, buttered griddle, turning to cook both sides.
+1. Serve with syrup and butter.
 
 ## Notes From Gran
 
@@ -39,7 +43,6 @@ categories:
 
 ## Modern Notes
 
-* A simple, basic pancake recipe — nothing fancy, just good pancakes -- Claude (AI)
-* Beat until just combined — overmixing makes tough pancakes -- Claude (AI)
-* Let the batter rest 5 minutes before cooking for fluffier results -- Claude (AI)
-
+* "Sour milk" was raw milk that had soured naturally. Pasteurized milk that has gone bad is not a substitute. Use buttermilk, or put 2½ Tbsp of vinegar or lemon juice in a measuring cup, fill to 2½ cups with fresh milk, and let it stand 5 minutes -- Claude (AI)
+* The acid in the buttermilk or sour milk is what makes the baking soda work, so plain milk will not do -- Claude (AI)
+* Shortening is solid vegetable fat such as Crisco. It should be soft enough to beat into the batter -- Claude (AI)

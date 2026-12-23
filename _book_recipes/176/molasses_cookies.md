@@ -21,36 +21,35 @@ categories:
 | Baking Powder | 2 tsp  | |
 | Baking Soda   | ½ tsp  | |
 | Salt          | ½ tsp  | |
-| Cinnamon      | ½ tsp  | |
+| Cinnamon      | 1 tsp  | |
 | Nutmeg        | ½ tsp  | |
 | Cloves        | ½ tsp  | |
 | Butter        | ½ Cup  | |
 | Brown Sugar   | ¼ Cup  | |
-| Molasses      | ¾ Cup  | |
-| Sour Milk     | ¼ Cup  | May substitute Buttermilk |
-| Buttermilk    | ¼ Cup  | May substitute for Sour Milk |
-| Vanilla       | ½ tsp  | |
+| Molasses      | ½ Cup  | |
+| Eggs          | 1      | |
+| Sour Milk     | ¼ Cup  | Or use buttermilk |
+| Buttermilk    | ¼ Cup  | Or use sour milk |
+| Vanilla       | 1 tsp  | |
 
 ## Method
 
-1. Sift flour, baking powder, baking soda, salt, cinnamon, nutmeg, and cloves together
-1. Cream butter and brown sugar
-1. Add molasses and mix well
-1. Add dry ingredients alternately with sour milk or buttermilk
-1. Add vanilla
-1. Mix, then chill the dough
-1. Place on a lightly floured board and roll ⅛ inch thick
-1. Cut with a cookie cutter
-1. Bake at 375°F for about 12 minutes
-1. Makes about 100 cookies
+1. Mix the flour, baking powder, baking soda, salt, cinnamon, nutmeg, and cloves together
+1. In a separate bowl, cream (beat together until light and fluffy) the butter and brown sugar
+1. Add the molasses, egg, sour milk or buttermilk, and vanilla and mix
+1. Add the flour mixture and mix into a dough
+1. Chill the dough in the refrigerator until firm
+1. Preheat oven to 375°F
+1. Place the dough on a lightly floured board and roll it out ⅛ inch thick
+1. Cut with a cookie cutter and place on a cookie sheet
+1. Bake for about 12 minutes
 
 ## Notes From Gran
 
-*
+* About 100 cookies
 
 ## Modern Notes
 
-* These are thin, crispy rolled molasses cookies — the rolling and cutting makes them more elegant than drop cookies -- Claude (AI)
-* To make sour milk, add 1 tsp vinegar or lemon juice to ¼ cup milk and let stand 5 minutes -- Claude (AI)
-* Chill the dough well before rolling — at least 1 hour -- Claude (AI)
-
+* Gran wrote only "Mix" for everything before chilling. The mixing order here is the usual one for this kind of cookie -- Claude (AI)
+* To make a substitute for sour milk, put about 1 tsp of vinegar or lemon juice in a measuring cup, fill to ¼ cup with milk, and let stand 5 minutes. Don't use pasteurized milk that has gone bad -- Claude (AI)
+* Sift the flour before measuring it. Sifted flour is lighter, so 3 cups unsifted would be too much -- Claude (AI)

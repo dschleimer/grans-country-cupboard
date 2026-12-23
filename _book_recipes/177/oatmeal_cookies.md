@@ -3,7 +3,7 @@ layout: recipe
 page: "177"
 recipe: 177/oatmeal_cookies
 page_order: 2
-from: Gloria Buschi, Irvado-Riverside
+from: Arlene Bucchi - 7th Grade - Riverside
 categories:
   - Machine Transcribed
   - Dessert
@@ -20,24 +20,22 @@ categories:
 | Shortening  | ¼ Cup  | |
 | Sugar       | ½ Cup  | |
 | Eggs        | 1      | |
-| Molasses    | ⅔ Cup  | |
+| Molasses    | 3 Tbsp | |
 | Flour       | ¾ Cup  | |
-| Baking Soda | ½ tsp  | Dissolved in a little warm water |
+| Baking Soda | ½ tsp  | |
+| Warm Water  |        | A little, to dissolve the baking soda |
 | Salt        | ½ tsp  | |
 | Cinnamon    | ½ tsp  | |
-| Nutmeg      | ½ tsp  | |
 | Oatmeal     | 1 Cup  | |
 | Raisins     | ½ Cup  | |
 
 ## Method
 
-1. Cream shortening and sugar together
-1. Add egg and molasses
-1. Add flour, baking soda dissolved in a little warm water, salt, cinnamon, and nutmeg
-1. Stir in oatmeal and raisins
-1. Mix together with hands
-1. Put small balls of mixture on a baking sheet and flatten
-1. Bake at 400°F for 8–10 minutes
+1. Preheat oven to 400°F
+1. Dissolve the baking soda in a little warm water
+1. Mix all of the ingredients together with your hands
+1. Put small balls of the mixture on a baking sheet and flatten them
+1. Bake for 8–10 minutes
 
 ## Notes From Gran
 
@@ -45,7 +43,5 @@ categories:
 
 ## Modern Notes
 
-* These are old-fashioned molasses oatmeal cookies — darker and chewier than the typical brown sugar version -- Claude (AI)
-* The molasses gives these a deep, rich flavor -- Claude (AI)
-* Flatten the balls well — they don't spread much on their own -- Claude (AI)
-
+* Oatmeal means dry rolled oats, not prepared oatmeal -- Claude (AI)
+* Gran gives no amount for the warm water. A tablespoon is plenty to dissolve the baking soda -- Claude (AI)

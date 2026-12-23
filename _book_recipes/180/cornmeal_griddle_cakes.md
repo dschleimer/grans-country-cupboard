@@ -5,10 +5,10 @@ recipe: 180/cornmeal_griddle_cakes
 page_order: 1
 categories:
   - Machine Transcribed
-  - Dessert
-  - Cakes
-  - Boiled
+  - Breakfast
+  - Stovetop
   - Ovo-Lacto Vegetarian
+  - Bread
 ---
 # Cornmeal Griddle Cakes
 
@@ -20,19 +20,21 @@ categories:
 | Boiling Water | 1½ Cups | |
 | Flour         | 2 Cups  | |
 | Baking Powder | 5 tsp   | |
-| Salt          | 1¼ tsp  | |
+| Salt          | 1½ tsp  | |
 | Sugar         | ⅓ Cup   | |
 | Milk          | 1¼ Cups | |
-| Eggs          | 1       | |
-| Melted Butter | 2 Tbsp  | |
+| Beaten Egg    | 1       | |
+| Melted Butter | 2 tsp   | |
 | Pecan Meal    | ½ Cup   | |
 
 ## Method
 
-1. Add cornmeal to boiling water and boil for 5 minutes, then cool slightly
-1. Add remaining dry ingredients — flour, baking powder, salt, and sugar — mixed and sifted, alternately with the milk
-1. Add beaten egg, melted butter, and pecans
-1. Cook on a hot griddle
+1. Add the cornmeal to the boiling water and boil for 5 minutes, stirring.
+1. Let the cornmeal cool slightly.
+1. Mix the flour, baking powder, salt, and sugar together and sift them.
+1. Add the flour mixture to the cornmeal a little at a time, alternating with the milk.
+1. Stir in the beaten egg, melted butter, and pecan meal.
+1. Cook on a hot griddle, turning to cook both sides.
 
 ## Notes From Gran
 
@@ -40,7 +42,6 @@ categories:
 
 ## Modern Notes
 
-* These are hearty cornmeal pancakes enriched with pecans -- Claude (AI)
-* The boiling water step pre-cooks the cornmeal for a smoother texture -- Claude (AI)
-* Pecan meal can be made by pulsing pecans in a food processor until finely ground -- Claude (AI)
-
+* Pecan meal is finely ground pecans. To make it, pulse pecans in a food processor in short bursts, stopping before they turn to paste -- Claude (AI)
+* Pour the cornmeal into the water slowly while stirring so it does not form lumps -- Claude (AI)
+* Gran doesn't say to grease the griddle or give a temperature. About 375°F with a light coat of butter or oil is typical for pancakes -- Claude (AI)

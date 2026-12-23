@@ -2,7 +2,7 @@
 layout: recipe
 page: "171"
 recipe: 171/cocoa_filling_for_3_-_layer_cake
-page_order: 1
+page_order: 2
 categories:
   - Machine Transcribed
   - Dessert
@@ -11,7 +11,7 @@ categories:
   - Vegetarian
   - Ovo-Lacto Vegetarian
 ---
-# Cocoa Filling for 3 - Layer Cake
+# Cocoa Filling for 3-Layer Cake
 
 ## Ingredients
 
@@ -22,12 +22,11 @@ categories:
 | Cocoa               | 8 tsp   | |
 | Vanilla             | 1 tsp   | |
 | Cream               | 2 tsp   | |
-| Warm Milk           | 2 Tbsp  | |
+| Warm Milk           | 2 Tbsp  | Or use instead of cream |
 
 ## Method
 
-1. Combine confectioners sugar, butter, cocoa, vanilla, and cream
-1. Add warm milk and mix until smooth and spreadable
+1. Mix the confectioners sugar, butter, cocoa, vanilla, and either the cream or the warm milk until smooth
 1. Spread between the layers of a 3-layer cake
 
 ## Notes From Gran
@@ -36,6 +35,6 @@ categories:
 
 ## Modern Notes
 
-* This is an uncooked cocoa filling — quick and easy for layer cakes -- Claude (AI)
-* Use heavy cream for a richer filling -- Claude (AI)
-
+* Gran only lists the ingredients, so the steps here are filled in. Soften the butter first so that it mixes in smoothly -- Claude (AI)
+* Use unsweetened cocoa powder, not hot chocolate mix -- Claude (AI)
+* 2 tsp of cream is very little liquid for this much sugar. If the filling is too stiff to spread, add more a few drops at a time -- Claude (AI)

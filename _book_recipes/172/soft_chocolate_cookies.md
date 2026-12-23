@@ -3,7 +3,7 @@ layout: recipe
 page: "172"
 recipe: 172/soft_chocolate_cookies
 page_order: 3
-from: Grandmother Marter
+from: Nanna Marter
 categories:
   - Machine Transcribed
   - Dessert
@@ -19,34 +19,35 @@ categories:
 | Ingredient       | Amount    | Notes |
 | ---------------- | --------- | ----- |
 | Brown Sugar      | 1 Cup     | |
-| Butter           | ¼ Cup     | |
-| Egg              | 1         | Well beaten |
+| Butter           | ½ Cup     | |
+| Eggs             | 1         | Well beaten |
 | Melted Chocolate | 2 Squares | |
 | Milk             | ½ Cup     | |
-| Flour            |           | Alternately with milk |
-| Baking Soda      | ½ tsp     | In hot water, add to milk |
-| Vanilla          | 1 tsp     | |
+| Baking Soda      | ½ tsp     | |
+| Hot Water        |           | To dissolve the baking soda |
+| Flour            | 1 Cup     | |
 | Ground Nuts      | 1 Cup     | |
+| Vanilla          | 1 tsp     | |
 
 ## Method
 
-1. Cream brown sugar and butter together
-1. Add 1 egg, well beaten, and 2 squares melted chocolate
-1. Add milk alternately with flour
-1. Dissolve baking soda in hot water and add to milk
-1. Stir in ground nuts
-1. Add vanilla and mix well
-1. Bake at 400°F — do not overbake
-1. Makes about 45 cookies
+1. Preheat oven to 400°F
+1. Cream (beat together until light and fluffy) the brown sugar and butter
+1. Add the well beaten egg and the melted chocolate
+1. Dissolve the baking soda in a little hot water, then stir it into the milk
+1. Add the milk mixture and the flour to the batter alternately: some of one, then some of the other, mixing after each addition
+1. Add the ground nuts and vanilla and mix
+1. Drop spoonfuls of the batter onto a cookie sheet
+1. Bake, taking care not to overbake
 
 ## Notes From Gran
 
 * A Christmas favorite
+* About 45 cookies
 
 ## Modern Notes
 
-* 2 squares of chocolate is 2 oz of unsweetened baking chocolate -- Claude (AI)
-* The flour amount is not specified — add enough to make a soft drop cookie dough, about 1½–2 cups -- Claude (AI)
-* These are meant to be soft — underbake slightly for the best texture -- Claude (AI)
-* From Grandmother Marter's collection -- Claude (AI)
-
+* A "square" of chocolate was 1 oz, so use 2 oz of unsweetened baking chocolate. Many modern bars are scored into smaller pieces, so go by weight -- Claude (AI)
+* Gran gives no amount for the hot water. A tablespoon is plenty to dissolve the baking soda -- Claude (AI)
+* Gran gives no baking time. Small cookies at 400°F typically take about 8–10 minutes, so start checking a little before that -- Claude (AI)
+* Gran doesn't say how to shape these. Dropping them from a spoon is an assumption based on how soft the batter is -- Claude (AI)

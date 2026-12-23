@@ -14,20 +14,18 @@ categories:
 
 ## Ingredients
 
-| Ingredient          | Amount | Notes |
-| ------------------- | ------ | ----- |
-| Confectioners Sugar | 1 Cup  | |
-| Egg Yolks           | 2      | |
-| Butter              | 1 Tbsp | |
-| Vanilla             | 1 tsp  | |
-| Cream               |        | To desired consistency |
+| Ingredient          | Amount  | Notes |
+| ------------------- | ------- | ----- |
+| Confectioners Sugar | 1½ Cups | |
+| Egg Yolk            | 1       | |
+| Butter              | 1 Tbsp  | |
+| Vanilla             | 1 tsp   | |
+| Cream               |         | To give desired consistency |
 
 ## Method
 
-1. Combine confectioners sugar, egg yolks, and butter
-1. Add vanilla
-1. Add cream to give the desired consistency
-1. Spread on cake
+1. Mix the confectioners sugar, egg yolk, butter, and vanilla
+1. Add cream, a little at a time, until the icing is as thin as you want it
 
 ## Notes From Gran
 
@@ -35,7 +33,5 @@ categories:
 
 ## Modern Notes
 
-* This is a simple uncooked vanilla icing — the egg yolks give it a rich, golden color -- Claude (AI)
-* Note: this uses raw egg yolks — use pasteurized eggs if this is a concern -- Claude (AI)
-* Add cream gradually — you want a thick but spreadable consistency -- Claude (AI)
-
+* The egg yolk is not cooked, and raw egg can carry salmonella. Use a pasteurized egg, especially if serving children, older people, or anyone who is pregnant or unwell -- Claude (AI)
+* Gran only lists the ingredients, so the mixing step is filled in. Soften the butter first so that it mixes in smoothly -- Claude (AI)

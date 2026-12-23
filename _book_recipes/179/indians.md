@@ -14,16 +14,17 @@ categories:
 
 ## Ingredients
 
-| Ingredient   | Amount | Notes |
-| ------------ | ------ | ----- |
-|              |        | Use brownie recipe above |
-| Egg          | 1      | Extra |
-| Cut Up Dates | ½ Cup  | |
+| Ingredient     | Amount  | Notes |
+| -------------- | ------- | ----- |
+| Brownie Batter | 1 Batch | See the [Brownies](/book_recipes/179/brownies.html) recipe |
+| Eggs           | 1       | In addition to the 2 in the brownies |
+| Cut Up Dates   | ½ Cup   | |
 
 ## Method
 
-1. Make the brownie recipe above
-1. Add 1 more egg and ½ cup cut-up dates to the batter
+1. Make the batter for the [Brownies](/book_recipes/179/brownies.html) recipe, beating in 1 more egg along with the other 2
+1. Stir in the dates along with the pecans
+1. Bake and cut as directed in the brownies recipe
 
 ## Notes From Gran
 
@@ -31,6 +32,4 @@ categories:
 
 ## Modern Notes
 
-* "Indians" is a variation on brownies — the extra egg and dates make them chewier and fruitier -- Claude (AI)
-* The name is a vintage cookie name from early 20th century American baking -- Claude (AI)
-
+* Gran wrote only "see brownies recipe, add 1 more egg, ½ cup cut up dates". When to add them is an assumption -- Claude (AI)

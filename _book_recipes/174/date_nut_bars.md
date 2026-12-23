@@ -15,26 +15,29 @@ categories:
 
 ## Ingredients
 
-| Ingredient       | Amount | Notes |
-| ---------------- | ------ | ----- |
-| Melted Butter    | ¼ Cup  | |
-| Sugar            | 1 Cup  | |
-| Eggs             | 2      | Beaten lightly |
-| Flour            | ¾ Cup  | |
-| Baking Powder    | ¼ tsp  | |
-| Cut Up Dates     | 1 Cup  | |
-| Chopped Walnuts  | 1 Cup  | |
-| Granulated Sugar |        | For rolling |
+| Ingredient            | Amount | Notes |
+| --------------------- | ------ | ----- |
+| Melted Butter         | ¼ Cup  | |
+| Sugar                 | 1 Cup  | |
+| Eggs                  | 2      | Beaten lightly |
+| Flour                 | ¾ Cup  | |
+| Baking Powder         | ¼ tsp  | |
+| Cut Up Dates          | 1 Cup  | |
+| Chopped Walnuts       | 1 Cup  | |
+| Fine Granulated Sugar |        | For rolling |
 
 ## Method
 
-1. Combine melted butter and sugar
-1. Add lightly beaten eggs
-1. Add flour and baking powder, mix well
-1. Stir in dates and chopped walnuts
-1. Bake at 350°F for 25–30 minutes in an 8-inch square pan
+1. Preheat oven to 350°F
+1. Grease an 8-inch square pan
+1. Mix the melted butter and sugar together
+1. Add the lightly beaten eggs
+1. Add the flour and baking powder and mix well
+1. Stir in the dates and walnuts
+1. Spread the batter in the pan
+1. Bake for 25–30 minutes
 1. Cut into squares while warm
-1. Roll in granulated sugar
+1. Roll the squares in fine granulated sugar
 
 ## Notes From Gran
 
@@ -42,7 +45,5 @@ categories:
 
 ## Modern Notes
 
-* These are chewy date bars rolled in sugar — a classic mid-century treat -- Claude (AI)
-* Cut and roll while still warm for the best coating -- Claude (AI)
-* Line the pan with parchment for easier removal -- Claude (AI)
-
+* Gran underlined "fine" twice for the rolling sugar. Superfine (caster) sugar is the closest thing sold today -- Claude (AI)
+* Gran doesn't mention greasing the pan, but the bars are likely to stick without it -- Claude (AI)

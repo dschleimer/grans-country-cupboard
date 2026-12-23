@@ -14,29 +14,30 @@ categories:
 
 ## Ingredients
 
-| Ingredient    | Amount  | Notes |
-| ------------- | ------- | ----- |
-| Potatoes      | 6       | medium raw grated |
-| Eggs          | 2       | |
-| Baking powder | 1 tsp   | |
-| Salt          | 1½ tsp  | |
-| Pepper        | ¼ tsp   | |
-| Parsley       | 2 Tblsp | fresh minced |
-| Flour         | 3 Tbsp  | |
-| Onion         | 1       | small grated |
+| Ingredient          | Amount | Notes |
+| ------------------- | ------ | ----- |
+| Grated Raw Potatoes | 6      | Medium size |
+| Eggs                | 2      | |
+| Baking Powder       | 1 tsp  | |
+| Salt                | 1½ tsp | |
+| Pepper              | ¼ tsp  | |
+| Minced Parsley      | 2 Tbsp | |
+| Flour               | 3 Tbsp | |
+| Grated Onion        | 1      | Small |
 
 ## Method
-1. Peel potatoes, then soak in cold water for several hours.
-2. Drain and grate potatoes.
-3. Beat eggs well.
-4. Mix together all ingredients.
-5. Drop by spoonfuls onto a hot, greased skillet.
-6. Brown on one side, turn, and brown on the other side. 
+
+1. Peel the potatoes, then soak them in cold water for several hours.
+1. Drain and grate the potatoes.
+1. Beat the eggs well.
+1. Mix the eggs with the potatoes and all the remaining ingredients.
+1. Drop by spoonfuls onto a hot, greased skillet.
+1. Brown on one side, turn, and brown on the other side.
+
 ## Notes From Gran
-Good with applesauce, sausage, and cabbage. 
-* 
+
+* Good with cabbage, sausage, and applesauce.
 
 ## Modern Notes
-Also good with sour cream. 
-* 
 
+* Also good with sour cream.

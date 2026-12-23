@@ -3,7 +3,7 @@ layout: recipe
 page: "174"
 recipe: 174/fruit_cookies
 page_order: 3
-from: Aunt Ham Scott
+from: Aunt Han Scott
 categories:
   - Machine Transcribed
   - Dessert
@@ -19,23 +19,23 @@ categories:
 | ----------- | ------ | ----- |
 | Butter      | 1 Cup  | |
 | Sugar       | 1 Cup  | |
-| Milk        | 1 Cup  | |
+| Milk        | ½ Cup  | |
 | Beaten Eggs | 2      | |
 | Flour       | 2 Cups | |
 | Baking Soda | ¼ tsp  | |
 | Currants    | ¾ Cup  | |
 | Raisins     | ¾ Cup  | |
-| Rolled Oats | 2 Cups | |
+| Quick Oats  | 2 Cups | |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Add milk and beaten eggs
-1. Add flour with baking soda
-1. Stir in currants, raisins, and rolled oats
-1. Mix well
-1. Drop on an unbuttered pan
-1. Bake at 325°F
+1. Preheat oven to 325°F
+1. Cream (beat together until light and fluffy) the butter and sugar
+1. Add the milk and beaten eggs
+1. Mix the baking soda into the flour, then add to the batter
+1. Stir in the currants, raisins, and quick oats, and mix well
+1. Drop spoonfuls of the dough onto an unbuttered pan
+1. Bake until done
 
 ## Notes From Gran
 
@@ -43,7 +43,5 @@ categories:
 
 ## Modern Notes
 
-* These are old-fashioned fruit and oat drop cookies — hearty and not too sweet -- Claude (AI)
-* The low baking temperature (325°F) keeps them soft -- Claude (AI)
-* Currants add a different flavor than raisins — use all raisins if currants are unavailable -- Claude (AI)
-
+* Gran gives no baking time. Drop cookies at 325°F typically take about 15 minutes; look for lightly browned edges -- Claude (AI)
+* Currants here are the small dried ones sold near the raisins, not fresh currants -- Claude (AI)

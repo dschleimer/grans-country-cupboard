@@ -20,41 +20,39 @@ categories:
 | ------------------ | ------- | ----- |
 | Butter             | 1 Cup   | |
 | Sugar              | 1½ Cups | |
-| Eggs               | 3       | Beat in one at a time |
+| Eggs               | 3       | |
 | Flour              | 2 Cups  | |
 | Salt               | ¼ tsp   | |
-| Nuts               | 1 Cup   | Chopped (pecans) |
+| Chopped Pecans     | 1 Cup   | |
 | White Raisins      | 1 Cup   | |
-| Cut Up Fine Figs   | 6       | |
-| Cut Up Citron      |         | Combined 1½ Cups with Orange and Lemon Peel |
-| Cut Up Orange Peel |         | Combined 1½ Cups with Citron and Lemon Peel |
-| Cut Up Lemon Peel  |         | Combined 1½ Cups with Citron and Orange Peel |
-| Grated Lemon Rind  | 1 tsp   | |
+| Figs               | 6       | Cut up fine |
+| Cut Up Citron      | 1½ Cups | Total for the citron, orange peel, and lemon peel mixed together |
+| Cut Up Orange Peel |         | Part of the 1½ Cups with the citron |
+| Cut Up Lemon Peel  |         | Part of the 1½ Cups with the citron |
 | Cinnamon           | 1 tsp   | |
 | Cloves             | ¼ tsp   | |
 | Allspice           | ¼ tsp   | |
-| Brandy             | 4 oz    | Or cognac |
+| Brandy             | 4 oz    | Cognac |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Add eggs one at a time, beating after each
-1. Add flour and salt
-1. Stir in chopped nuts, white raisins, figs, and cut-up citron, orange and lemon peel
-1. Add grated lemon rind, cinnamon, cloves, and allspice
-1. Add brandy and mix well
-1. Drop with a spoon on a greased cookie sheet
 1. Preheat oven to 350°F
-1. Bake until slightly colored — do not overbake, about 5–8 minutes
-1. Cool and store in a tight can for Christmas
+1. Grease a cookie sheet
+1. Cream (beat together until light and fluffy) the butter and sugar
+1. Beat in the eggs one at a time
+1. Add the flour, salt, cinnamon, cloves, and allspice
+1. Add the pecans, white raisins, figs, citron, orange peel, and lemon peel
+1. Add the brandy and mix well
+1. Drop the dough from a spoon onto the cookie sheet
+1. Bake for 5–8 minutes, until slightly colored. Do not overbake
+1. Cool
 
 ## Notes From Gran
 
-*
+* Store in tight can for Christmas
 
 ## Modern Notes
 
-* Hermits are a classic New England spiced cookie — these are a fruit-heavy version perfect for the holidays -- Claude (AI)
-* The brandy keeps them moist during storage — they actually improve after a few days -- Claude (AI)
-* Do not overbake — they should be soft and chewy, not crisp -- Claude (AI)
-
+* Citron is a thick-skinned citrus fruit; its candied peel is sold for fruitcake. The orange and lemon peel are most likely candied too. Mixed candied peel is an easy replacement for all three -- Claude (AI)
+* White raisins are sold today as golden raisins -- Claude (AI)
+* Gran lists no baking soda or baking powder, so expect a dense cookie -- Claude (AI)

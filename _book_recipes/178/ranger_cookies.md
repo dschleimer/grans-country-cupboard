@@ -27,13 +27,14 @@ categories:
 | Salt            | 1 tsp  | |
 | Quick oatmeal   | 2 cups | |
 | Rice Krispies   | 2 cups | |
-| Coconut         | 2 cups | |
-| Chopped Walnuts | 2 cups | |
+| Coconut         | 1 cup  | |
+| Chopped Walnuts | 1 cup  | |
 
 ## Method
+
 1. Preheat oven to 375°F.
 2. Grease a cookie sheet.
-3. Sift together flour, baking powder, baking soda. and salt. Set aside.
+3. Sift together flour, baking powder, baking soda, and salt. Set aside.
 4. Cream both sugars and butter.
 5. Add eggs and beat well.
 6. Add vanilla.
@@ -41,11 +42,12 @@ categories:
 8. Stir in oats, Rice Krispies, coconut, and walnuts.
 9. Drop by spoonful onto greased pan.
 10. Bake 10 min.
+
 ## Notes From Gran
-Mix well and in order listed.
-* 
+
+* Mix well and in order listed.
 
 ## Modern Notes
 
-* 
+*
 
