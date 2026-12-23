@@ -18,17 +18,16 @@ categories:
 
 | Ingredient     | Amount | Notes |
 | -------------- | ------ | ----- |
-| Cream Cheese   | 1      | 8 oz pkg |
+| Cream Cheese   | 8 oz   | |
 | Butter         | ¼ lb   | |
-| Powdered Sugar | 1 Box  | 1 lb |
+| Powdered Sugar | 1 Box  | |
 | Vanilla        | 1 tsp  | |
 
 ## Method
 
-1. Beat cream cheese and butter together until smooth
-1. Add powdered sugar and vanilla
-1. Beat until smooth and spreadable
-1. Spread on cake
+1. Beat the cream cheese and butter until smooth
+1. Add the powdered sugar and vanilla
+1. Beat well and spread on cake
 
 ## Notes From Gran
 
@@ -36,7 +35,6 @@ categories:
 
 ## Modern Notes
 
-* This is a classic cream cheese frosting — perfect for carrot cake, red velvet, or spice cakes -- Claude (AI)
-* A "box" of powdered sugar is 1 lb, about 3¾ cups -- Claude (AI)
-* Make sure butter and cream cheese are at room temperature for smooth mixing -- Claude (AI)
-
+* A box of powdered sugar is 1 lb, about 4 cups -- Claude (AI)
+* Let the cream cheese and butter soften at room temperature first, or the frosting will be lumpy -- Claude (AI)
+* The butter amount was written over and is hard to read. It looks most like ¼ lb (1 stick), but could be ⅛ lb (½ stick) -- Claude (AI)

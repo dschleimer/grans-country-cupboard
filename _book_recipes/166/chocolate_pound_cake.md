@@ -20,28 +20,30 @@ categories:
 | --------------- | ------- | ----- |
 | Softened Butter | ½ lb    | |
 | Sugar           | 2 Cups  | |
-| Eggs            | 4       | Add one at a time |
+| Eggs            | 4       | |
 | Flour           | 2½ Cups | |
-| Salt            | ½ tsp   | |
-| Vanilla         | 1 tsp   | |
+| Salt            | ¼ tsp   | |
+| Vanilla         | 2 tsp   | |
 | Buttermilk      | 1 Cup   | |
-| Baking Soda     | ½ tsp   | Mixed with buttermilk |
+| Baking Soda     | ½ tsp   | |
 | Chocolate Syrup | ⅔ Cup   | Hershey's |
-| Hershey Bars    | 7       | Small bars (1½ oz size), melted |
+| Hershey Bars    | 7       | Small bars (1¾ oz size) |
 
 ## Method
 
-1. Melt Hershey bars in a double boiler while mixing the cake
-1. Cream softened butter and sugar well
-1. Add eggs one at a time, beating after each addition
-1. Sift flour and salt together
-1. Mix buttermilk and baking soda together
-1. Add flour and buttermilk alternately to the creamed mixture, beating well
-1. Stir in vanilla
-1. Add chocolate syrup and melted Hershey bars, mix well
-1. Pour into a greased and floured tube pan
-1. Bake at 275°F for 2 hours or until done
-1. Allow cake to set in the pan for 30 minutes after baking, then turn out
+1. Preheat oven to 275°F
+1. Grease and flour a tube pan
+1. Melt the Hershey bars in a double boiler (a bowl or pan set over a pot of simmering water) while mixing the cake
+1. Cream the butter and sugar well (beat until light and fluffy)
+1. Add the eggs one at a time, beating after each
+1. Sift the flour and salt together
+1. Mix the baking soda into the buttermilk
+1. Add the flour and buttermilk to the batter alternately, a little of each at a time, beginning and ending with flour
+1. Add the vanilla
+1. Add the chocolate syrup and melted Hershey bars
+1. Pour into the tube pan
+1. Bake 2 hours, or until done (a toothpick stuck into the middle comes out clean)
+1. Let the cake set for 30 minutes after baking, then turn out of the pan
 
 ## Notes From Gran
 
@@ -49,7 +51,4 @@ categories:
 
 ## Modern Notes
 
-* The very low oven temperature (275°F) and long bake time produce an incredibly dense, fudgy pound cake -- Claude (AI)
-* 7 small Hershey bars is about 10 oz of milk chocolate — you can substitute chocolate chips melted in a double boiler -- Claude (AI)
-* The combination of chocolate syrup and melted chocolate bars gives a deep chocolate flavor -- Claude (AI)
-
+* Seven 1¾ oz bars come to 12¼ oz of milk chocolate. Hershey's standard bar is now 1.55 oz, so use 8 of them -- Claude (AI)

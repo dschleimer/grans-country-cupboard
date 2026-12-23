@@ -3,7 +3,7 @@ layout: recipe
 page: "165"
 recipe: 165/walnut_cake
 page_order: 1
-from: M. Allan
+from: M. Allen
 categories:
   - Machine Transcribed
   - Dessert
@@ -19,7 +19,7 @@ categories:
 | --------------- | -------------- | ----- |
 | Sugar           | 1¼ Cups        | |
 | Margarine       | 2 Heaping Tbsp | |
-| Eggs            | 3              | Add one at a time |
+| Eggs            | 2              | |
 | Flour           | 2 Cups         | |
 | Salt            | ½ tsp          | |
 | Baking Powder   | 3 tsp          | |
@@ -29,14 +29,16 @@ categories:
 
 ## Method
 
-1. Cream sugar and margarine together
-1. Add eggs one at a time, beating after each addition
-1. Sift flour, salt, and baking powder together
-1. Add dry ingredients alternately with milk
-1. Stir in vanilla
-1. Fold in chopped walnuts last
-1. Pour into a greased and floured loaf pan
-1. Bake at 325°F until done
+1. Preheat oven to 325°F
+1. Grease and flour a loaf pan
+1. Cream the sugar and margarine together (beat until well blended)
+1. Add the eggs one at a time, beating after each
+1. Sift the flour, salt, and baking powder together
+1. Stir the vanilla into the milk
+1. Add the flour mixture and the milk to the batter alternately, a little of each at a time
+1. Stir in the chopped walnuts last
+1. Pour into the loaf pan
+1. Bake until done (a toothpick stuck into the middle comes out clean)
 
 ## Notes From Gran
 
@@ -44,7 +46,5 @@ categories:
 
 ## Modern Notes
 
-* A simple walnut loaf cake — the margarine instead of butter was common in mid-century baking -- Claude (AI)
-* You can substitute butter for margarine for richer flavor -- Claude (AI)
-* Test for doneness with a toothpick — a loaf pan at 325°F will take about 50–60 minutes -- Claude (AI)
-
+* Gran does not give a baking time. A loaf like this usually takes about an hour at 325°F, so start checking at 50 minutes -- Claude (AI)
+* If using margarine, choose sticks rather than a soft tub spread, which contains more water. Butter also works -- Claude (AI)

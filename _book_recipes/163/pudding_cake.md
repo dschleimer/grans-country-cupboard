@@ -3,7 +3,7 @@ layout: recipe
 page: "163"
 recipe: 163/pudding_cake
 page_order: 1
-from: George Mader
+from: George Mack
 categories:
   - Machine Transcribed
   - Dessert
@@ -17,23 +17,26 @@ categories:
 
 | Ingredient            | Amount | Notes |
 | --------------------- | ------ | ----- |
-| Instant Pudding Mix   | 1      | Lemon flavor |
-| Duncan Hines Cake Mix | 1      | Lemon flavor |
+| Instant Pudding Mix   | 1 Box  | Jello brand, lemon |
+| Duncan Hines Cake Mix | 1 Box  | Lemon |
 | Eggs                  | 4      | |
-| Sour Cream            | 1 Cup  | Or milk |
-| Cooking Oil           | ¾ Cup  | |
-| Powdered Sugar        |        | For dusting |
+| Sour Cream            | 1 Cup  | |
+| Milk                  | 1 Cup  | Or use instead of sour cream |
+| Cooking Oil           | ½ Cup  | |
+| Powdered Sugar        |        | For the finished cake |
 
 ## Method
 
-1. Beat eggs, then add sour cream
-1. Add pudding mix and beat well
-1. Add cake mix slowly and beat
-1. Beat on high speed for 5 minutes
-1. Add cooking oil last and mix in
-1. Pour into a greased and floured 10-inch tube pan
-1. Bake at 350°F for 45–55 minutes
-1. Dust with powdered sugar after baking
+1. Preheat oven to 350°F
+1. Grease and flour a 10-inch tube pan
+1. Break the eggs into the bowl of an electric mixer
+1. Add the sour cream (or milk) and mix at half speed
+1. Add the dry pudding mix and beat
+1. Slowly add the dry cake mix, then beat on high speed for 5 minutes
+1. Mix in the cooking oil last
+1. Pour the batter into the pan
+1. Bake 45–55 minutes
+1. Sprinkle powdered sugar on the cake after baking
 
 ## Notes From Gran
 
@@ -41,7 +44,5 @@ categories:
 
 ## Modern Notes
 
-* This is a classic 1970s "dump cake" style recipe using boxed mixes — the pudding mix makes it extra moist -- Claude (AI)
-* Use matching flavors for the pudding and cake mix (lemon with lemon), or mix and match (lemon pudding with yellow cake) -- Claude (AI)
-* The sour cream adds richness and tang — don't substitute milk if you can help it -- Claude (AI)
-
+* Use the pudding and cake mixes dry, straight from the box. Do not make them up according to the package directions -- Claude (AI)
+* Cake mix boxes are smaller now than they were in the 1970s, so the cake may be a little smaller and may be done sooner -- Claude (AI)

@@ -8,7 +8,6 @@ categories:
   - Machine Transcribed
   - Dessert
   - Cakes
-  - Soup
   - Baked
   - Ovo-Lacto Vegetarian
 ---
@@ -16,44 +15,53 @@ categories:
 
 ## Ingredients
 
-| Ingredient          | Amount  | Notes |
-| ------------------- | ------- | ----- |
-| Butter              | 2 Tbsp  | |
-| Sugar               | 1 Cup   | |
-| Egg                 | 1       | |
-| Baking Soda         | ½ tsp   | |
-| Tomato Soup         | 1 Can   | Campbell's |
-| Flour               | 1½ Cups | |
-| Cinnamon            | 1 tsp   | |
-| Cloves              | ½ tsp   | |
-| Nutmeg              | ½ tsp   | |
-| Raisins             | 1 Cup   | |
-| Chopped Nuts        | 1 Cup   | |
-| Cream Cheese        | 1       | Small pkg, for icing |
-| Butter              | 1 Tbsp  | For icing |
-| Confectioners Sugar |         | For icing |
+#### Cake
+
+| Ingredient   | Amount  | Notes |
+| ------------ | ------- | ----- |
+| Butter       | 2 Tbsp  | |
+| Sugar        | 1 Cup   | |
+| Egg          | 1       | |
+| Baking Soda  | 1 tsp   | |
+| Tomato Soup  | 1 Can   | Campbell's |
+| Flour        | 1½ Cups | |
+| Salt         | 1 tsp   | |
+| Cinnamon     | 1 tsp   | |
+| Cloves       | ½ tsp   | Ground |
+| Nutmeg       | ½ tsp   | |
+| Ginger       | ½ tsp   | Ground |
+| Raisins      | 1 Cup   | |
+| Chopped Nuts | 1 Cup   | |
+
+#### Cream Cheese Icing
+
+| Ingredient          | Amount          | Notes |
+| ------------------- | --------------- | ----- |
+| Cream Cheese        | 1 Small Package | |
+| Vanilla             | 1 tsp           | |
+| Confectioners Sugar |                 | Enough to make a spreadable icing |
 
 ## Method
 
-1. Cream 2 Tbsp butter and sugar together
-1. Add egg and beat well
-1. Dissolve baking soda in the can of tomato soup
-1. Add the soup mixture to the butter, sugar, and egg
-1. Add flour, cinnamon, cloves, and nutmeg and mix well
-1. Stir in raisins and chopped nuts
-1. Bake at 375°F for about 45 minutes
-1. For the icing: mix cream cheese and 1 Tbsp butter together
+1. Preheat oven to 375°F
+1. Grease and flour a cake pan
+1. Cream the butter and sugar together (beat until light and fluffy)
+1. Add the egg and beat well
+1. Stir the baking soda into the undiluted tomato soup until dissolved. It will foam up, so use a bowl with room to spare
+1. Add the soup to the butter, sugar, and egg mixture
+1. Add the flour, salt, cinnamon, cloves, nutmeg, ginger, raisins, and nuts, and mix well
+1. Pour into the pan
+1. Bake ¾ hour (45 minutes)
+1. For the icing, mix the cream cheese and vanilla
 1. Add confectioners sugar until the icing is thick enough to spread
-1. Frost the cooled cake
+1. Let the cake cool, then spread with the icing
 
 ## Notes From Gran
 
-* 1922
+* 1929
 
 ## Modern Notes
 
-* Tomato soup cake was a Depression-era classic — the soup adds moisture, acidity, and a subtle tang without any tomato flavor -- Claude (AI)
-* The warm spices completely mask any tomato taste -- Claude (AI)
-* This recipe dates to 1922, predating the Depression — it was already a popular frugal recipe -- Claude (AI)
-* Use one standard 10.75 oz can of Campbell's condensed tomato soup, undiluted -- Claude (AI)
-
+* Gran does not give a pan size. A 9-inch square pan is a reasonable choice. Start checking for doneness at about 35 minutes, since the time depends on the pan -- Claude (AI)
+* Use a regular 10¾ oz can of condensed soup, straight from the can with no water added -- Claude (AI)
+* A "small package" of cream cheese was 3 oz. That is a bit less than half of a standard 8 oz block today -- Claude (AI)

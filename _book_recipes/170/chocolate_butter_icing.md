@@ -19,19 +19,17 @@ categories:
 | --------------------- | --------- | ----- |
 | Butter                | 4 Tbsp    | |
 | Unsweetened Chocolate | 2 Squares | |
-| Hot Water             |           | |
 | Confectioners Sugar   | 2 Cups    | |
-| Cocoa                 | 2 Tbsp    | |
+| Cream                 | 4 Tbsp    | Plus more to thin the icing |
 | Vanilla               | 1 tsp     | |
-| Cream                 |           | As needed for consistency |
 
 ## Method
 
-1. Melt 4 Tbsp butter and 2 squares unsweetened chocolate over hot water
-1. Stir in 2 cups confectioners sugar and 2 Tbsp cocoa
-1. Place over hot water on lowest heat for 10–15 minutes
-1. Remove from heat and stir in 1 tsp vanilla
-1. If icing thickens, add more cream to keep it smooth and glossy
+1. Melt the butter and chocolate over hot water, in a double boiler or a bowl set over a pot of hot water
+1. Stir in the confectioners sugar and cream
+1. Leave over the hot water on low heat for 10–15 minutes
+1. Remove from the hot water and stir in the vanilla
+1. As the icing thickens, add more cream to keep it smooth and glossy
 1. Spread on cake
 
 ## Notes From Gran
@@ -40,7 +38,4 @@ categories:
 
 ## Modern Notes
 
-* This is a cooked chocolate butter icing — heating it over water gives a smoother, glossier finish than a raw buttercream -- Claude (AI)
-* 2 squares of unsweetened chocolate is 2 oz -- Claude (AI)
-* The brief cooking step melts the sugar for a fudge-like texture -- Claude (AI)
-
+* Baking chocolate squares were 1 oz each, so this is 2 oz. Check the wrapper, because the pieces in many bars are smaller now -- Claude (AI)

@@ -3,7 +3,7 @@ layout: recipe
 page: "164"
 recipe: 164/toffee_cake
 page_order: 1
-from: M. Allan
+from: M. Allen
 categories:
   - Machine Transcribed
   - Dessert
@@ -15,36 +15,35 @@ categories:
 
 ## Ingredients
 
-| Ingredient       | Amount | Notes |
-| ---------------- | ------ | ----- |
-| Sugar            | ¾ Cup  | For cinnamon topping |
-| Cinnamon         | 1 tsp  | For cinnamon topping |
-| Flour            | 2 Cups | |
-| Sugar            | 1 Cup  | |
-| Baking Powder    | 1½ tsp | |
-| Baking Soda      | 1 tsp  | |
-| Vanilla          | 1 tsp  | |
-| Sour Cream       | 1 Cup  | |
-| Butter           | ½ Cup  | |
-| Eggs             | 2      | |
-| Chocolate Chips  | ¾ Cup  | For topping |
-| Small Heath Bars | 6      | chopped |
-| Melted Butter    | ½ Cup  | For topping |
+| Ingredient         | Amount    | Notes |
+| ------------------ | --------- | ----- |
+| Sugar              | ¼ + 1 Cup | |
+| Cinnamon           | 1 tsp     | |
+| Flour              | 2 Cups    | |
+| Baking Powder      | 1½ tsp    | |
+| Baking Soda        | 1 tsp     | |
+| Vanilla            | 1 tsp     | |
+| Sour Cream         | 1 Cup     | |
+| Butter             | ½ + ½ Cup | Melt the second ½ Cup for the topping |
+| Eggs               | 2         | |
+| Chopped Nuts       | ¼ Cup     | |
+| Chopped Heath Bars | 6         | Small bars |
 
 ## Method
 
-1. Combine ¾ cup sugar and 1 tsp cinnamon, set aside for topping
-1. Sift flour, 1 cup sugar, baking powder, and baking soda together
-1. Add vanilla, sour cream, butter, and eggs
-1. Beat at low speed until combined, then beat at medium speed for 3 minutes
+1. Preheat oven to 325°F
 1. Grease and flour a large tube pan
-1. Pour ⅔ of the batter into the pan
-1. Sprinkle with half of the cinnamon-sugar mixture
-1. Spoon the remaining batter on top
-1. Mix chocolate chips, chopped Heath bars, and melted butter together
-1. Sprinkle the toffee-chocolate mixture over the batter, then sprinkle remaining cinnamon-sugar on top
-1. Bake at 325°F for 45–50 minutes or until done
-1. Cool upright in pan for 15 minutes, then remove from pan
+1. Combine ¼ cup of the sugar with the cinnamon and set aside
+1. Put the flour, remaining 1 cup sugar, baking powder, baking soda, vanilla, sour cream, ½ cup butter, and eggs in a mixing bowl
+1. Blend at low speed until combined, then beat 3 minutes at medium speed
+1. Spoon half of the batter into the pan
+1. Sprinkle with half of the cinnamon sugar
+1. Spoon in the rest of the batter
+1. Top with the chopped nuts, the chopped Heath bars, and the ½ cup melted butter
+1. Sprinkle with the remaining half of the cinnamon sugar
+1. Bake 45–50 minutes, or until done (a toothpick stuck into the middle comes out clean)
+1. Cool upright in the pan for 15 minutes
+1. Remove from the pan
 
 ## Notes From Gran
 
@@ -52,7 +51,6 @@ categories:
 
 ## Modern Notes
 
-* This is a coffee cake-style toffee cake with a cinnamon swirl and a Heath bar crunch topping -- Claude (AI)
-* Heath bars can be replaced with any toffee bits — Skor bars also work well -- Claude (AI)
-* The sour cream keeps this cake very moist -- Claude (AI)
-
+* Soften the ½ cup of butter that goes into the batter first, so it blends in without lumps -- Claude (AI)
+* Heath bars are thin bars of crunchy toffee covered in chocolate -- Claude (AI)
+* "Cool upright" means leave the pan right side up. Some tube pan cakes, such as angel food, are cooled upside down -- Claude (AI)

@@ -3,7 +3,7 @@ layout: recipe
 page: "161"
 recipe: 161/fresh_orange_cake
 page_order: 2
-from: M. Allan
+from: M. Allen
 categories:
   - Machine Transcribed
   - Dessert
@@ -15,34 +15,44 @@ categories:
 
 ## Ingredients
 
+#### Cake
+
 | Ingredient         | Amount | Notes |
 | ------------------ | ------ | ----- |
 | Butter             | ¾ Cup  | |
 | Sugar              | 2 Cups | |
 | Eggs               | 3      | |
-| Milk               | ¾ Cup  | |
+| Milk               | 1 Cup  | |
 | Flour              | 3 Cups | |
 | Baking Powder      | 1½ tsp | |
 | Salt               | 1 tsp  | |
 | Vanilla            | 1 tsp  | |
 | Chopped Nuts       | 1 Cup  | |
 | White Raisins      | 1 Cup  | |
-| Grated Orange Rind | 1      | |
-| Orange Juice       | 2      | For glaze |
-| Sugar              | ½ Cup  | For glaze |
+| Grated Orange Rind |        | From 1 orange |
+
+#### Syrup
+
+| Ingredient | Amount | Notes |
+| ---------- | ------ | ----- |
+| Sugar      | ½ Cup  | |
+| Oranges    | 2      | Juice and meat |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Add eggs and beat well
-1. Sift flour, baking powder, and salt together
-1. Add dry ingredients alternately with milk
-1. Stir in vanilla, chopped nuts, white raisins, and grated orange rind
-1. Pour into a greased and floured large tube pan
-1. Bake at 350°F for 1¼ hours or until cake is done
-1. While still warm, mix the juice of 2 oranges with ½ cup sugar to make a syrup
-1. Pour the orange syrup on top of the cake while it is still in the pan
-1. Let the cake absorb the syrup before serving
+1. Preheat oven to 350°F.
+1. Grease and flour a large tube pan.
+1. Cream the butter and sugar together (beat until light and fluffy).
+1. Add the eggs and beat well.
+1. Sift the flour, baking powder, and salt together.
+1. Add the flour mixture to the butter mixture a little at a time, alternating with the milk.
+1. Stir in the vanilla, chopped nuts, white raisins, and grated orange rind.
+1. Pour into the prepared pan.
+1. Bake for 1¼ hours or until done.
+1. When the cake is done, mix ½ cup sugar with the juice and meat (pulp) of 2 oranges.
+1. Heat to make a syrup.
+1. Pour the syrup on top of the cake while it is warm.
+1. Let the syrup soak through before serving.
 
 ## Notes From Gran
 
@@ -50,7 +60,7 @@ categories:
 
 ## Modern Notes
 
-* This is a classic orange pound-style cake soaked with fresh orange syrup -- Claude (AI)
-* Use golden raisins (sultanas) for the white raisins -- Claude (AI)
-* The orange syrup soaks in best while the cake is still warm — poke a few holes with a skewer for even absorption -- Claude (AI)
-
+* Gran lists the cake ingredients without mixing instructions; the mixing steps here follow the usual method for a butter cake -- Claude (AI)
+* It is done when a toothpick poked into the thickest part comes out clean -- Claude (AI)
+* Poking holes in the warm cake with a skewer helps the syrup soak in -- Claude (AI)
+* White raisins are golden raisins (sultanas) -- Claude (AI)

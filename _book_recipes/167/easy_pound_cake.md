@@ -17,10 +17,10 @@ categories:
 | Ingredient        | Amount  | Notes |
 | ----------------- | ------- | ----- |
 | Flour             | 2¼ Cups | |
-| Sugar             | 1½ Cups | |
+| Sugar             | 2 Cups  | |
 | Salt              | ½ tsp   | |
-| Baking Soda       | ¼ tsp   | |
-| Grated Lemon Rind | 1 tsp   | optional |
+| Baking Soda       | ½ tsp   | |
+| Grated Lemon Peel | 1 tsp   | Optional |
 | Vanilla           | 1 tsp   | |
 | Softened Butter   | 1 Cup   | |
 | Sour Cream        | 1 Cup   | |
@@ -28,14 +28,15 @@ categories:
 
 ## Method
 
-1. Combine flour, sugar, salt, and baking soda in a mixer bowl
-1. Add lemon rind, vanilla, softened butter, and sour cream
-1. Add eggs
+1. Preheat oven to 325°F
+1. Grease and flour a 10-inch tube pan
+1. Put all of the ingredients in a mixer bowl
 1. Blend at low speed until combined
-1. Beat at medium speed for 3 minutes
-1. Pour into a greased and floured 10-inch tube pan
-1. Bake at 325°F for 1 hour or until done
-1. Cool on a rack for 15 minutes, then remove from pan
+1. Beat 3 minutes at medium speed
+1. Pour into the tube pan
+1. Bake 1 hour, or until done (a toothpick stuck into the middle comes out clean)
+1. Cool in the pan on a rack for 15 minutes
+1. Remove from the pan
 
 ## Notes From Gran
 
@@ -43,7 +44,4 @@ categories:
 
 ## Modern Notes
 
-* This is a one-bowl sour cream pound cake — everything goes in together for easy mixing -- Claude (AI)
-* The sour cream gives the cake extra moisture and a tender crumb -- Claude (AI)
-* The baking soda reacts with the sour cream for a slight lift -- Claude (AI)
-
+* Grate only the yellow part of the lemon peel. The white part underneath is bitter -- Claude (AI)
