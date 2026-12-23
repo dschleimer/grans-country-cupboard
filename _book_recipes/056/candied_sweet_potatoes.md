@@ -9,6 +9,7 @@ categories:
   - Thanksgiving
   - Baked
   - Ovo-Lacto Vegetarian
+  - Side Dish
   - Human Transcribed
 ---
 # Candied Sweet Potatoes
@@ -25,6 +26,7 @@ categories:
 | Brown Sugar           | ¼ cup  | |
 
 ## Method
+
 1. Preheat oven to 325 °F if baking
 1. Cook sweet potatoes
 1. Combine ingredients
@@ -37,5 +39,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The recipe starts with cooked sweet potatoes but doesn't say how to cook them. Boiling or baking until tender, then peeling, is typical -- Claude (AI)

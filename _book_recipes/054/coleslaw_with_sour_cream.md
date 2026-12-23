@@ -10,6 +10,7 @@ categories:
   - No Cook
   - Salad
   - Chilled
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Coleslaw with Sour Cream

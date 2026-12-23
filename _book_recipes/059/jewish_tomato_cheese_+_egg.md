@@ -3,12 +3,14 @@ layout: recipe
 page: "059"
 recipe: 059/jewish_tomato_cheese_+_egg
 page_order: 2
-from: Mrs. Gilbert Margate
+from: Mrs. Gilbert - Margate
 categories:
   - Vegetables
   - Side Dish
   - Pan Fried
   - Boiled
+  - Eggs
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Jewish Tomato, Cheese + Egg
@@ -40,5 +42,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Margate is most likely Margate, New Jersey, which is named elsewhere in the cookbook -- Claude (AI)

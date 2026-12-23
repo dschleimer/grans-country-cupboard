@@ -36,12 +36,13 @@ categories:
 1. Place Cauliflower in casserole dish stem down
 1. Pour Cheddar soup over top of casserole
 1. Add Seasoned Salt and Pepper
+1. Dot with butter (scatter small pieces over the top)
 1. Bake until soup is hot
 
 ## Notes From Gran
+
 * Tim likes this
 
 ## Modern Notes
 
-* 
-
+* "Undiluted" means straight from the can, without the milk or water the label calls for -- Claude (AI)

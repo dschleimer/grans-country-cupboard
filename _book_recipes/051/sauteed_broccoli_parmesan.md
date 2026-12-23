@@ -8,6 +8,8 @@ categories:
   - Side Dish
   - Pan Fried
   - Boiled
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Sautéed Broccoli Parmesan
@@ -24,7 +26,7 @@ categories:
 
 ## Method
 
-1. Soak fresh broccoli in cold salted water for 1 minute
+1. Soak fresh broccoli in cold salted water for 10 minutes
 1. Drain
 1. Cook about 20 minutes until almost tender
 1. While broccoli is cooking break up bacon into pieces and fry
@@ -40,5 +42,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Skip the soaking step if you are using frozen broccoli -- Claude (AI)

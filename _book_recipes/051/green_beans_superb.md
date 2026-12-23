@@ -33,18 +33,18 @@ categories:
 
 ## Method
 
-1. Cook beans
+1. Cook beans, saving ½ cup of the bean liquor (cooking liquid)
 1. While beans are cooking, chop Onions and Green Peppers
 1. Chop Pimento
 1. Grate Cheese
-1. When beans are ready, sautee Onions and Green Peppers in butter
+1. When beans are ready, saute Onions and Green Peppers in butter
 1. Add beans and remaining ingredients to Onions and Green Peppers
 1. Stir until Cheese melts
 
 ## Notes From Gran
+
 * Serves 6
 
 ## Modern Notes
 
-* 
-
+* For a smoother sauce, stir the flour into the butter, onions, and peppers first, then slowly stir in the milk and bean liquor and cook until thick before adding the rest -- Claude (AI)

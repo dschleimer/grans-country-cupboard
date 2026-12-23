@@ -23,6 +23,7 @@ categories:
 | Eggs       | 2       | |
 | Milk       | ¼ cup   | |
 | Corn Meal  | ½ cup   | |
+| Frying Fat |         | ½ inch deep in pan |
 
 ## Method
 
@@ -32,7 +33,7 @@ categories:
 1. Add milk and corn meal to eggs to make a batter
 1. Dip tomato slices into batter
 1. Heat ½ inch of fat
-1. Fry Tomato slices about 2 minutes, turning once to brown each side
+1. Fry Tomato slices until golden brown, then turn once to brown the second side, about 2 minutes
 1. Drain on paper
 
 ## Notes From Gran
@@ -41,5 +42,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The recipe doesn't name a frying fat; vegetable oil or shortening is typical -- Claude (AI)

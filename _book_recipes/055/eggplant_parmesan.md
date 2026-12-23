@@ -9,6 +9,8 @@ categories:
   - Side Dish
   - Pan Fried
   - Boiled
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Eggplant Parmesan
@@ -42,5 +44,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Unlike the usual breaded and layered eggplant Parmesan, this is a stovetop stew -- Claude (AI)
+* The recipe doesn't say how to cut the onion and green pepper; chop them before browning -- Claude (AI)

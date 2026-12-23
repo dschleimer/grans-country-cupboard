@@ -44,5 +44,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give a size for the can of corn. "Crushed" corn is most likely what is sold today as cream-style corn -- Claude (AI)
+* The pan of hot water (a water bath) keeps the heat gentle so that the eggs set smoothly instead of curdling -- Claude (AI)

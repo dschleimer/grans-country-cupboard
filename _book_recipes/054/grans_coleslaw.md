@@ -10,6 +10,7 @@ categories:
   - No Cook
   - Salad
   - Chilled
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Gran's Coleslaw
@@ -24,7 +25,7 @@ categories:
 | Pepper            |            | |
 | Accent            | Few shakes | This is MSG, sold as [Ac'cent](https://accentflavor.com/) today |
 | Coleslaw Dressing | ½ bottle   | Recipe calls for Kraft Dressing |
-| Mayonnaise        | 1 cup      | Recipe calls for Blue Ribbon dressing |
+| Mayonnaise        | 1 cup      | Recipe calls for Blue Ribbon mayonnaise (Hellmann's) |
 | Lemon Juice       | 2 Tbsp     | |
 | Sugar             | Pinch      | Optional - if needed |
 
@@ -38,9 +39,8 @@ categories:
 
 ## Notes From Gran
 
-* 
+* Try Real-Lem in place of lemon juice
 
 ## Modern Notes
 
-* 
-
+* "Real-Lem" is ReaLemon, a brand of bottled lemon juice -- Claude (AI)

@@ -11,6 +11,8 @@ categories:
   - Pan Fried
   - Boiled
   - Baked
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Stuffed Green Peppers
@@ -27,6 +29,7 @@ categories:
 | Seasoned Pepper      | To Taste | |
 | Garlic Powder        | To Taste | |
 | Rice                 | 2 cups   | |
+| Water                | 4 cups   | For cooking rice |
 | Sugar                | 1 tsp    | |
 | Ragu Sauce           | 2 cups   | |
 | Grated Cheese        |          | Optional |
@@ -35,7 +38,7 @@ categories:
 
 1. Preheat oven to 350 °F
 1. Cut tops off green peppers, and cut peppers in half lengthwise
-1. Set aside peppers halves
+1. Set aside pepper halves
 1. Cut up pepper tops
 1. Cut up onions
 1. Brown beef, onions and cut up pepper tops
@@ -46,6 +49,7 @@ categories:
 1. Mix well and fill pepper halves
 1. Place stuffed peppers in oven-safe pan
 1. Add ½ inch of water
+1. Cover tightly with foil
 1. Bake for 1 hour
 1. If desired, place a little grated cheese on each pepper
 

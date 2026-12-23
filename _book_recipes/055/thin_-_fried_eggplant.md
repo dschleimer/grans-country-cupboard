@@ -9,6 +9,7 @@ categories:
   - Side Dish
   - Breaded
   - Pan Fried
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Thin - Fried Eggplant
@@ -43,5 +44,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Crisco is solid vegetable shortening. A neutral cooking oil also works for frying -- Claude (AI)

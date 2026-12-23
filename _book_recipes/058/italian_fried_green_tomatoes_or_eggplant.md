@@ -9,6 +9,7 @@ categories:
   - Side Dish
   - Battered
   - Deep Fried
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Italian Fried Green Tomatoes or Eggplant
@@ -17,7 +18,7 @@ categories:
 
 | Ingredient | Amount | Notes |
 | ---------- | ------ | ----- |
-| Tomatoes   |        | |
+| Tomatoes   |        | Green |
 | Eggplant   |        | Optional - may substitute for Tomatoes |
 | Flour      |        | |
 | Egg        |        | |
@@ -32,7 +33,7 @@ categories:
 1. Sprinkle Tomato slices with flour
 1. Beat egg and add a little milk
 1. Dip tomato slices in egg mixture
-1. Remove tomatoes from egg mixture and then salt
+1. Remove tomatoes from egg mixture and then salt lightly
 1. Fry gently in deep hot Oil
 1. Turn only once to brown second side
 1. Lay on paper towel to drain
@@ -43,5 +44,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Salad oil" is a mild vegetable oil -- Claude (AI)

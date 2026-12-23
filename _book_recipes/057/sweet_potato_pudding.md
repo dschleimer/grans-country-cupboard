@@ -9,24 +9,25 @@ categories:
   - Side Dish
   - Thanksgiving
   - Baked
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Sweet Potato Pudding
 
 ## Ingredients
 
-| Ingredient              | Amount | Notes |
-| ----------------------- | ------ | ----- |
+| Ingredient         | Amount | Notes |
+| ------------------ | ------ | ----- |
 | Raw Sweet Potatoes | 2 cups | Grated |
-| Melted Butter           | ¼ cup  | |
-| Lemon Juice             | 1 tsp  | |
-| Ginger                  | pinch  | |
-| Cinnamon                | pinch  | |
-| Ground Cloves           | pinch  | |
-| Salt                    | ½ tsp  | |
-| Brown Sugar             | 1 cup  | |
-| Eggs                    | 2      | |
-| Pecans                  | ½ cup  | Optional - Pieces or meal |
+| Melted Butter      | ¼ cup  | |
+| Lemon Juice        | 1 tsp  | |
+| Ginger             | pinch  | |
+| Cinnamon           | pinch  | |
+| Ground Cloves      | pinch  | |
+| Salt               | ½ tsp  | |
+| Brown Sugar        | 1 cup  | |
+| Eggs               | 2      | |
+| Pecans             | ½ cup  | Optional - Pieces or meal |
 
 ## Method
 
