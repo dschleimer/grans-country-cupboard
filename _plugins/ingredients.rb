@@ -90,13 +90,13 @@ module Ingredients
         # -----------------------------------------------------------------
 
         def title_case(raw)
-            parts = raw.split(/[^a-zA-Z0-9_']/)
+            parts = raw.split(/[^\p{L}\p{N}_']/)
             result = raw.dup
             parts.each do |part|
                 next if part.empty?
                 capitalized = part[0].upcase + part[1..]
                 result.sub!(
-                    /(?<![a-zA-Z0-9_'])#{Regexp.escape(part)}(?![a-zA-Z0-9_'])/,
+                    /(?<![\p{L}\p{N}_'])#{Regexp.escape(part)}(?![\p{L}\p{N}_'])/,
                     capitalized
                 )
             end
