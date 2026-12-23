@@ -10,6 +10,8 @@ categories:
   - Chowder
   - Boiled
   - Pan Fried
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Corn Chowder
@@ -47,9 +49,8 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Salt pork is salt-cured, unsmoked fatty pork; the soak in boiling water draws out some of the salt -- Claude (AI)

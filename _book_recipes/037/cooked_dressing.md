@@ -20,7 +20,7 @@ categories:
 | Sugar       | 4 Tbsp     | |
 | Salt        | 2 tsp      | |
 | Flour       | 4 Tbsp     | |
-| Dry Mustard | 3 tsp      | |
+| Dry Mustard | 2 tsp      | |
 | Cayenne     | Few grains | |
 | Eggs        | 4          | Yolks only - slightly beaten |
 | Milk        | 1½ cups    | |
@@ -39,9 +39,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* A double boiler is a pan set over a second pan of simmering water, which heats gently enough to keep the egg yolks from scrambling; a heatproof bowl over a saucepan works too -- Claude (AI)
+* Gran doesn't say which vinegar she means by "mild"; one with lower acidity, such as rice vinegar, fits the description -- Claude (AI)

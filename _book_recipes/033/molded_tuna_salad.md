@@ -24,7 +24,7 @@ categories:
 | Milk                 | ½ cup   | Recipe calls for "rich milk" presumably whole milk |
 | Grated Onion         | 1 Tbsp  | |
 | Celery               | ½ cup   | Finely cut |
-| Seasoned Salt        | ¼ Tsp   | |
+| Seasoned Salt        | ¼ tsp   | |
 | Pepper               | ¼ tsp   | Black Pepper |
 | Diced Green Pepper   | 2 Tbsp  | |
 | Eggs                 | 3       | Hard Boiled - Diced |
@@ -46,9 +46,9 @@ categories:
 1. Turn mold out onto lettuce
 
 ## Notes From Gran
+
 * Serves 8-10
 
 ## Modern Notes
 
-* 
-
+* Tuna cans have shrunk since this was written, and most are now 5 oz. Three of them come close to the two 7 oz cans called for -- Claude (AI)

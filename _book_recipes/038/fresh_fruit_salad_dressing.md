@@ -22,7 +22,7 @@ categories:
 | Sugar         | 4 Tbsp | |
 | Butter        | 2 Tbsp | |
 | Eggs          | 2      | Well beaten |
-| Whipped cream | 1 cup  | |
+| Whipped Cream | 1 cup  | |
 
 ## Method
 
@@ -34,9 +34,10 @@ categories:
 1. Add 1 cup whipped cream
 
 ## Notes From Gran
+
 * Gran thinks it's delicious
 
 ## Modern Notes
 
-* 
-
+* To keep the eggs from scrambling, slowly whisk a little of the hot vinegar mixture into them before adding them to the saucepan, then stir constantly over low heat -- Claude (AI)
+* Read literally, this is 1 cup of cream measured after whipping, which takes about ½ cup of heavy cream -- Claude (AI)

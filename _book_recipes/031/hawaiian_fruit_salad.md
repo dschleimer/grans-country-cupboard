@@ -5,17 +5,18 @@ recipe: 031/hawaiian_fruit_salad
 page_order: 1
 categories:
   - Salad
-  - Cold Salad
+  - Chilled
   - Party Food
   - No Cook
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Hawaiian Fruit Salad
 
 ## Ingredients
 
-
 #### For Salad
+
 | Ingredient          | Amount  | Notes |
 | ------------------- | ------- | ----- |
 | Pineapple           | 1 large | Ripe |
@@ -27,17 +28,19 @@ categories:
 | Melon               |         | Optional - Balls |
 
 #### For Dressing
+
 | Ingredient    | Amount | Notes |
 | ------------- | ------ | ----- |
 | Orange Juice  | 2 Tbsp | Frozen Concentrate - thawed |
-| Salt          | ¾ Tsp  | |
-| Sugar         | ½ Tsp  | |
+| Salt          | ¾ tsp  | |
+| Sugar         | ½ tsp  | |
 | Lemon Juice   | 1 Tbsp | |
-| Tabasco Sauce | ½ tsp  | |
+| Tabasco Sauce | ¼ tsp  | |
 | Mayonnaise    | ½ cup  | |
 | Sour Cream    | ½ cup  | |
 
 ## Method
+
 1. Section grapefruit and oranges
 1. Halve strawberries if using
 1. Ball melon if bought whole
@@ -52,6 +55,7 @@ categories:
 1. Serve dressing with Fruit Salad
 
 ## Notes From Gran
+
 * Makes 6 servings
 
 ## Modern Notes

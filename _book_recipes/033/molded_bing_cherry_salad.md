@@ -24,6 +24,7 @@ categories:
 | Pecans               | ½ cup    | Optional - Chopped |
 
 ## Method
+
 1. Chop pecans if desired
 1. Make jello as directed
 1. Let jello set for a little while
@@ -31,13 +32,14 @@ categories:
 1. Add a little cream to make cream cheese smooth
 1. After jello has set, whip together jello and cheese
 1. Add cherries
-1. Add chopped pecans if desired 
-1. let set until firm
+1. Add chopped pecans if desired
+1. Let set until firm
 
 ## Notes From Gran
+
 * Gran uses the juice from cherries in place of cold water \[when making the Jello\], and adds more water to make full amount
 
 ## Modern Notes
 
-* 
-
+* A large package of Jello is 6 oz -- Claude (AI)
+* Drain the cherries before adding them, and save the juice if you want to use it in the Jello as Gran did -- Claude (AI)

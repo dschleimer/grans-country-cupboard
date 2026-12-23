@@ -40,5 +40,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* ½ pint is 1 cup -- Claude (AI)

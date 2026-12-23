@@ -23,13 +23,13 @@ categories:
 | -------------------- | ----------- | ----- |
 | Unflavored Gelatin   | 6 envelopes | |
 | Tomato Juice         | 6 cups      | Divided |
-| Lemon Juice          | ⅔ cups      | |
+| Lemon Juice          | ⅔ cup       | |
 | Salt                 | 1½ tsp      | |
 | Worcestershire Sauce | 1 Tbsp      | |
 | Horseradish          | ⅓ cup       | |
 | Mayonnaise           | 3 cups      | |
-| Cooked Shrimp       | 6 cups      | Total of 6 cups cooked seafood |
-| Cooked Crab       | 6 cups      | Total of 6 cups cooked seafood |
+| Cooked Shrimp        | 6 cups      | Total of 6 cups cooked seafood |
+| Cooked Crab          | 6 cups      | Total of 6 cups cooked seafood |
 | Cooked Lobster       | 6 cups      | Total of 6 cups cooked seafood |
 | Chopped Celery       | 3 cups      | |
 
@@ -45,12 +45,13 @@ categories:
 1. Add seafood and celery
 1. Turn into two 8 cup molds
 1. Chill until firm
-1. Unmold 
+1. Unmold
 
 ## Notes From Gran
+
 * Serve with salad greens
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't say so, but unflavored gelatin has to dissolve completely or the mold won't set evenly; stir over the heat until no grains are visible -- Claude (AI)
+* Horseradish here most likely means the prepared kind sold in jars, not freshly grated root -- Claude (AI)

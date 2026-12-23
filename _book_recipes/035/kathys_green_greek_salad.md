@@ -6,7 +6,7 @@ page_order: 2
 from: Elizabeth McGinley Barmeyer
 categories:
   - Salad
-  - Cold Salad
+  - Chilled
   - No Cook
   - Ovo-Lacto Vegetarian
   - Human Transcribed
@@ -34,20 +34,19 @@ categories:
 
 1. Tear lettuce into large bowl
 1. Slice cucumber and add to bowl
-1. Chop onion or scallions and add to bowl 
+1. Chop onion or scallions and add to bowl
 1. Add oil, and garlic salt
 1. Add vinegar
 1. Add artichoke hearts and olives
 1. Add croutons
 1. Toss if desired
-1. Sprinkle chopped egg overall
+1. Sprinkle chopped egg over all
 1. Grind pepper on top
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+*

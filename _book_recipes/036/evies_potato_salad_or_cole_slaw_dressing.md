@@ -6,8 +6,9 @@ page_order: 3
 categories:
   - Salad Dressing
   - Salad
-  - Cold Salad
   - Boiled
+  - Condiment
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Evie's Potato Salad or Cole Slaw Dressing
@@ -19,10 +20,10 @@ categories:
 | Beaten Egg    | 1        | |
 | Sugar         | 3 Tbsp   | |
 | Vinegar       | 3 Tbsp   | |
-| Dried Mustard | ½ Tsp    | |
+| Dried Mustard | ½ tsp    | |
 | Salt          | To taste | |
 | Pepper        | To taste | |
-| Mayonnaise    |          | For bulk
+| Mayonnaise    |          | For bulk |
 
 ## Method
 
@@ -32,9 +33,9 @@ categories:
 1. Add mayonnaise for your bulk
 
 ## Notes From Gran
+
 * For potato salad add grated onion, celery cut fine, and 3 boiled eggs grated fine
 
 ## Modern Notes
 
-* 
-
+* Gran gives no cooking time or heat; cook gently, stirring constantly so the egg doesn't scramble, until it thickens, and let it cool before adding the mayonnaise -- Claude (AI)

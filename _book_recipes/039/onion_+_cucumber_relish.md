@@ -38,9 +38,9 @@ categories:
 1. Chill at least 2 hours before serving
 
 ## Notes From Gran
+
 * Serve with slotted spoon
 
 ## Modern Notes
 
-* 
-
+* "Pare" means peel. Running the fork down the peeled cucumber leaves grooves, giving the slices a decorative edge -- Claude (AI)

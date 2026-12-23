@@ -8,9 +8,10 @@ categories:
   - Vegetarian
   - No Cook
   - Ovo-Lacto Vegetarian
+  - Condiment
   - Human Transcribed
 ---
-# Dressing for Molded Fruit Salad
+# Dressing for Molded Fruit Salads
 
 ## Ingredients
 
@@ -23,11 +24,13 @@ categories:
 
 ## Method
 
+1. Stir all ingredients together until smooth
+
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Gran gave only the ingredients; the mixing step was added -- Claude (AI)
+* Confectioner's sugar is also sold as powdered sugar -- Claude (AI)

@@ -3,6 +3,7 @@ layout: recipe
 page: "031"
 recipe: 031/jiffy_tomato_aspic
 page_order: 2
+from: Edna Lowry
 categories:
   - Aspic
   - Boiled
@@ -20,9 +21,9 @@ categories:
 | Lemon Jello         | 1 pkg  | |
 | Vinegar             | 1 Tbsp | |
 | Minced Celery       | 1 cup  | |
-| Minced Green Pepper | 2 Tbsp | |
+| Minced Green Pepper | 3 Tbsp | |
 | Grated Onion        | 1 Tbsp | |
-| Salt                | ½ Tbsp | |
+| Salt                | ½ tsp  | |
 | Mayonnaise          |        | For Serving |
 
 ## Method
@@ -35,9 +36,11 @@ categories:
 1. Chill
 
 ## Notes From Gran
+
 * Serve with Mayonnaise
 
 ## Modern Notes
 
-* 
-
+* Aspic is a savory gelatin, served cold as a salad -- Claude (AI)
+* Gran doesn't give the size of the Jello package. A 3 oz package suits 14 oz (1¾ cups) of juice -- Claude (AI)
+* The contributor's last name is hard to read and could also be "Loury" -- Claude (AI)

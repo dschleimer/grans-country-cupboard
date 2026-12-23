@@ -27,12 +27,12 @@ categories:
 
 #### For Soup
 
-| Ingredient       | Amount  | Notes |
-| ---------------- | ------- | ----- |
-| Salt Pork        | ½ lb    | |
-| Diced Raw Potatoes     | 1 cup   | |
-| Cooked Asparagus | 1½ cups | keep liquid |
-| Hot Milk         | 1 quart | not boiling |
+| Ingredient         | Amount  | Notes |
+| ------------------ | ------- | ----- |
+| Salt Pork          | ½ lb    | |
+| Diced Raw Potatoes | 1 cup   | |
+| Cooked Asparagus   | 1½ cups | Cuts and tips; keep liquid |
+| Hot Milk           | 1 quart | Not boiling |
 
 ## Method
 
@@ -53,10 +53,11 @@ categories:
 1. Add hot milk to soup and serve immediately
 
 ## Notes From Gran
+
 * Good with croutons
 * Serves 4
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't say how to cook the salt pork for 45 minutes; simmering it in water is the likeliest reading for a soup -- Claude (AI)
+* Salt pork is salt-cured, unsmoked fatty pork. It is very salty, so taste before adding any more salt -- Claude (AI)

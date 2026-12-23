@@ -9,6 +9,8 @@ categories:
   - Double Boiler
   - Chilled
   - Salad
+  - Condiment
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Lil's Salad Dressing
@@ -31,7 +33,7 @@ categories:
 1. Separate eggs and discard whites
 1. Beat egg yolks well
 1. Mix butter, sugar, cornstarch, mustard, and beaten egg yolks
-1. Cook in top of double boiler
+1. Cook in top of double boiler, stirring
 1. When it begins to thicken, stir in Half+Half and Vinegar
 1. Stir until very thick
 1. Remove from heat and cool
@@ -39,10 +41,10 @@ categories:
 1. Beat until creamy
 
 ## Notes From Gran
-* Store in an airtight container in refrigerator  until used
+
+* Store in an airtight container in refrigerator until used
 * Thin with sweet or sour cream if needed
 
 ## Modern Notes
 
-* 
-
+* A double boiler is a pan set over a second pan of simmering water, which heats gently enough to keep the egg yolks from scrambling; a heatproof bowl over a saucepan works too -- Claude (AI)

@@ -8,6 +8,7 @@ categories:
   - Vegetarian
   - No Cook
   - Ovo-Lacto Vegetarian
+  - Condiment
   - Human Transcribed
 ---
 # Tossed Salad Dressing
@@ -34,9 +35,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Mazola is a brand of corn oil; 6 fluid oz is ¾ cup -- Claude (AI)
+* Gran wrote only "mustard"; given the tiny amount among the dry seasonings, ground (dry) mustard is the most likely meaning -- Claude (AI)
