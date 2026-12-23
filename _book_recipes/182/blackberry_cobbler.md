@@ -16,37 +16,37 @@ categories:
 
 ## Ingredients
 
-| Ingredient    | Amount          | Notes |
-| ------------- | --------------- | ----- |
-| Blackberries  | 2½ cups         | |
-| Lemon         | ½               | juiced |
-| Butter        | 3 Tblsp         | |
-| Salt          | ¼ tsp           | |
-| Sugar         | ¾ cup + 1 cup   | |
-| Flour         | 1 cup + 2 Tblsp | |
-| Baking powder | 1 tsp           | |
-| Milk          | ½ cup           | |
-| Boiling Water | 1 cup           | |
+| Ingredient    | Amount         | Notes |
+| ------------- | -------------- | ----- |
+| Blackberries  | 2½ Cups        | |
+| Lemon         | ½              | Juiced |
+| Butter        | 3 Tbsp         | |
+| Salt          | ¼ tsp          | |
+| Sugar         | ¾ + 1 Cup      | |
+| Flour         | 1 Cup + 2 Tbsp | |
+| Baking Powder | 1 tsp          | |
+| Milk          | ½ Cup          | |
+| Boiling Water | 1 Cup          | |
 
 ## Method
+
 1. Preheat oven to 350°F.
-2. Grease 8" x 12" x 2" baking dish.
-3. Put blackberries in baking dish.
-4. Sprinkle with lemon juice.
-5. Cream butter, salt, and ¾ cup sugar.
-6. Sift 1 cup flour with baking powder.
-7. Add flour alternately with milk to creamed mix.
-8. Beat until firm, about 3 min. at high speed.
-9. Spread dough evenly over berries.
-10. Sprinkle with 1 cup sugar and 2 Tblsp flour.
-11. Pour boiling water on top of sugar and flour.
-12. Bake for one hour.
+1. Grease an 8 × 12 × 2-inch baking dish.
+1. Put the blackberries in the baking dish.
+1. Sprinkle with the lemon juice.
+1. Cream the butter, salt, and ¾ cup of the sugar (beat them together until well blended).
+1. Sift 1 cup of the flour with the baking powder.
+1. Add the flour mixture to the butter and sugar a little at a time, alternating with the milk.
+1. Beat until firm, about 3 minutes at high speed.
+1. Spread the dough evenly over the berries.
+1. Sprinkle with the remaining 1 cup sugar and 2 Tbsp flour.
+1. Pour the boiling water on top of the sugar and flour.
+1. Bake for 1 hour.
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Pouring boiling water over the top looks like a mistake but is intentional. Do not stir it in. The water carries sugar and flour down to make a sauce with the berries while the top bakes to a crust -- Claude (AI)

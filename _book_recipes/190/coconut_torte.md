@@ -19,7 +19,7 @@ categories:
 | ---------------------- | ------ | ----- |
 | Graham Cracker Crumbs  | 1 Cup  | |
 | Chopped Flaked Coconut | ½ Cup  | |
-| Nuts                   | ½ Cup  | |
+| Chopped Nuts           | ½ Cup  | |
 | Egg Whites             | 4      | |
 | Salt                   | ¼ tsp  | |
 | Vanilla                | 1 tsp  | |
@@ -28,22 +28,22 @@ categories:
 
 ## Method
 
-1. Combine graham cracker crumbs, coconut, and nuts
-1. Beat egg whites until soft peaks form, add salt and vanilla
-1. Gradually add sugar, beating until stiff peaks form and sugar is dissolved
-1. Fold the graham cracker mixture into the egg white mixture
-1. Spread into a well-greased and floured 9-inch pie plate
-1. Bake at 350°F for about 30 minutes
-1. Cool completely
-1. Cut in wedges and top with a scoop of ice cream
+1. Preheat oven to 350°F
+1. Grease a 9-inch pie plate well and dust it with flour
+1. Combine the graham cracker crumbs, coconut, and nuts
+1. Beat the egg whites until soft peaks form (the tips flop over when you lift the beaters)
+1. Add the salt and vanilla
+1. Add the sugar gradually, beating until stiff peaks form and all the sugar is dissolved
+1. Gently fold the crumb mixture into the egg whites
+1. Spread in the pie plate
+1. Bake about 30 minutes
+1. Cool
+1. Cut in wedges and top with scoops of ice cream
 
 ## Notes From Gran
 
-*
+* About 1 pint of ice cream will be enough
 
 ## Modern Notes
 
-* This is a meringue-based torte — crispy on the outside, chewy inside -- Claude (AI)
-* The graham cracker crumbs and coconut give it substance and flavor -- Claude (AI)
-* Must be completely cool before serving or it will collapse -- Claude (AI)
-
+* To check that the sugar has dissolved, rub a little of the egg white between your fingers. It should feel smooth, not gritty -- Claude (AI)

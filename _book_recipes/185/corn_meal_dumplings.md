@@ -6,10 +6,10 @@ page_order: 2
 from: Southern
 categories:
   - Machine Transcribed
-  - Roast
   - Ovo-Lacto Vegetarian
   - Side Dish
   - Boiled
+  - Stovetop
 ---
 # Corn Meal Dumplings
 
@@ -19,21 +19,22 @@ categories:
 | -------------- | ------ | ----- |
 | Flour          | ¾ Cup  | |
 | Corn Meal      | ¼ Cup  | |
-| Baking Powder  | ½ tsp  | |
-| Salt           |        | |
+| Baking Powder  | 1½ tsp | |
+| Salt           | ½ tsp  | |
 | Minced Parsley | 1 Tbsp | |
 | Beaten Egg     | 1      | |
-| Milk           | ½ Cup  | |
-| Cooking Oil    | 1 Tbsp | |
+| Milk           | ⅓ Cup  | |
+| Cooking Oil    | 2 Tbsp | |
 
 ## Method
 
-1. Sift flour, corn meal, baking powder, and salt together
-1. Add minced parsley, beaten egg, milk, and cooking oil
-1. Mix until just blended
-1. Drop by spoonfuls into hot cooking liquid — a pot roast or stew
-1. Cover tight and let dumplings cook for about 15 minutes
-1. Serve alongside the meat
+1. Sift the flour, corn meal, baking powder, and salt together.
+1. Add the minced parsley.
+1. Add the beaten egg and milk.
+1. Stir in the cooking oil and mix until just blended.
+1. Drop by spoonfuls into hot cooking liquid, such as a pot roast or stew.
+1. Cover tight and let the dumplings cook about 15 minutes.
+1. Serve around the meat.
 
 ## Notes From Gran
 
@@ -41,6 +42,4 @@ categories:
 
 ## Modern Notes
 
-* A Southern-style dumpling with cornmeal for extra texture and flavor -- Claude (AI)
-* Do not lift the lid while the dumplings cook — the steam is what cooks them through -- Claude (AI)
-* These work best dropped on top of a simmering stew or pot roast -- Claude (AI)
+* Keep the liquid simmering, and do not lift the lid while the dumplings cook. The trapped steam cooks the tops -- Claude (AI)

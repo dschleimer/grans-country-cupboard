@@ -7,9 +7,9 @@ categories:
   - Machine Transcribed
   - Dessert
   - Cakes
-  - Sauce
-  - Condiment
   - Baked
+  - Chilled
+  - Ovo-Lacto Vegetarian
 ---
 # Applesauce Spice Torte
 
@@ -21,26 +21,30 @@ categories:
 | Fine Graham Cracker Crumbs    | 1 Cup  | |
 | Thawed Frozen Whipped Topping | 4 Cups | |
 | Applesauce                    | 1 Cup  | |
-| Chopped Nuts                  | ½ Cup  | |
+| Finely Chopped Nuts           | ½ Cup  | |
 
 ## Method
 
-1. Prepare cake mix as directed on the package and add graham cracker crumbs to the batter before baking
-1. Bake in 2 greased and floured 9-inch layer pans
-1. Let cool, then split each layer to form 4 layers
-1. Combine 1 cup whipped topping with applesauce and spread between the 3 middle layers
-1. Stack the 4 layers, then frost the sides and top with remaining whipped topping
-1. Sprinkle with chopped nuts
-1. Chill 1 hour before serving
-1. Store any remaining cake in the refrigerator
+1. Preheat oven to the temperature on the cake mix package.
+1. Grease and flour two 9-inch layer pans.
+1. Prepare the cake mix as the package directs, adding the graham cracker crumbs before beating.
+1. Divide the batter between the pans and bake as the package directs.
+1. When the cakes are cool, split each one in half horizontally to form 4 thin layers.
+1. Combine 1 cup of the whipped topping with the applesauce.
+1. Spread ½ cup of the applesauce mixture on each of 3 layers and stack them.
+1. Add the 4th layer on top.
+1. Frost the sides and top with the remaining whipped topping.
+1. Sprinkle with the chopped nuts.
+1. Chill 1 hour before serving.
 
 ## Notes From Gran
 
-*
+* Store any remaining cake in refrigerator.
 
 ## Modern Notes
 
-* This is a quick icebox-style torte using a cake mix — the graham cracker crumbs add texture -- Claude (AI)
-* Use Cool Whip or any frozen whipped topping, thawed -- Claude (AI)
-* Must be refrigerated — the whipped topping filling needs to stay cold -- Claude (AI)
-
+* You will also need whatever the cake mix package calls for, usually eggs, oil, and water -- Claude (AI)
+* Cake mixes are smaller now than in the 1970s, when a 2-layer box was about 18 oz. A current box still works but makes thinner layers -- Claude (AI)
+* Frozen whipped topping is Cool Whip or similar. An 8 oz tub holds about 3 cups, so you will need more than one -- Claude (AI)
+* The applesauce mixture makes about 2 cups, but the 3 layers use only 1½ cups, so expect some left over -- Claude (AI)
+* Use a long serrated knife to split the layers -- Claude (AI)

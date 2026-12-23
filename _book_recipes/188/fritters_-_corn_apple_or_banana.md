@@ -19,28 +19,33 @@ categories:
 | Ingredient                | Amount | Notes |
 | ------------------------- | ------ | ----- |
 | Eggs                      | 2      | |
-| Milk                      | ½ cup  | |
-| Flour                     | 1 cup  | |
-| Baking powder             | 1 tsp  | |
+| Milk                      | ½ Cup  | |
+| Flour                     | 1 Cup  | |
+| Baking Powder             | 1 tsp  | |
 | Salt                      | 1 tsp  | |
-| Butter                    | 1 tsp  | |
-| Drained Whole Kernel Corn | 1 cup  | |
-| Fat                       |        | for frying |
+| Melted Butter             | 1 tsp  | |
+| Drained Whole Kernel Corn | 1 Cup  | |
+| Sliced Apples             |        | Use instead of corn |
+| Quartered Bananas         |        | Use instead of corn |
+| Fat                       |        | For frying |
 
 ## Method
-1. Beat eggs.
-2. Stir in milk.
-3. Add flour, baking powder, and salt.
-4. Beat in melted butter.
-5. Add corn.
-6. Add fat to frying pan and heat to 375°F.
-7. Drop batter by Tablespoon into fat.
-8. Makes 12-15 fritters. 
+
+1. Beat the eggs.
+1. Stir in the milk.
+1. Add the flour, baking powder, and salt.
+1. Beat in the melted butter.
+1. Heat the fat to 375°F.
+1. For corn fritters, stir the corn into the batter and drop by tablespoonfuls into the hot fat.
+1. For apple or banana fritters, dip the apple slices or banana quarters in the batter and put them in the hot fat.
+1. Fry until golden brown on both sides.
+
 ## Notes From Gran
-Apple slices or banana quarters, dipped in batter, can be used as a substitute for corn.
-* 
+
+* Makes 12–15 fritters
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't say how long to fry. A few minutes, turning once, is typical. Drain on paper towels -- Claude (AI)
+* Any fat suited to frying will do, such as vegetable oil or shortening -- Claude (AI)
+* The number of eggs is written over a correction on Gran's page. It reads as 2 -- Claude (AI)

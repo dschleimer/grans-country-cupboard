@@ -15,40 +15,47 @@ categories:
 
 ## Ingredients
 
+#### Fruit
+
+| Ingredient         | Amount | Notes |
+| ------------------ | ------ | ----- |
+| Cut Up Fresh Fruit | 3 Cups | Such as plums, peaches, raspberries, or strawberries |
+| Sugar              | ⅔ Cup  | |
+| Flour              | 2 Tbsp | |
+| Quick Tapioca      | 2 Tbsp | Use instead of flour, not both |
+| Cinnamon           | ½ tsp  | |
+| Butter             | 2 Tbsp | |
+
+#### Topping
+
 | Ingredient    | Amount | Notes |
 | ------------- | ------ | ----- |
-| Fresh Fruit   | 3 Cups | Peaches, raspberries, or strawberries |
-| Sugar         | ½ Cup  | For fruit |
-| Flour         | 2 Tbsp | For fruit - Use Flour or Quick Tapioca, not both |
-| Quick Tapioca | 2 Tbsp | For fruit - Use Flour or Quick Tapioca, not both |
-| Cinnamon      | ½ tsp  | For fruit |
-| Butter        | 2 Tbsp | For dotting fruit |
-| Flour         | 2 Cups | For topping |
-| Sugar         | 2 Tbsp | For topping |
-| Baking Powder | ½ tsp  | For topping |
-| Salt          | ½ tsp  | For topping |
-| Shortening    | ½ Cup  | For topping |
-| Milk          | 3 Tbsp | For topping |
+| Flour         | 1 Cup  | |
+| Sugar         | 2 Tbsp | |
+| Baking Powder | 1½ tsp | |
+| Salt          | ½ tsp  | |
+| Shortening    | ⅓ Cup  | |
+| Milk          | 3 Tbsp | |
+| Egg           | 1      | |
+| Cream         |        | For serving |
 
 ## Method
 
-1. Preheat oven to 350°F
-1. Place 3 cups sliced fresh fruit in a 9×9-inch pan
-1. Sprinkle fruit with mixture of ½ cup sugar, 2 Tbsp flour or quick tapioca, and ½ tsp cinnamon
-1. Dot with 2 Tbsp butter
-1. Sift together 2 cups flour, 2 Tbsp sugar, baking powder, and salt
-1. Add shortening and milk, stir just to blend
-1. Drop by spoonfuls over the fruit or cover evenly
-1. Bake at 350°F for 25–30 minutes
-1. Serve warm with cream
+1. Preheat oven to 350°F.
+1. Place the cut up fruit in a 9 × 9 × 2-inch pan.
+1. Mix the ⅔ cup sugar, 2 Tbsp flour (or quick tapioca), and cinnamon, and sprinkle over the fruit.
+1. Dot with the butter (scatter it over the fruit in small pieces).
+1. For the topping, sift together the 1 cup flour, 2 Tbsp sugar, baking powder, and salt.
+1. Add the shortening, milk, and egg, and stir with a fork to blend.
+1. Drop the topping by spoonfuls over the fruit, or spread it to cover the surface of the fruit.
+1. Bake 25–30 minutes.
+1. Serve warm with cream.
 
 ## Notes From Gran
 
-* May be doubled — in a larger pan bake at 350°F for 40–50 minutes
+* May be doubled. Use a larger pan and bake 40–50 minutes.
 
 ## Modern Notes
 
-* Use whatever fresh fruit is in season — peaches, berries, or a mix -- Claude (AI)
-* The biscuit topping should be dropped in rough spoonfuls for a rustic look -- Claude (AI)
-* Serve warm with vanilla ice cream or whipped cream -- Claude (AI)
-
+* Quick tapioca is sold as "instant" or "minute" tapioca. Like the flour, it thickens the fruit juices -- Claude (AI)
+* Shortening is solid vegetable fat such as Crisco -- Claude (AI)

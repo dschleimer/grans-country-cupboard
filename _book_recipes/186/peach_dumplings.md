@@ -10,40 +10,39 @@ categories:
   - Boiled
   - Dessert
   - Ovo-Lacto Vegetarian
-  - Side Dish
+  - Vegetarian
 ---
 # Peach Dumplings
 
 ## Ingredients
 
-| Ingredient    | Amount  | Notes |
-| ------------- | ------- | ----- |
-| Flour         | 1 Quart | |
-| Salt          | ¼ tsp   | |
-| Baking Powder | 4 tsp   | |
-| Sugar         | ½ Cup   | |
-| Butter        | 2 Tbsp  | |
-| Milk          |         | Enough for soft dough |
-| Peaches       |         | Ripe, peeled and cut up |
-| Cinnamon      |         | For sprinkling |
-| Sugar         |         | For sprinkling |
-| Water         | 3 Cups  | For sauce |
-| Brown Sugar   | ½ Cup   | For sauce |
-| Butter        |         | For sauce, boiled |
+| Ingredient    | Amount      | Notes |
+| ------------- | ----------- | ----- |
+| Flour         | 1 Quart     | |
+| Salt          | ¼ tsp       | |
+| Baking Powder | 4 tsp       | |
+| Sugar         | ½ + 1½ Cups | Granulated. Plus extra for sprinkling |
+| Butter        | 2 Tbsp      | Plus extra soft butter for spreading |
+| Milk          |             | Enough to make a soft dough |
+| Peaches       |             | Ripe, peeled and cut up |
+| Cinnamon      |             | A little |
+| Water         | 3 Cups      | |
+| Cream         |             | Plain or whipped, for serving |
 
 ## Method
 
-1. Mix flour, salt, baking powder, and sugar together
-1. Cut in butter
-1. Add milk to make a soft dough
-1. Roll out on a floured board to about ½ inch thick
-1. Spread with soft butter
-1. Place peeled and cut-up ripe peaches on the dough
-1. Sprinkle with sugar and a little cinnamon
-1. Roll up and cut like cinnamon buns
-1. Put into a fairly deep pan in which you have boiled 3 cups water, ½ cup brown sugar, and butter
-1. Bake at 425°F for ½ hour or until done
-1. Bake in sauce — serve cold with plain or whipped cream
+1. Preheat oven to 425°F.
+1. Mix the flour, salt, baking powder, and ½ cup of the sugar.
+1. Work in the 2 Tbsp butter.
+1. Add enough milk to make a soft dough.
+1. Roll out on a floured board ½ inch thick.
+1. Spread the dough with soft butter, then with the peaches.
+1. Sprinkle with sugar and a little cinnamon.
+1. Roll up and cut into slices like cinnamon buns.
+1. Boil the water and remaining 1½ cups sugar together in a fairly deep, oven-safe pan.
+1. Put the slices into the pan of syrup.
+1. Bake ½ hour or until done.
+1. Serve warm or cold with plain or whipped cream.
 
 ## Notes From Gran
 
@@ -51,7 +50,6 @@ categories:
 
 ## Modern Notes
 
-* These are baked fruit dumplings — like a fruit-filled cinnamon roll baked in a sweet sauce -- Claude (AI)
-* The sauce bubbles up around the dumplings during baking for a caramelized finish -- Claude (AI)
-* Can also be made with apples or other stone fruit in season -- Claude (AI)
-
+* 1 quart of flour is 4 cups -- Claude (AI)
+* Gran doesn't give an amount of milk. Add it gradually. For 4 cups of flour, expect to need roughly 1¼–1½ cups -- Claude (AI)
+* Gran doesn't say how many peaches to use. Use enough to cover the dough in a single layer -- Claude (AI)

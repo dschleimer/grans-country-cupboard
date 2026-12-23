@@ -2,12 +2,11 @@
 layout: recipe
 page: "187"
 recipe: 187/virginia_apple_-_ring_fritters
-page_order: 2
+page_order: 1
 categories:
   - Machine Transcribed
   - Finger Food
   - Snacks
-  - Roast
   - Pan Fried
   - Ovo-Lacto Vegetarian
 ---
@@ -21,30 +20,30 @@ categories:
 | Flour         | 1 Cup  | |
 | Baking Powder | 1 tsp  | |
 | Salt          | ½ tsp  | |
-| Sugar         | 5 Tbsp | |
+| Sugar         | 1 Tbsp | |
 | Allspice      | ¼ tsp  | |
-| Egg           | 1      | Beat slightly |
+| Egg           | 1      | |
 | Milk          | ½ Cup  | |
 | Melted Butter | 1 Tbsp | |
 | Lemon Juice   | 1 Tbsp | |
-| Vegetable Oil |        | For frying |
+| Vegetable Oil |        | For frying, about ¼ inch deep |
 
 ## Method
 
-1. Sift flour, baking powder, salt, sugar, and allspice together
-1. Beat egg slightly, stir in milk and melted butter
-1. Add wet ingredients to dry mixture and stir until smooth, then add lemon juice
-1. Peel and core apples, then slice into ¼-inch thick rings
-1. Dip apple slices in the batter
-1. Fry in hot vegetable oil (about ¼ inch deep) until golden brown, turning once
-1. Serve with roast pork
+1. Mix and sift the flour, baking powder, salt, sugar, and allspice together.
+1. Peel and core the apples, then slice them into rings ¼ inch thick.
+1. Beat the egg slightly, then stir in the milk and melted butter.
+1. Add the egg mixture to the flour mixture and stir until smooth.
+1. Stir in the lemon juice.
+1. Heat about ¼ inch of vegetable oil in a skillet.
+1. Dip the apple slices in the batter.
+1. Fry in the hot oil until golden brown on both sides.
 
 ## Notes From Gran
 
-* Very good with roast pork
+* Very good with roast pork.
 
 ## Modern Notes
 
-* Apple-ring fritters are a classic Virginia side dish, traditionally served with roast pork -- Claude (AI)
-* The rings should be about ¼ inch thick — not too thin or they'll fall apart -- Claude (AI)
-* Drain well on paper towels and serve immediately while crisp -- Claude (AI)
+* Core the apples whole, before slicing, so each slice is a ring -- Claude (AI)
+* Gran doesn't give an oil temperature. About 375°F is typical for fritters -- Claude (AI)
