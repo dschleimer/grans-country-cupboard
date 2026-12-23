@@ -16,16 +16,17 @@ categories:
 
 ## Ingredients
 
-| Ingredient  | Amount | Notes |
-| ----------- | ------ | ----- |
-| Grape Juice |        | Equal parts with water |
-| Sugar       | 2 lbs  | In place of 1½ lbs |
-| Water       |        | Equal parts with juice |
+| Ingredient     | Amount | Notes |
+| -------------- | ------ | ----- |
+| Grapes         |        | |
+| Sugar          | 2 lbs  | For each gallon of water |
+| Lukewarm Water | 1 Part | To 1 part grape juice |
 
 ## Method
 
-1. Same formula as Wild Cherry Wine, using 2 lbs sugar in place of 1½ lbs
-2. Use equal parts of juice and water
+1. Follow the [Wild Cherry Wine](/book_recipes/204/wild_cherry_wine.html) recipe, using grapes
+1. Use 2 lbs of sugar to each gallon of water in place of 1½ lbs
+1. Use equal parts of juice and sweetened water
 
 ## Notes From Gran
 
@@ -33,7 +34,4 @@ categories:
 
 ## Modern Notes
 
-* This is a variation of the Wild Cherry Wine recipe above, adapted for grapes -- Claude (AI)
-* The higher sugar content (2 lbs vs 1½ lbs) compensates for grape juice being less sweet than the cherry/water mixture -- Claude (AI)
-* From K.D.M. — likely a family member or friend's initials -- Claude (AI)
-
+* Gran's title is just "Grape Wine". It is written right below Wild Cherry Wine, and "same formula" refers to that recipe -- Claude (AI)

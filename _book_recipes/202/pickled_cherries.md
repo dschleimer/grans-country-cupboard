@@ -18,27 +18,24 @@ categories:
 
 | Ingredient | Amount | Notes |
 | ---------- | ------ | ----- |
-| Cherries   | 3 lbs  | Stemmed and stoned |
-| Sugar      | 1 lb   | |
+| Cherries   | 3 lbs  | Stemmed and stoned before weighing |
 | Vinegar    | 1 Pint | |
+| Sugar      | 3 lbs  | 1 lb to each lb of cherries |
 
 ## Method
 
-1. Stem and stone 3 lbs cherries — drain
-2. Pour 1 pint vinegar on cherries and allow to stand overnight
-3. In the morning, drain off all liquid
-4. Set aside until sugar is dissolved — stirring frequently
-5. Let stand 4 or 5 days, then jar
-6. Excellent!
+1. Remove the stems and stones (pits) from the cherries, then weigh them
+1. Pour the vinegar over the cherries and let stand overnight
+1. In the morning, drain off all the liquid
+1. Add 1 lb of sugar for each lb of cherries
+1. Let stand until the sugar is dissolved, 4 or 5 days, stirring frequently
+1. Put in jars
 
 ## Notes From Gran
 
-*
+* Excellent
 
 ## Modern Notes
 
-* From Mother Marter's recipe collection -- Claude (AI)
-* This is an old-fashioned preserved cherry — sweet-tart and wonderful with meats or cheese -- Claude (AI)
-* The multi-day standing period allows the sugar to fully penetrate the fruit -- Claude (AI)
-* Store in sterilized jars for preservation -- Claude (AI)
-
+* Gran wrote the sugar line first, but drew an arrow from it to the "let stand until sugar is dissolved" line. This is read here as adding the sugar after the vinegar is drained off -- Claude (AI)
+* **Food safety:** These cherries are never cooked, and the jars are not processed. Let them stand in the refrigerator, and store the finished jars there too -- Claude (AI)

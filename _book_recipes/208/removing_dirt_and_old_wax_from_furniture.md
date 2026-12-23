@@ -13,11 +13,11 @@ categories:
 
 | Ingredient | Amount | Notes |
 | ---------- | ------ | ----- |
-| Turpentine |        | For dampening cloth |
+| Turpentine |        | To dampen the cloth |
 
 ## Method
 
-1. Use a cloth dampened with turpentine to remove dirt and old wax from furniture
+1. Use a cloth dampened with turpentine
 
 ## Notes From Gran
 
@@ -25,8 +25,5 @@ categories:
 
 ## Modern Notes
 
-* A brief household tip for furniture care, not a food recipe -- Claude (AI)
-* Turpentine is an effective solvent for removing old wax buildup -- Claude (AI)
-* Work in a well-ventilated area -- Claude (AI)
-* Follow up with the "Loving Care for Old Furniture" treatment on the same page -- Claude (AI)
-
+* Turpentine is flammable and its fumes are harmful. Work outdoors or with good ventilation, away from flames, and wear gloves. Lay used rags flat outdoors to dry before throwing them away, since a wadded-up oily rag can heat up and catch fire -- Claude (AI)
+* Turpentine can soften some paints and finishes. Try it on a hidden spot first -- Claude (AI)

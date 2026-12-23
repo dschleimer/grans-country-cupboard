@@ -9,44 +9,46 @@ categories:
   - Boiled
   - Overnight Recipe
   - Vegetables
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
-# Chow - Chow
+# Chow-Chow
 
 ## Ingredients
 
-| Ingredient     | Amount | Notes |
-| -------------- | ------ | ----- |
-| Large Onions   | 3      | Coarsely ground |
-| Green Tomatoes | 5      | Coarsely ground |
-| Peppers        | 6      | Coarsely ground |
-| Green Beans    | 2 Cups | Cut in 1" pieces |
-| Cauliflower    | 2 Cups | Small buds |
-| Lima Beans     | 2 Cups | |
-| Pickling Salt  | ¾ Cup  | |
-| Sugar          | 3 Cups | |
-| Mustard Seed   | 1 Tbsp | |
-| Celery Seed    | ½ tsp  | |
-| Turmeric       | ¾ tsp  | |
-| Vinegar        | 2 Cups | |
-| Water          | 1 Cup  | |
+| Ingredient         | Amount | Notes |
+| ------------------ | ------ | ----- |
+| Large Onions       | 3      | |
+| Green Tomatoes     | 5      | |
+| Green Peppers      | 6      | |
+| Green Beans        | 2 Cups | ½-inch pieces |
+| Cauliflower        | 2 Cups | Small buds |
+| Fresh Corn Kernels | 2 Cups | |
+| Pickling Salt      | ¼ Cup  | |
+| Sugar              | 3 Cups | |
+| Mustard Seed       | 1 Tbsp | |
+| Celery Seed        | 1½ tsp | |
+| Turmeric           | ¾ tsp  | |
+| Vinegar            | 2 Cups | |
+| Water              | 1 Cup  | |
 
 ## Method
 
-1. Combine first 6 ingredients — sprinkle with salt and let stand overnight, then drain
-2. Combine sugar, mustard seed, celery seed, turmeric, vinegar, and water over vegetables
-3. Bring mixture to boiling point — boil gently 5 minutes
-4. Fill hot jars to ½" of top and adjust lids
-5. Process in boiling bath 5 minutes — start timing when water returns to boil
-6. Makes 13 half pints
+1. Grind the onions, green tomatoes, and green peppers with a coarse blade
+1. Add the green beans, cauliflower, and corn
+1. Sprinkle with the salt and let stand overnight
+1. Rinse and drain
+1. Combine the sugar, mustard seed, celery seed, turmeric, vinegar, and water, and pour over the vegetables
+1. Bring to the boiling point, then boil gently 5 minutes
+1. Fill hot jars to ½ inch from the top and put on the lids
+1. Process in a boiling water bath for 5 minutes. Start timing when the water returns to a boil
 
 ## Notes From Gran
 
-*
+* Makes 13 half pints
 
 ## Modern Notes
 
-* Chow-chow is a classic Southern pickled vegetable relish -- Claude (AI)
-* "Pickling salt" is non-iodized salt — iodized salt can cause cloudy brine -- Claude (AI)
-* Turmeric gives the characteristic yellow color -- Claude (AI)
-* Process in a boiling water bath for safe canning -- Claude (AI)
-
+* A food processor, pulsed a few times, can do the job of the grinder -- Claude (AI)
+* Pickling salt is plain fine salt with no iodine or anti-caking agents -- Claude (AI)
+* **Canning safety:** Jars processed for less than 10 minutes must be sterilized first. The corn, beans, and cauliflower are low-acid vegetables that depend on the vinegar to make them safe, so use vinegar labeled 5% acidity and never cut the amount. This recipe has not been tested to current standards. For storage at room temperature, use a current tested chow-chow or relish recipe; otherwise keep it in the refrigerator -- Claude (AI)

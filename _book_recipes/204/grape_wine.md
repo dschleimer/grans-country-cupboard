@@ -3,7 +3,7 @@ layout: recipe
 page: "204"
 recipe: 204/grape_wine
 page_order: 1
-from: 1900 Nana Snyder - Phila. Pa.
+from: 1900 Mame Longshore - Phila. Pa.
 categories:
   - Machine Transcribed
   - Alcohol
@@ -19,15 +19,16 @@ categories:
 | Ingredient     | Amount   | Notes |
 | -------------- | -------- | ----- |
 | Grape Juice    | 2 Quarts | |
-| Seeded Raisins | 2 Pkgs   | |
+| Seeded Raisins | 2 pkgs   | |
 | Brown Sugar    | 4 lbs    | |
 | Lukewarm Water | 6 Quarts | |
 | Yeast Cake     | 1        | |
 
 ## Method
 
-1. Put all ingredients in a crock and stir every evening for 2 weeks
-2. Strain through filter paper and bottle
+1. Put everything in a crock
+1. Stir every morning for 2 weeks
+1. Strain through filter paper and bottle
 
 ## Notes From Gran
 
@@ -35,9 +36,7 @@ categories:
 
 ## Modern Notes
 
-* From 1900, Nana Snyder, Philadelphia, Pa. -- Claude (AI)
-* This is a very old-fashioned homemade wine recipe — the raisins provide additional sugar and body -- Claude (AI)
-* A "yeast cake" is compressed fresh yeast — substitute 1 packet (2¼ tsp) active dry yeast -- Claude (AI)
-* Fermentation in a crock for 2 weeks produces a mild, slightly sweet wine -- Claude (AI)
-* Modern winemakers would use an airlock rather than an open crock -- Claude (AI)
-
+* A yeast cake is compressed fresh yeast. One packet (2¼ tsp) of dry yeast replaces it. Wine yeast is a better choice for wine than bread yeast -- Claude (AI)
+* "Seeded" raisins had their seeds taken out. Today's seedless raisins are the substitute. Gran does not give a package size -- Claude (AI)
+* Use juice without preservatives. Potassium sorbate and sodium benzoate stop yeast from growing -- Claude (AI)
+* If wine is bottled before it has completely stopped fermenting, pressure can burst the bottles. Modern home winemakers ferment under an airlock and wait until all bubbling has stopped -- Claude (AI)

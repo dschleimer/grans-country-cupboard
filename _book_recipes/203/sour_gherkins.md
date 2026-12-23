@@ -9,6 +9,8 @@ categories:
   - Boiled
   - Overnight Recipe
   - Vegetables
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Sour Gherkins
 
@@ -17,27 +19,27 @@ categories:
 | Ingredient           | Amount   | Notes |
 | -------------------- | -------- | ----- |
 | Tiny Cucumbers       | ½ Bushel | Gherkins |
-| Coarse Salt          |          | For soaking |
-| Vinegar              | 1 Part   | For brine |
-| Water                | 3 Parts  | For brine |
-| Mixed Pickling Spice |          | Tied in cheesecloth |
+| Salt                 | 1 Cup    | For each gallon of soaking water. Without iodine |
+| Vinegar              | 1 Part   | |
+| Water                | 3 Parts  | Plus more for soaking |
+| Mixed Pickling Spice | ½ oz     | Tied in cheesecloth |
 
 ## Method
 
-1. Soak overnight half a bushel of tiny cucumbers (gherkins) in a coarse brine (very salty) — soak 3 days in all, then drain well
-2. Boil a mixture of 1 part vinegar to 3 parts water, add half an ounce of mixed pickling spice tied in cheesecloth
-3. Let boil 3 minutes, then add the gherkins and let simmer 3 minutes
-4. Pack the cucumbers in jars, fill the jars with the boiling vinegar mixture and seal at once
-5. Use salt without iodine
+1. Make a weak brine with 1 cup of salt to each gallon of water
+1. Soak the gherkins overnight in the brine, then drain them
+1. Boil a mixture of 1 part vinegar to 3 parts water
+1. Add the pickling spice tied in cheesecloth and let boil hard 3 minutes
+1. Add the gherkins and let simmer 3 minutes
+1. Pack the gherkins in jars
+1. Fill the jars with the boiling vinegar mixture and seal at once
 
 ## Notes From Gran
 
-*
+* Use salt without iodine
 
 ## Modern Notes
 
-* Gherkins are small pickling cucumbers, typically 1–3 inches long -- Claude (AI)
-* The 3-day brine soak draws out moisture for a crisper pickle -- Claude (AI)
-* Use non-iodized salt (pickling salt or kosher salt) — iodized salt causes cloudy brine -- Claude (AI)
-* Process in a boiling water bath for safe long-term storage -- Claude (AI)
-
+* **Do not can pickles with this recipe.** One part vinegar to three parts water is too weak to preserve cucumbers safely, and the jars are not processed. Jars kept at room temperature could grow the bacteria that cause botulism. Use a current tested pickle recipe. These generally call for at least as much vinegar (5% acidity) as water, and a boiling water bath -- Claude (AI)
+* Half a bushel is about 24 lbs of cucumbers -- Claude (AI)
+* Gran does not say how much of the vinegar mixture to make. You need enough to cover the gherkins and fill the jars -- Claude (AI)
