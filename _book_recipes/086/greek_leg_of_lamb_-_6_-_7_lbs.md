@@ -42,3 +42,4 @@ categories:
 ## Modern Notes
 
 * Mateus is a brand of Portuguese rosé wine, very popular in the 1970s and still sold. Any rosé will work. -- Claude (AI)
+* This word was previously transcribed as "mature", with this note: "The word mature as a culinary term refers to juices in the roasting pan or a marinade." On the scan the word appears to end in "s", so it is now read as Mateus. Basting with the pan drippings, alone or along with the wine, works too. -- Claude (AI)
