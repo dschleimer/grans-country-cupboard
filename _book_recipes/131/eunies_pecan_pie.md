@@ -23,11 +23,11 @@ categories:
 | Melted Butter           | 1 Tbsp | |
 | Sugar                   | ½ Cup  | |
 | Coarsely Chopped Pecans | 1 Cup  | |
-| Unbaked Pie Shell       | 1      | |
+| Unbaked Pie Shell       | 1      | See the [Pie Crust](/book_recipes/127/pie_crust.html) recipe, but do not bake it first |
 
 ## Method
 
-1. Preheat oven to 450 °F
+1. Preheat oven to 450°F
 1. Combine Karo syrup, beaten eggs, vanilla, salt, melted butter, and sugar
 1. Stir in coarsely chopped pecans
 1. Pour into an unbaked pie shell

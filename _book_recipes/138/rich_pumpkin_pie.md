@@ -16,23 +16,24 @@ categories:
 
 | Ingredient    | Amount | Notes |
 | ------------- | ------ | ----- |
-| Pie Shell     | 1      | 9-inch |
+| Pie Shell     | 1      | 9-inch. See the [Pie Crust](/book_recipes/127/pie_crust.html) recipe |
 | Pumpkin       | 2 Cups | |
 | Brown Sugar   | 1 Cup  | |
-| Eggs          | 6      | Slightly beaten |
+| Eggs          | 6      | Lightly beaten |
 | Cream         | 2 Cups | |
 | Salt          | ½ tsp  | |
 | Cinnamon      | 1 tsp  | |
 | Ground Cloves | ½ tsp  | |
-| Mace          | ½ tsp  | Or nutmeg |
+| Mace          | ½ tsp  | |
+| Nutmeg        | ½ tsp  | Or use instead of mace |
 | Cognac        | ⅓ Cup  | |
 
 ## Method
 
-1. Combine pumpkin, brown sugar, slightly beaten eggs, cream, salt, cinnamon, cloves, and mace
-1. Stir in the cognac
-1. Pour into a 9-inch pie shell
-1. Bake at 375°F for 30–35 minutes or until set
+1. Preheat oven to 375°F
+1. Mix the pumpkin, brown sugar, eggs, cream, salt, cinnamon, cloves, mace or nutmeg, and cognac until smooth
+1. Pour into the pie shell
+1. Bake 30–35 minutes, or until set
 
 ## Notes From Gran
 
@@ -40,7 +41,7 @@ categories:
 
 ## Modern Notes
 
-* This is a truly rich pumpkin pie — 6 eggs and 2 cups cream make for a dense, custard-like filling -- Claude (AI)
-* Cognac adds a sophisticated warmth — bourbon or dark rum would also work -- Claude (AI)
-* Serving pumpkin pie with cheese (especially sharp cheddar) is a traditional New England practice -- Claude (AI)
-
+* Gran only lists the ingredients and the baking instructions, so the mixing steps here are filled in. She also does not say whether the pie shell is baked first -- Claude (AI)
+* This makes about 6 cups of filling, which is too much for one ordinary 9-inch shell. Plan on two shells, or bake the extra in a buttered dish -- Claude (AI)
+* Use cooked, mashed pumpkin or plain canned pumpkin, not canned "pumpkin pie filling", which is already sweetened and spiced -- Claude (AI)
+* Mace is the outer covering of the nutmeg seed and tastes similar to nutmeg. Cognac is a type of brandy, and any brandy will work -- Claude (AI)

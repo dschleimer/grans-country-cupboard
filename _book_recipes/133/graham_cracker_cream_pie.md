@@ -10,38 +10,64 @@ categories:
   - Pie
   - Baked
   - Ovo-Lacto Vegetarian
+  - Chilled
 ---
 # Graham Cracker Cream Pie
 
 ## Ingredients
 
+#### Filling
+
+| Ingredient | Amount | Notes |
+| ---------- | ------ | ----- |
+| Milk       | 2 Cups | |
+| Egg Yolks  | 3      | Save the whites for the meringue |
+| Flour      | 3 Tbsp | |
+| Sugar      | ½ Cup  | |
+| Vanilla    | 1 tsp  | |
+
+#### Crust
+
 | Ingredient            | Amount | Notes |
 | --------------------- | ------ | ----- |
-| Milk                  | 2 Cups | For filling |
-| Egg Yolks             | 2      | For filling |
-| Flour                 | 3 Tbsp | For filling |
-| Sugar                 | ½ Cup  | For filling |
-| Vanilla               | 1 tsp  | For filling |
-| Large Graham Crackers | 17     | For crust |
-| Flour                 | 1 Tbsp | For crust |
-| Sugar                 | ¼ Cup  | For crust |
-| Melted Butter         | ⅓ Cup  | For crust |
-| Vanilla               | 1 tsp  | For crust |
-| Cinnamon              |        | Dash, for crust |
-| Egg Whites            | 3      | For meringue |
-| Confectioners Sugar   | 6 Tbsp | For meringue |
-| Vanilla               | 1 tsp  | For meringue |
+| Large Graham Crackers | 17     | |
+| Flour                 | 1 Tbsp | |
+| Sugar                 | ¼ Cup  | |
+| Melted Butter         | ½ Cup  | Plus a little for the pie plate |
+| Vanilla               | 1 tsp  | |
+| Cinnamon              | Dash   | |
+
+#### Meringue
+
+| Ingredient          | Amount | Notes |
+| ------------------- | ------ | ----- |
+| Egg Whites          | 3      | |
+| Confectioners Sugar | 6 Tbsp | |
+| Vanilla             | 1 tsp  | |
 
 ## Method
 
-1. Cook milk, egg yolks, 3 Tbsp flour, and ½ cup sugar together, stirring until the mixture coats a silver spoon
-1. Add 1 tsp vanilla and set aside to cool
-1. Crush graham crackers and mix with 1 Tbsp flour, ¼ cup sugar, melted butter, 1 tsp vanilla, and a dash of cinnamon
-1. Pat the crumb mixture into a pie pan
-1. Fill with the cooled custard filling
-1. Beat egg whites until stiff, then beat in confectioners sugar and 1 tsp vanilla to make meringue
-1. Cover the pie with meringue
-1. Brown in the oven at 300°F for 15–25 minutes
+#### Filling
+
+1. Stir the flour and ½ cup sugar together in a saucepan, then gradually whisk in the milk and egg yolks until there are no lumps
+1. Cook over medium-low heat, stirring constantly, until the mixture coats a metal spoon
+1. Remove from the heat, stir in 1 tsp vanilla, and let cool
+
+#### Crust
+
+1. Butter a pie plate
+1. Crush the graham crackers into fine crumbs
+1. Mix the crumbs with 1 Tbsp flour, ¼ cup sugar, the melted butter, 1 tsp vanilla, and the cinnamon
+1. Pat the mixture over the bottom and sides of the pie plate
+1. Pour in the cooled filling
+
+#### Meringue
+
+1. Preheat oven to 300°F
+1. Beat the egg whites until stiff
+1. Beat in the confectioners sugar and 1 tsp vanilla
+1. Cover the filling with the meringue, spreading it all the way to the crust
+1. Bake 15–25 minutes, until the meringue is browned
 1. Chill before serving
 
 ## Notes From Gran
@@ -50,5 +76,5 @@ categories:
 
 ## Modern Notes
 
-* "Coats a silver spoon" means the custard is thick enough that when you dip a spoon and run your finger across the back, it leaves a clean line — about 170°F -- Claude (AI)
-
+* Gran says to cook the filling until it "coats silver spoon". It is ready when you can draw a finger across the back of the coated spoon and the line stays clean. Any metal spoon will do -- Claude (AI)
+* Gran does not give a pie plate size. If the 17 large crackers are full-size sheets, they make a little over 2 cups of crumbs, enough for a 9-inch plate -- Claude (AI)

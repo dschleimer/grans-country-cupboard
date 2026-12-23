@@ -9,6 +9,8 @@ categories:
   - Dessert
   - Condiment
   - No Cook
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Sweetened Whipped Cream Note
 
@@ -22,8 +24,8 @@ categories:
 
 ## Method
 
-1. Whip the heavy cream until stiff
-1. Add confectioners sugar and vanilla
+1. Whip the heavy cream until it thickens and holds its shape
+1. Mix in the confectioners sugar and vanilla
 1. Refrigerate until used
 
 ## Notes From Gran
@@ -32,5 +34,5 @@ categories:
 
 ## Modern Notes
 
-* This is a basic sweetened whipped cream — a staple topping for pies, cakes, and desserts throughout the cookbook -- Claude (AI)
-
+* Confectioners sugar is the same thing as powdered sugar -- Claude (AI)
+* Start with cold cream, and stop as soon as it holds its shape — over-whipped cream turns grainy and then to butter -- Claude (AI)

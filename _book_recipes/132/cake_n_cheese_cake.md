@@ -9,6 +9,8 @@ categories:
   - Cakes
   - Baked
   - Overnight Recipe
+  - Chilled
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Cake 'n Cheese Cake
@@ -20,59 +22,63 @@ categories:
 | Ingredient   | Amount | Notes |
 | ------------ | ------ | ----- |
 | Cream Cheese | 8 oz   | |
-| Sugar        | ⅔ cup  | |
-| Sour Cream   | ½ cup  | |
+| Sugar        | ⅔ Cup  | |
+| Sour Cream   | ½ Cup  | |
 | Vanilla      | 1 tsp  | |
-| Eggs         | 2      | unbeaten |
+| Eggs         | 2      | Unbeaten |
 
 #### Cake Base
 
-| Ingredient    | Amount  | Notes |
-| ------------- | ------- | ----- |
-| Flour         | 1 cup   | |
-| Baking Powder | 1 tsp   | |
-| Salt          | ½ tsp   | |
-| Butter        | ½ cup   | |
-| Sugar         | ⅔ cup   | |
-| Eggs          | 2       | |
-| Milk          | 1 Tblsp | |
-| Vanilla       | 1 tsp   | |
+| Ingredient    | Amount | Notes |
+| ------------- | ------ | ----- |
+| Flour         | 1 Cup  | |
+| Baking Powder | 1 tsp  | |
+| Salt          | ½ tsp  | |
+| Butter        | ½ Cup  | |
+| Sugar         | ⅔ Cup  | |
+| Eggs          | 2      | |
+| Milk          | 1 Tbsp | |
+| Vanilla       | 1 tsp  | |
 
 #### Sour Cream Topping
 
-| Ingredient | Amount  | Notes |
-| ---------- | ------- | ----- |
-| Sour Cream | 1 cup   | |
-| Sugar      | 2 Tblsp | |
-| Vanilla    | 1 tsp   | |
+| Ingredient | Amount | Notes |
+| ---------- | ------ | ----- |
+| Sour Cream | 1 Cup  | |
+| Sugar      | 2 Tbsp | |
+| Vanilla    | 1 tsp  | |
 
 ## Method
-1. Preheat oven to 325 °F.
-2. Grease and flour 10" pie plate at least 2" deep.
 
+#### Prepare the Pan
+
+1. Preheat oven to 325°F
+1. Grease and flour a 10-inch pie plate that is at least 2 inches deep
 
 #### Prepare the Cheese Filling
-3. Cream together ⅔ cup sugar and cream cheese.
-4. Add ½ cup sour cream and 1 tsp vanilla.
-5. Blend 2 unbeaten eggs into mix, one at a time.
-6. Beat well and set aside.
 
+1. Cream the cream cheese and ⅔ cup sugar together (beat until smooth and well blended)
+1. Mix in ½ cup sour cream and 1 tsp vanilla
+1. Blend in 2 unbeaten eggs, one at a time
+1. Beat well and set aside
 
 #### Prepare the Cake Base
-7. Sift together flour, baking powder, and salt, and set aside.
-8. Cream butter, ⅔ cup sugar, and remaining 2 eggs, one at a time.
-9. Stir in milk and 1 tsp vanilla.
-10. Add dry ingredients to this mix and blend well.
+
+1. Sift together the flour, baking powder, and salt, and set aside
+1. Cream the butter and ⅔ cup sugar together (beat until light and fluffy)
+1. Add 2 eggs, one at a time, beating after each
+1. Stir in the milk and 1 tsp vanilla
+1. Add the sifted dry ingredients and blend well
 
 #### Combine and Bake
-11. Spread batter over bottom and sides of pie plate.
-12. Spoon cheese mixture over batter.
-13. Bake 40-45 minutes.
-14. Make sour cream topping. Mix 1 cup sour cream, 2 Tblsp sugar, and 1 tsp vanilla.
-15. Spread cheese portion with topping.
-16. Bake 5 mins more.
-17. Cool and chill overnight, or at least 4 hours.
-   
+
+1. Spread the cake batter over the bottom and sides of the pie plate
+1. Spoon the cheese filling over the batter
+1. Bake 40–45 minutes
+1. While it bakes, make the topping by mixing 1 cup sour cream, 2 Tbsp sugar, and 1 tsp vanilla
+1. Spread the topping over the cheese part of the cake
+1. Bake 5 minutes more
+1. Cool, then chill in the refrigerator for at least 4 hours, preferably overnight
 
 ## Notes From Gran
 
@@ -80,5 +86,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Let the cream cheese and butter soften at room temperature before you start, or they will not blend smoothly -- Claude (AI)

@@ -17,22 +17,28 @@ categories:
 | Ingredient        | Amount | Notes |
 | ----------------- | ------ | ----- |
 | Eggs              | 2      | Slightly beaten |
-| Sugar             | ½ Cup  | Granulated or brown |
+| Granulated Sugar  | ½ Cup  | |
+| Brown Sugar       | ½ Cup  | Or use instead of granulated sugar |
 | Salt              | 1 tsp  | |
 | Cinnamon          | 1 tsp  | |
-| Cloves            |        | Dash |
-| Nutmeg            |        | Dash |
+| Cloves            | Dash   | |
+| Nutmeg            | Dash   | |
 | Pumpkin           | 1 Cup  | |
 | Melted Butter     | 1 Tbsp | |
-| Cream             | 1 Cup  | Or evaporated milk |
-| Vanilla           | 1 tsp  | Or 1 Tbsp sherry or 1 Tbsp brandy |
-| Unbaked Pie Shell | 1      | |
+| Cream             | 1 Cup  | |
+| Evaporated Milk   | 1 Cup  | Or use instead of cream |
+| Vanilla           | 1 tsp  | |
+| Sherry            | 1 Tbsp | Or use instead of vanilla |
+| Brandy            | 1 Tbsp | Or use instead of vanilla |
+| Unbaked Pie Shell | 1      | See the [Pie Crust](/book_recipes/127/pie_crust.html) recipe, but do not bake it first |
 
 ## Method
 
-1. Mix all ingredients together well
-1. Pour into an unbaked pie shell
-1. Bake at 400°F for 30 minutes or until a knife comes out clean when tested in the center
+1. Preheat oven to 400°F
+1. Mix the eggs, granulated or brown sugar, salt, cinnamon, cloves, nutmeg, pumpkin, melted butter, and cream or evaporated milk
+1. Add the vanilla, sherry, or brandy and mix well
+1. Pour into the unbaked pie shell
+1. Bake 30 minutes, or until a knife comes out clean when tested in the center
 
 ## Notes From Gran
 
@@ -40,6 +46,5 @@ categories:
 
 ## Modern Notes
 
-* Gran offers three flavoring options: vanilla, sherry, or brandy — the brandy or sherry gives a richer, more complex flavor -- Claude (AI)
-* This is a simpler, smaller pumpkin pie recipe compared to Mary Jane's version on the same page -- Claude (AI)
-
+* Use cooked, mashed pumpkin or plain canned pumpkin, not canned "pumpkin pie filling", which is already sweetened and spiced -- Claude (AI)
+* Evaporated milk is unsweetened. Do not confuse it with sweetened condensed milk -- Claude (AI)

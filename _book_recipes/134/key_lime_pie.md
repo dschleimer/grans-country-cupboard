@@ -16,24 +16,23 @@ categories:
 
 | Ingredient               | Amount | Notes |
 | ------------------------ | ------ | ----- |
-| Beaten Egg Yolks         | 3      | |
+| Separated Eggs           | 3      | |
 | Sweetened Condensed Milk | 1 can  | |
-| Lime Juice               | ¾ Cup  | Key lime |
+| Fresh Lime Juice         | ¾ Cup  | |
 | Graham Cracker Crust     | 1      | 9-inch |
-| Egg Whites               | 3      | For meringue |
-| Sugar                    | 6 Tbsp | For meringue |
-| Salt                     |        | Pinch |
+| Sugar                    | 3 Tbsp | |
+| Salt                     | Pinch  | |
 
 ## Method
 
-1. Beat egg yolks until light
-1. Add sweetened condensed milk and lime juice
-1. Beat until smooth
-1. Pour into a 9-inch graham cracker crust
-1. Beat egg whites with a pinch of salt until stiff
-1. Gradually add sugar and beat to make a firm meringue
-1. Spread meringue over the filling
-1. Bake at 350°F until the meringue is set and lightly browned
+1. Preheat oven to 350°F
+1. Beat the egg yolks until light in color
+1. Gradually add the sweetened condensed milk and lime juice, and beat until smooth
+1. Pour into the graham cracker crust
+1. With clean beaters, beat the egg whites until stiff
+1. Gradually beat in the sugar and salt until the meringue is firm
+1. Spread the meringue evenly over the surface of the filling
+1. Bake until the meringue is set and lightly browned
 
 ## Notes From Gran
 
@@ -41,6 +40,7 @@ categories:
 
 ## Modern Notes
 
-* This is the classic Key lime pie — the acid in the lime juice reacts with the condensed milk to thicken the filling without baking -- Claude (AI)
-* Key limes are smaller and more tart than regular (Persian) limes — bottled Key lime juice works well as a substitute -- Claude (AI)
-
+* Gran does not give a baking time. A meringue topping usually takes 10–15 minutes at 350°F -- Claude (AI)
+* Gran does not give a can size. The standard can today is 14 oz -- Claude (AI)
+* The acid in the lime juice thickens the condensed milk and egg yolks without cooking. The short baking browns the meringue but may not fully cook the yolks, so use pasteurized eggs if that is a concern -- Claude (AI)
+* Gran only says "fresh lime juice". Key limes are smaller and more tart than the regular (Persian) limes in most supermarkets, but either works -- Claude (AI)

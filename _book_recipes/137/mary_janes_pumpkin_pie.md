@@ -24,20 +24,21 @@ categories:
 | Nutmeg            | ⅛ tsp   | |
 | Pumpkin           | 2 Cups  | |
 | Molasses          | 1½ Tbsp | |
-| Melted Butter     | ⅓ Tbsp  | |
+| Melted Butter     | 1½ Tbsp | |
 | Eggs              | 3       | |
 | Milk              | 1¾ Cups | |
-| Brandy            | 1 Tbsp  | |
-| Unbaked Pie Shell | 1       | |
+| Brandy            | 2 Tbsp  | |
+| Unbaked Pie Shell | 1       | See the [Pie Crust](/book_recipes/127/pie_crust.html) recipe, but do not bake it first |
 
 ## Method
 
-1. Sift together sugar, flour, salt, ginger, cinnamon, and nutmeg
-1. Add pumpkin, molasses, and melted butter
-1. Beat eggs with milk and brandy
-1. Add to the pumpkin mixture and mix well
-1. Pour into an unbaked pie shell
-1. Bake at 425°F for 40 minutes or until a knife comes out clean when tested in the center — may take less than 40 minutes
+1. Preheat oven to 425°F
+1. Sift together the sugar, flour, salt, ginger, cinnamon, and nutmeg
+1. Add the pumpkin, molasses, and melted butter, and mix
+1. In a separate bowl, beat the eggs, milk, and brandy together
+1. Add the egg mixture to the pumpkin mixture and mix
+1. Pour into the unbaked pie shell
+1. Bake 40 minutes, or until a knife comes out clean when tested in the center (may be less than 40 minutes)
 
 ## Notes From Gran
 
@@ -45,6 +46,5 @@ categories:
 
 ## Modern Notes
 
-* This is a richer, spicier pumpkin pie than Gran's version — the molasses and brandy give it a deeper, more complex flavor -- Claude (AI)
-* The flour helps set the filling a bit firmer than egg-only custard pies -- Claude (AI)
-
+* Use cooked, mashed pumpkin or plain canned pumpkin, not canned "pumpkin pie filling", which is already sweetened and spiced -- Claude (AI)
+* Gran does not give a pie shell size. This makes about 5 cups of filling, so use a deep-dish shell or expect some left over -- Claude (AI)
