@@ -26,15 +26,15 @@ categories:
 | Salt         |        | |
 | Pepper       |        | |
 | Flour        |        | |
+| Oil          |        | For frying |
 
 ## Method
 
 1. Crumble Saltines and mix with equal amount of Bread Crumbs 
-1. Beat egg with milk
+1. Beat egg with milk, salt, and pepper
 1. Shuck oysters
 1. Roll oyster in crumbs
 1. Dip in egg
-1. Salt and pepper
 1. Roll in flour
 1. Fry in shallow pan in hot oil, turning only once
 1. Drain on paper
@@ -45,5 +45,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran gives no temperature for the oil. 350-375 °F is typical. -- Claude (AI)

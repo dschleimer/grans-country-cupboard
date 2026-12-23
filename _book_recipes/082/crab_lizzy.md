@@ -20,13 +20,13 @@ categories:
 | Lump Crab Meat       | 1 lb   | See modern notes |
 | Worcestershire Sauce | 1 Tbsp | |
 | Dried Parsley        | 1 tsp  | |
-| Prepared Mustard     | 1 tsp  | |
+| Prepared Mustard     | ½ tsp  | |
 | Curry                | dash   | |
 | Red Pepper           | dash   | |
 | Nutmeg               | dash   | |
 | Salt                 |        | |
 | Pepper               |        | |
-| Onion Salt           |        | |
+| Onion Salt           | ½ tsp  | |
 | Italian Bread Crumbs |        | |
 | Butter               |        | |
 | Dry Sherry           |        | for serving |
@@ -42,9 +42,10 @@ categories:
 
 ## Notes From Gran
 
- * Serve with dry sherry
- * Delicious
+* Serve with dry sherry
+* Delicious
 
 ## Modern Notes
 
- * This recipe comes immediately after the 15 Crab Cakes recipe, and seems to reference it a couple of times.  Based on that, I guessed 1 lb of crab meat.  The recipe seems to just say "I like lump crab and add..."  -- David S
+* This recipe comes immediately after the 15 Crab Cakes recipe, and seems to reference it a couple of times.  Based on that, I guessed 1 lb of crab meat.  The recipe seems to just say "I like lump crab and add..."  -- David S
+* Another possible reading: make the whole 15 Crab Cakes mixture, including its butter, flour, and milk sauce, using lump crab, then add these seasonings. That would fit "instead of frying cakes, put mixture in..." and "until bubbly" -- Claude (AI)

@@ -9,6 +9,7 @@ categories:
   - No Cook
   - Chilled
   - Aspic
+  - Appetizers
   - Human Transcribed
 ---
 # Liver Paté
@@ -39,10 +40,11 @@ categories:
 
 ## Notes From Gran
 
+* Seller's is very good (the canned liver paté)
 * Very Good
 
 ## Modern Notes
 
 * Consommé Madrilène appears to have been a tomato-flavor soup made from beef or chicken broth.  It seems to no longer be sold, though there are beef or chicken Condensed Consommes and recipes for non-condensed version of this online.  Presumably, red refers to a particular variation?  -- David S
 * I haven't been able to track down the brand of canned Paté recommended in the original recipe.  --David S
-
+* Gran wrote "Seller's". She may have meant Sell's Liver Pâté, which was sold in small cans. -- Claude (AI)

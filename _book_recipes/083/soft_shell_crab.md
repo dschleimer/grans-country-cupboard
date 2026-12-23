@@ -11,7 +11,7 @@ categories:
   - Appetizers
   - Human Transcribed
 ---
-# Soft Shell Crab
+# Soft Shell Crabs
 
 ## Ingredients
 
@@ -24,6 +24,7 @@ categories:
 | Pepper     |        | |
 | Flour      |        | May substitute cornmeal |
 | Cornmeal   |        | May substitute flour |
+| Oil        |        | For frying |
 
 ## Method
 
@@ -38,9 +39,11 @@ categories:
 ## Notes From Gran
 
 * Slow cooking makes crabs tough
-* Good if fried in half butter and half fried out salt pork. - Rhode Island Way
+* Good if fried in half butter and half tried out salt pork. - Rhode Island Way
 
 ## Modern Notes
 
 * I interpret the Note from Gran to mean that she would cook salt pork in a pan, leave the left over grease in the pan, add some butter, and use that as the frying oil.  -- David S
-
+* "Tried out" is an old term for rendered: salt pork is cooked slowly until its fat melts out, and that fat is used for frying. -- Claude (AI)
+* Butter burns well below 400 °F, so use a more moderate heat for the butter and salt pork version. -- Claude (AI)
+* The recipe assumes the crabs are already cleaned. A fishmonger will do this for you. -- Claude (AI)

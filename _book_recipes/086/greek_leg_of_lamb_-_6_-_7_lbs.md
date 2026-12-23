@@ -22,15 +22,15 @@ categories:
 | Garlic     | 4 cloves | |
 | Salt       | Lots     | |
 | Pepper     | Lots     | |
-| Mature     | 4 oz     | |
+| Mateus     | 4 oz     | |
 
 ## Method
 
 1. Preheat oven to 350 °F.
-2. Bury garlic cloves in lamb leg.
-3. Season with lots of salt and pepper.
-4. Roast uncovered for 6 hours.
-5. Baste frequently with 4 oz mature.
+1. Bury garlic cloves in lamb leg.
+1. Season with lots of salt and pepper.
+1. Roast uncovered for 6 hours.
+1. Baste frequently with 4 oz Mateus.
 
 ## Notes From Gran
 
@@ -40,5 +40,5 @@ categories:
   * garlic bread - use garlic salt
 
 ## Modern Notes
-The word mature as a culinary term refers to juices in the roasting pan or a marinade.
 
+* Mateus is a brand of Portuguese rosé wine, very popular in the 1970s and still sold. Any rosé will work. -- Claude (AI)

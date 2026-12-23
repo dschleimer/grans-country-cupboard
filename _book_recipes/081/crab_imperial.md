@@ -9,6 +9,7 @@ categories:
   - Crab
   - Stovetop
   - Baked
+  - Main
   - Human Transcribed
 ---
 # Crab Imperial
@@ -21,7 +22,7 @@ categories:
 | Chopped Green Pepper     | ¼ cup         | |
 | Chopped Sweet Red Pepper | ¼ cup         | |
 | Chopped Onion            | ¼ cup         | |
-| Butter                   | ½ cup + extra | |
+| Butter                   | ¼ cup + extra | |
 | Mayonnaise               | ½ cup         | |
 | Chopped Parsley          | 2 Tbsp        | |
 | Worcestershire Sauce     | 2 tsp         | |
@@ -50,5 +51,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* If you don't have cleaned crab shells, use 6 small individual baking dishes -- Claude (AI)

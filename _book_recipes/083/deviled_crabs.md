@@ -2,6 +2,7 @@
 layout: recipe
 page: "083"
 recipe: 083/deviled_crabs
+page_order: 1
 from: Evie McGinley
 categories:
   - Human Transcribed
@@ -27,6 +28,7 @@ categories:
 | Pepper       | ¼ tsp     | |
 | Mayonnaise   | 1 Tbsp    | |
 | Bread Crumbs |           | |
+| Oil          |           | For deep frying |
 
 ## Method
 
@@ -48,5 +50,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* For onion juice, grate an onion and press the pulp through a fine strainer. -- Claude (AI)
+* Gran gives no frying temperature. 350-375 °F is typical for deep frying. -- Claude (AI)

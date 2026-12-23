@@ -9,39 +9,42 @@ categories:
   - Main
   - Party Food
   - All Day Recipe
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # 22 lb Roast Suckling Pig
 
 ## Ingredients
 
-| Ingredient             | Amount                  | Notes |
-| ---------------------- | ----------------------- | ----- |
-| Whole Pig              | 22 lbs                  | |
-| Salt                   |                         | |
-| Brandy                 | 1 oz                    | |
-| Mushrooms              | ½ lb                    | Chop - Saute |
+| Ingredient       | Amount                  | Notes |
+| ---------------- | ----------------------- | ----- |
+| Whole Pig        | 22 lbs                  | |
+| Brandy           | 1 oz                    | |
+| Mushrooms        | ½ lb                    | Chop - Saute |
 | Soft Bread Cubes | 3½ cups                 | |
-| Melted Butter          | ⅓ cup                   | |
-| Garlic                 | Touch                   | |
-| Apple                  | 1 cup chopped + 1 whole | Whole apple should be shiny red |
-| Parsley                | 3 Tbsp                  | |
-| Salt                   |                         | |
-| Pepper                 |                         | |
-| Eggs                   | 2                       | |
-| Dry White Wine         | ½ cup                   | |
-| Peanut oil             |                         | |
-| Meat Stock             | 1 cup                   | "Strong Meat stock - Use Meat Stock or Bouillon |
-| Bouillon               |                         | Use Meat Stock or Bouillon |
-| Cream                  |                         | Very thick cream |
-| Butter                 |                         | Fresh butter |
-| Cranberries            |                         | |
-| Flour                  | 3 Tbsp                  | Optional - For Gravy |
+| Melted Butter    | ⅓ cup                   | |
+| Garlic           | Touch                   | |
+| Apple            | 1 cup chopped + 1 whole | Whole apple should be shiny red |
+| Parsley          | 3 Tbsp                  | |
+| Salt             |                         | For rubbing the pig and for the stuffing |
+| Pepper           |                         | |
+| Eggs             | 2                       | |
+| Dry White Wine   | ½ cup                   | |
+| Peanut oil       |                         | |
+| Meat Stock       | 1 cup                   | Strong meat stock - Use Meat Stock or Bouillon |
+| Bouillon         |                         | Use Meat Stock or Bouillon |
+| Cream            |                         | Very thick cream |
+| Butter           |                         | Fresh butter |
+| Cranberries      |                         | |
+| Flour            | 3 Tbsp                  | Optional - For Gravy |
+| Water            |                         | Optional - For Gravy - Little cold water, plus more as needed |
 
 ## Method
 
 
 #### Clean the pig
+
 1. Clean
 1. Wash
 1. Scrape
@@ -50,13 +53,15 @@ categories:
 1. Swab inside with 1 oz brandy
 
 #### Prepare Stuffing as for Turkey
+
 1. Chop and Saute mushrooms
 1. Chop apple
 1. Melt butter
-1. Combine Mushrooms, melted butter, garlic, apple parsley, salt, pepper, eggs, and White wine
+1. Combine Mushrooms, bread cubes, melted butter, garlic, apple, parsley, salt, pepper, eggs, and White wine
 1. Mix and allow to cool
 
 #### Prepare the pig
+
 1. Preheat oven to 550 °F
 1. Stuff pig with cooled stuffing
 1. Sew or skewer pig closed
@@ -70,6 +75,7 @@ categories:
 
 
 #### Roast the pig
+
 1. Place pig in hot oven
 1. Sear 15 minutes
 1. Reduce to 300 °F
@@ -84,10 +90,11 @@ categories:
 
 
 #### Garnish the pig
+
 1. Replace wood block with shiny red apple
 1. Place cranberries in eye sockets
 1. String a separate rope of cranberries with needle + thread
-1. Secure string of cranberries around throat of pig after roasting
+1. Secure string of cranberries around neck of pig after roasting
 1. Fern may decorate platter or board
 
 #### Make Gravy (Optional)
@@ -100,6 +107,7 @@ categories:
 1. Cook and stir slowly for a few minutes, until gravy is done
 
 #### Carve the Pig
+
 1. Split up the back
 1. Cut individual portions at right angles to backbone
 1. Serve 2 ribs to each chop
@@ -115,4 +123,6 @@ categories:
 ## Modern Notes
 
 * This recipe was split across two pages in the original cookbook.  This still needs transcription because I need to special-case this page in the recipe layout to show both images.  Or maybe just build a custom layout for it. -- David S
-
+* At 30 minutes per pound a 22 lb pig takes about 11 hours, so plan for an all-day roast. -- Claude (AI)
+* Foil is the safer choice for covering the ears: oiled paper can catch fire in a 550 °F oven. -- Claude (AI)
+* Stuff the pig right before roasting, and check with a thermometer that the middle of the stuffing reaches 165 °F. -- Claude (AI)

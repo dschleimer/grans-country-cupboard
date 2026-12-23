@@ -18,9 +18,10 @@ categories:
 | Ingredient | Amount      | Notes |
 | ---------- | ----------- | ----- |
 | Flour      | 3 or 4 Tbsp | |
-| Water      | 2 cups | |
+| Water      | 2 cups      | Plus more as needed |
 
 ## Method
+
 1. Remove meat from roasting pan
 1. Remove pan from heat
 1. Stir in flour
@@ -37,5 +38,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The flour is stirred into the fat and juices left in the pan after roasting meat. If there is a lot of fat, pour some off first: about as much fat as flour is the usual ratio. -- Claude (AI)

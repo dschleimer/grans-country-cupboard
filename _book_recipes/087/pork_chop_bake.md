@@ -8,7 +8,7 @@ categories:
   - Stovetop
   - Pork
   - Main
-  - Side
+  - Side Dish
   - Meat
   - Human Transcribed
 ---
@@ -45,5 +45,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The mushrooms are "drained", so Gran was most likely using a 4 oz can. -- Claude (AI)

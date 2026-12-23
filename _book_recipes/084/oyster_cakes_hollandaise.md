@@ -16,7 +16,7 @@ categories:
 
 | Ingredient            | Amount                          | Notes |
 | --------------------- | ------------------------------- | ----- |
-| Finely Chopped Onions | 2 Tbsp                          | |
+| Finely Chopped Onion  | 2 Tbsp                          | |
 | Butter                | 2 + 2 Tbsp                      | |
 | Beaten Eggs           | 2                               | |
 | Soft Bread Crumbs     | 3 cups                          | Crumble 4 slices soft bread |
@@ -28,7 +28,7 @@ categories:
 | Bread Crumbs          | ¾ cup                           | Fine dry crumbs |
 | Salt                  | ½ tsp                           | |
 | Paprika               | ½ tsp                           | |
-| Hollandaise sauce     |                                 | |
+| Hollandaise Sauce     |                                 | Packaged mix |
 
 ## Method
 
@@ -53,4 +53,4 @@ categories:
 
 ## Modern Notes
 
-* 
+* The Hollandaise is made from a packet of dry sauce mix, which usually also needs butter and milk or water. Check the packet. -- Claude (AI)

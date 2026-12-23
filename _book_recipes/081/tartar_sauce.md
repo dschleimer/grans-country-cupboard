@@ -28,7 +28,7 @@ categories:
 
 ## Notes From Gran
 
- * Good for fish or soft shell crab
+* Good for fish or soft shell crabs
 
 ## Modern Notes
 

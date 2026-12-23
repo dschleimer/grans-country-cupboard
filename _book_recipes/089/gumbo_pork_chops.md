@@ -28,19 +28,18 @@ categories:
 ## Method
 
 1. Preheat Oven to 350 °F
-2. Season chops with Salt and Pepper
-3. Brown chops in greased skillet
-4. Place chops in a shallow baking dish
-5. Combine Soup, 1 soup can of water, and Catsup
+1. Season chops with Salt and Pepper
+1. Brown chops in greased skillet
+1. Place chops in a shallow baking dish
+1. Combine Soup, 1 soup can of water, and Catsup
 1. Pour soup mixture over meat
 1. Cover with foil
 1. Bake 1 hour or until tender
 
 ## Notes From Gran
 
-* 
+* Try baking pork chops - last 15 min. add raw oysters on top of each chop and bake until oysters curl. - Sally Noyes
 
 ## Modern Notes
 
-* 
-
+* If you cannot find gumbo creole soup, condensed chicken gumbo soup is the closest common substitute. -- Claude (AI)

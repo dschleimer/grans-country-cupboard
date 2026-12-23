@@ -8,6 +8,7 @@ categories:
   - Seafood
   - Stovetop
   - Broiled
+  - Main
   - Human Transcribed
 ---
 # Crab Tetrazzini
@@ -16,7 +17,7 @@ categories:
 
 | Ingredient      | Amount     | Notes |
 | --------------- | ---------- | ----- |
-| Crab Meat | ½ lb       | fresh, frozen, or canned |
+| Crab Meat       | ½ lb       | fresh, frozen, or canned |
 | Minced Shallots | ½ Tbsp     | |
 | Butter          | 2 + 1 Tbsp | |
 | Paprika         | ½ tsp      | |
@@ -53,5 +54,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Red pepper here means ground cayenne. -- Claude (AI)
+* Use a broiler-safe dish: the rice or pasta goes in first, then the crab and sauce, then the cheese. -- Claude (AI)

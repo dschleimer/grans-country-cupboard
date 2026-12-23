@@ -23,17 +23,19 @@ categories:
 | Thyme      |            | |
 | Garlic     | little     | |
 | Onion Salt |            | |
+| Salt       |            | Sprinkle on after roasting |
 | Sauerkraut | 2 lbs      | Optional - Washed |
 | Onion      | 1          | Optional |
-| Apple      | 1          | Pared - Sliced |
+| Apple      | 1          | Optional - Pared (peeled) - Sliced |
 
 ## Method
 
 1. Preheat oven to 325 °F
 1. Rub meat with Pepper, Thyme, Garlic, and Onion Salt
 1. If desired:
-  * wash Sauerkraut and place in bottom of roasting pan
-  * cut up onion, core and slice apple, and place in bottom of roasting pan with Sauerkraut
+   * wash Sauerkraut and place in bottom of roasting pan
+   * cut up onion, peel, core and slice apple, and place in bottom of roasting pan with Sauerkraut
+   * place the pork on top of the Sauerkraut
 1. Roast 2½ to 3 hours or until meat is tender
 1. Sprinkle with Salt
 1. Serve

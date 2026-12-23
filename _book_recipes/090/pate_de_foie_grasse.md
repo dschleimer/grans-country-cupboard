@@ -4,7 +4,7 @@ page: "090"
 recipe: 090/pate_de_foie_grasse
 page_order: 1
 categories:
-  - No Cook
+  - Boiled
   - Pate
   - Appetizers
   - Chilled
@@ -23,7 +23,7 @@ categories:
 | Onions     |        | |
 | Garlic     | little | |
 | Eggs       |        | hard boiled |
-| Seasoning  |        | |
+| Seasoning  | little | |
 | Crackers   |        | for serving |
 
 ## Method
@@ -39,5 +39,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Make sure the liver is cooked through (160 °F in the middle) before grinding, since it is not cooked again. -- Claude (AI)

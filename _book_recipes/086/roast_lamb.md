@@ -16,14 +16,14 @@ categories:
 
 ## Ingredients
 
-| Ingredient  | Amount   | Notes |
-| ----------- | -------- | ----- |
-| Leg of Lamb | 6-8 lbs  | Boned and Rolled |
-| Salt        |          | |
-| Pepper      |          | |
-| Rosemary    |          | |
-| Garlic      |          | |
-| Onion       |  | On top |
+| Ingredient  | Amount  | Notes |
+| ----------- | ------- | ----- |
+| Leg of Lamb | 6-8 lbs | Boned and Rolled |
+| Salt        |         | |
+| Pepper      |         | |
+| Rosemary    |         | |
+| Garlic      |         | |
+| Onion       |         | On top |
 
 ## Method
 

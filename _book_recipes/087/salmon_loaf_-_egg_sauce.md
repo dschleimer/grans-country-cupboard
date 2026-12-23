@@ -19,7 +19,7 @@ categories:
 | --------------- | -------------- | ----- |
 | Salmon          | 1 lb           | Canned - Flaked |
 | Lemon Juice     | 1 Tbsp         | |
-| Salt            | 1 tsp          | |
+| Salt            | 1 + ½ tsp      | 1 tsp for loaf - ½ tsp for sauce |
 | Dry Mustard     | 1 tsp          | |
 | Chopped Celery  | ½ cup          | |
 | Chopped Onion   | 1 med          | |
@@ -29,16 +29,16 @@ categories:
 | Milk            | 1 + 1 cup      | |
 | Butter          | 2 Tbsp + Extra | |
 | Flour           | 2 Tbsp         | |
-| Salt            | ½ tsp          | |
 
 ## Method
 
 #### Make Salmon Loaf
+
 1. Preheat oven to 350 °F
 1. Butter baking dish
 1. Flake salmon if not pre-separated
 1. Add lemon juice
-1. Add salt
+1. Add 1 tsp salt
 1. Add Dry Mustard
 1. Chop celery and add
 1. Chop onion and add
@@ -51,9 +51,10 @@ categories:
 1. Bake 30 minutes
 
 #### Make Egg Sauce
+
 1. Hard-boil 2 eggs and allow to cool
 1. Melt 2 Tbsp butter
-1. Mix with 1 cup milk, flour, and salt
+1. Mix with 1 cup milk, flour, and ½ tsp salt
 1. Cook until thick
 1. Slice hard-boiled eggs and stir in
 
@@ -63,5 +64,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Cans of salmon that used to hold 1 lb now hold about 14.75 oz. One can is close enough. -- Claude (AI)
