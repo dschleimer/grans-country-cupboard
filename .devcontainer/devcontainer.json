@@ -45,7 +45,12 @@
     "source=claude-code-bashhistory-${devcontainerId},target=/commandhistory,type=volume",
     "source=${localEnv:HOME}/.claude,target=/home/node/.claude,type=bind",
     "source=${localEnv:HOME}/.claude/projects/-home-dschleimer-devel-grans-country-cupboard/,target=/home/node/.claude/projects/-workspace,type=bind",
-    "source=${localEnv:SSH_AUTH_SOCK},target=/tmp/ssh-agent.sock,type=bind"
+    "source=${localEnv:SSH_AUTH_SOCK},target=/tmp/ssh-agent.sock,type=bind",
+    // Git identity and signing config; post-create.sh layers a ~/.gitconfig
+    // over it. VS Code copies the host's file in, but the devcontainer CLI doesn't.
+    "source=${localEnv:HOME}/.gitconfig,target=/home/node/.gitconfig.host,type=bind,readonly",
+    // The host gitconfig names this by its host path, for verifying signatures.
+    "source=${localEnv:HOME}/.config/git/allowed_ssh_signers,target=${localEnv:HOME}/.config/git/allowed_ssh_signers,type=bind,readonly"
   ],
   "containerEnv": {
     "NODE_OPTIONS": "--max-old-space-size=4096",
@@ -53,7 +58,7 @@
     "POWERLEVEL9K_DISABLE_GITSTATUS": "true",
     "SSH_AUTH_SOCK": "/tmp/ssh-agent.sock"
   },
-  "postCreateCommand": "cd /workspace && bundle install",
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
   "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=delegated",
   "workspaceFolder": "/workspace",
   "postStartCommand": "sudo /usr/local/bin/init-firewall.sh",
