@@ -3,43 +3,57 @@ layout: recipe
 page: "157"
 recipe: 157/upside_down_cake
 page_order: 1
+from: Peg Sheffer - 1921
 categories:
   - Machine Transcribed
   - Dessert
   - Cakes
   - Baked
-  - Pan Fried
   - Ovo-Lacto Vegetarian
 ---
 # Upside Down Cake
 
 ## Ingredients
 
-| Ingredient       | Amount | Notes |
-| ---------------- | ------ | ----- |
-| Butter           | 3 Tbsp | For topping |
-| Brown Sugar      | 1 Cup  | For topping |
-| Pineapple Slices |        | Or canned peaches |
-| Cherries         |        | A few |
-| Nuts             |        | A few |
-| Brown Sugar      | ½ Cup  | For batter |
-| Egg              | 1      | Well beaten |
-| Salt             | ¼ tsp  | |
-| Hot Milk         | ½ Cup  | |
-| Cinnamon         | ½ tsp  | |
-| Flour            | 1 Cup  | |
-| Baking Powder    | 1½ tsp | |
+#### Topping
+
+| Ingredient        | Amount | Notes |
+| ----------------- | ------ | ----- |
+| Butter            | 3 Tbsp | |
+| Light Brown Sugar | 1 Cup  | |
+| Sliced Pineapple  |        | Or use apricots or peaches |
+| Apricots          |        | Instead of pineapple |
+| Halved Peaches    |        | Instead of pineapple |
+| Nuts              | A few  | |
+
+#### Batter
+
+| Ingredient    | Amount | Notes |
+| ------------- | ------ | ----- |
+| Brown Sugar   | ½ Cup  | |
+| Egg           | 1      | Well beaten |
+| Salt          | ¼ tsp  | |
+| Hot Milk      | ½ Cup  | |
+| Cinnamon      | ½ tsp  | |
+| Flour         | 1 Cup  | |
+| Baking Powder | 1½ tsp | |
+
+#### For Serving
+
+| Ingredient    | Amount | Notes |
+| ------------- | ------ | ----- |
+| Whipped Cream |        | |
 
 ## Method
 
-1. Melt 3 Tbsp butter in a frying pan and add 1 cup brown sugar
-1. Arrange pineapple slices (or canned peaches), a few cherries, and nuts over the sugar
-1. For the batter, mix ½ cup brown sugar, beaten egg, salt, hot milk, and cinnamon
-1. Add flour and baking powder and mix
-1. Pour the batter over the fruit in the pan
-1. Bake at 350°F for 30–40 minutes
-1. Turn upside down onto a platter
-1. Serve with whipped cream
+1. Preheat oven to 350°F.
+1. Melt the butter and light brown sugar in an oven-safe frying pan.
+1. Arrange the sliced pineapple, apricots, or halved peaches in the pan and add a few nuts.
+1. To make the batter, mix the ½ cup brown sugar, beaten egg, salt, hot milk, cinnamon, flour, and baking powder together.
+1. Put the batter on top of the fruit in the frying pan.
+1. Bake for 30–40 minutes.
+1. Turn upside down onto a platter.
+1. Serve with whipped cream.
 
 ## Notes From Gran
 
@@ -47,6 +61,6 @@ categories:
 
 ## Modern Notes
 
-* This is a classic American upside-down cake — the caramelized brown sugar and fruit become the topping when flipped -- Claude (AI)
-* Can use a cast iron skillet for both the stovetop caramel step and the baking -- Claude (AI)
-
+* The frying pan goes into the oven, so it must be oven-safe, including the handle. Cast iron works well -- Claude (AI)
+* Gran does not say how much fruit to use or whether it is canned or fresh. Use enough to cover the bottom of the pan in one layer; drain canned fruit first -- Claude (AI)
+* Turn the cake out while it is still warm, before the sugar hardens and sticks. The syrup is very hot, so take care -- Claude (AI)

@@ -3,7 +3,7 @@ layout: recipe
 page: "160"
 recipe: 160/good_cake
 page_order: 2
-from: Aunt Eunie
+from: Eunie
 categories:
   - Machine Transcribed
   - Dessert
@@ -15,39 +15,55 @@ categories:
 
 ## Ingredients
 
-| Ingredient       | Amount | Notes |
-| ---------------- | ------ | ----- |
-| Butter           | ½ lb   | |
-| Sugar            | 1 Cup  | |
-| Eggs             | 3      | Add one at a time |
-| Flour            | 3 Cups | |
-| Baking Powder    | ½ tsp  | |
-| Salt             | ½ tsp  | |
-| Vanilla          | 1 tsp  | |
-| Sour Cream       | ½ Pint | |
-| Baking Soda      | ¼ tsp  | Mixed with sour cream |
-| White Raisins    | ½ Cup  | For filling |
-| Chopped Nuts     | ½ Cup  | For filling |
-| Dark Brown Sugar | ¼ Cup  | For filling |
-| Cinnamon         |        | For filling |
-| Nutmeg           |        | For filling |
-| Orange Juice     | ½ Cup  | For glaze |
-| Rum              | ¼ Cup  | For glaze |
+#### Batter
+
+| Ingredient    | Amount | Notes |
+| ------------- | ------ | ----- |
+| Butter        | ½ lb   | |
+| Sugar         | 1 Cup  | |
+| Eggs          | 3      | |
+| Flour         | 3 Cups | |
+| Baking Powder | 3 tsp  | |
+| Salt          | ½ tsp  | |
+| Vanilla       | 1 tsp  | |
+| Sour Cream    | ½ pint | |
+| Baking Soda   | 1 tsp  | |
+
+#### Filling
+
+| Ingredient        | Amount | Notes |
+| ----------------- | ------ | ----- |
+| White Raisins     | ½ Cup  | |
+| Chopped Nuts      | ½ Cup  | |
+| Mace              | ½ tsp  | Or use cinnamon and nutmeg |
+| Cinnamon          |        | With nutmeg, instead of mace |
+| Nutmeg            |        | With cinnamon, instead of mace |
+| Light Brown Sugar | ¾ Cup  | |
+
+#### Topping
+
+| Ingredient   | Amount | Notes |
+| ------------ | ------ | ----- |
+| Orange Juice | ½ Cup  | |
+| Rum          | ¼ Cup  | |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Add eggs one at a time, beating after each addition
-1. Sift flour, baking powder, and salt together
-1. Mix sour cream and baking soda together
-1. Add dry ingredients and sour cream mixture alternately to the butter mixture
-1. Mix white raisins, chopped nuts, dark brown sugar, cinnamon, and nutmeg together for the filling
-1. Grease the bottom only of an angel cake pan
-1. Pour in half of the batter
-1. Sprinkle the raisin-nut filling over the batter
-1. Pour in the remaining batter and swirl gently
-1. Bake at 350°F for 45 minutes or until done
-1. Cool in the pan, then pour a glaze of orange juice and rum over the top
+1. Preheat oven to 350°F.
+1. Grease the bottom of an angel cake pan.
+1. Cream the butter and sugar together (beat until light and fluffy).
+1. Add the eggs one at a time, beating after each.
+1. Combine the flour, baking powder, and salt.
+1. Mix the sour cream and baking soda together.
+1. Add the flour mixture to the butter mixture, alternating with the sour cream mixture.
+1. Stir in the vanilla.
+1. To make the filling, mix the white raisins, chopped nuts, mace (or cinnamon and nutmeg), and light brown sugar together.
+1. Pour half of the batter into the pan.
+1. Sprinkle on the raisin mixture.
+1. Pour in the remaining batter.
+1. Bake for 45 minutes or until done.
+1. Cool.
+1. Mix the orange juice and rum and pour over the cake.
 
 ## Notes From Gran
 
@@ -55,7 +71,8 @@ categories:
 
 ## Modern Notes
 
-* This is a sour cream coffee cake with a cinnamon-raisin-nut swirl — similar to a Bundt cake -- Claude (AI)
-* The orange juice and rum glaze soaks in while the cake is still warm for a moist, flavorful finish -- Claude (AI)
-* Use golden raisins (sultanas) for the white raisins -- Claude (AI)
-
+* Gran does not say how to combine the flour, sour cream, and vanilla with the rest of the batter; the steps here follow the usual method -- Claude (AI)
+* ½ lb of butter is 2 sticks (1 cup), and ½ pint of sour cream is 1 cup -- Claude (AI)
+* Mace is the outer covering of the nutmeg seed and tastes like a milder nutmeg. If using cinnamon and nutmeg instead, use about ½ tsp in total -- Claude (AI)
+* White raisins are golden raisins (sultanas) -- Claude (AI)
+* The rum is not cooked, so the finished cake contains alcohol -- Claude (AI)

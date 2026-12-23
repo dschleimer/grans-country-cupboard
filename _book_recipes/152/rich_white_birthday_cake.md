@@ -3,6 +3,7 @@ layout: recipe
 page: "152"
 recipe: 152/rich_white_birthday_cake
 page_order: 2
+from: Wyoming
 categories:
   - Machine Transcribed
   - Dessert
@@ -17,7 +18,7 @@ categories:
 | Ingredient     | Amount | Notes |
 | -------------- | ------ | ----- |
 | Butter         | 1 Cup  | |
-| Sugar          | 3 Cups | |
+| Sugar          | 2 Cups | |
 | Flour          | 3 Cups | |
 | Baking Powder  | 1 tsp  | |
 | Salt           | 1 tsp  | |
@@ -25,25 +26,26 @@ categories:
 | Water          | ⅔ Cup  | |
 | Vanilla        | 2 tsp  | |
 | Almond Extract | ¼ tsp  | |
-| Egg Whites     | 6      | Stiff |
+| Egg Whites     | 6      | |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Sift flour, baking powder, and salt together
-1. Add dry ingredients to the butter mixture alternately with the half and half
-1. Add vanilla and almond extract
-1. Fold in stiffly beaten egg whites
-1. Pour into 3 greased and floured layer pans
-1. Bake at 350°F for about 25–30 minutes
-1. Ice to taste
+1. Preheat oven to 350°F
+1. Grease and flour 2 layer cake pans
+1. Cream the butter and sugar (beat them together until light and fluffy)
+1. Mix the flour, baking powder, and salt together, then add them to the butter and sugar
+1. Stir in the milk, water, vanilla, and almond extract
+1. In a clean bowl, beat the egg whites until stiff, then gently fold them into the batter
+1. Divide the batter between the pans
+1. Bake for about 25–30 minutes
+1. Cool, then ice to taste
 
 ## Notes From Gran
 
-*
+* Icing to taste
 
 ## Modern Notes
 
-* This is a classic white layer cake — egg whites only (no yolks) keep it pure white -- Claude (AI)
-* The half and half makes it richer than a cake made with regular milk -- Claude (AI)
-
+* Gran wrote "1⅓ cups half milk, half water", which is ⅔ cup of each -- Claude (AI)
+* The butter, sugar, and flour make a very stiff mixture on their own. Adding the flour a little at a time, alternating with the milk and water, makes it easier to mix -- Claude (AI)
+* Gran doesn't give the size of the pans. This is a lot of batter for two layers, so use 9-inch pans at least 2 inches deep -- Claude (AI)

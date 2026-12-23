@@ -14,27 +14,34 @@ categories:
 
 ## Ingredients
 
-| Ingredient  | Amount | Notes |
-| ----------- | ------ | ----- |
-| Flour       | 2 Cups | Mix and reserve ½ cup crumbs |
-| Brown Sugar | 2 Cups | |
-| Butter      | ½ Cup  | |
-| Salt        | ½ tsp  | |
-| Milk        | 1 Cup  | |
-| Cinnamon    | 1 tsp  | |
-| Cloves      | ½ tsp  | |
-| Nutmeg      | ½ tsp  | |
-| Vanilla     | 1 tsp  | |
-| Baking Soda | 1 tsp  | |
+| Ingredient    | Amount | Notes |
+| ------------- | ------ | ----- |
+| Flour         | 2 Cups | |
+| Brown Sugar   | 2 Cups | |
+| Butter        | ⅔ Cup  | Plus extra to dot on top |
+| Baking Powder | 2 tsp  | |
+| Salt          | ½ tsp  | |
+| Eggs          | 2      | |
+| Milk          | 1 Cup  | |
+| Cinnamon      | 1 tsp  | |
+| Cloves        | 1 tsp  | Ground |
+| Vanilla       | 1 tsp  | |
+| Nutmeg        | ½ tsp  | |
+| Baking Soda   | ½ tsp  | |
 
 ## Method
 
-1. Mix flour, brown sugar, and butter together until crumbly
-1. Reserve ½ cup of the crumb mixture for topping
-1. To the remaining mixture add salt, milk, cinnamon, cloves, nutmeg, vanilla, and baking soda
-1. Beat 1 minute and pour into a well-greased and floured cake pan
-1. Sprinkle the reserved crumbs on top
-1. Bake at 325°F for 30 minutes and cut into squares
+1. Preheat oven to 325°F.
+1. Grease a baking pan well.
+1. Mix the flour, brown sugar, ⅔ cup butter, and baking powder together until crumbly.
+1. Set aside half of this crumb mixture for the topping.
+1. To the other half, add the salt, eggs, milk, cinnamon, cloves, vanilla, nutmeg, and baking soda.
+1. Beat for 1 minute.
+1. Pour into the prepared pan.
+1. Sprinkle the reserved crumbs on top.
+1. Dot with small pieces of butter.
+1. Bake for 30 minutes.
+1. Cut into squares.
 
 ## Notes From Gran
 
@@ -42,6 +49,4 @@ categories:
 
 ## Modern Notes
 
-* This is a classic crumb cake where the same butter-sugar-flour base serves as both the cake batter and the crumb topping -- Claude (AI)
-* The spices give it a warm, old-fashioned flavor similar to gingerbread -- Claude (AI)
-
+* Gran does not give a pan size. A 9×13-inch pan is a reasonable choice; a smaller, deeper pan will need longer than 30 minutes. It is done when a toothpick poked in the center comes out clean -- Claude (AI)

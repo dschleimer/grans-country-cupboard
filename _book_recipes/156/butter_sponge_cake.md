@@ -9,41 +9,41 @@ categories:
   - Dessert
   - Cakes
   - Baked
-  - Leftovers
   - Ovo-Lacto Vegetarian
 ---
 # Butter Sponge Cake
 
 ## Ingredients
 
-| Ingredient     | Amount  | Notes |
-| -------------- | ------- | ----- |
-| Egg Yolks      | 11      | |
-| Sifted Sugar   | 2 Cups  | |
-| Scalded Milk   | 1 Cup   | |
-| Vanilla        | 1 tsp   | |
-| Unsifted Flour | 2½ Cups | |
-| Baking Powder  | 2 tsp   | |
-| Melted Butter  | ⅓ Cup   | |
+| Ingredient    | Amount  | Notes |
+| ------------- | ------- | ----- |
+| Egg Yolks     | 11      | |
+| Sifted Sugar  | 2 Cups  | |
+| Scalded Milk  | 1 Cup   | |
+| Vanilla       | 1 tsp   | |
+| Sifted Flour  | 2¼ Cups | |
+| Baking Powder | 2 tsp   | |
+| Melted Butter | ½ Cup   | |
 
 ## Method
 
-1. Beat egg yolks and sugar until light and very fluffy
-1. Add scalded milk and vanilla, beating constantly
-1. Sift flour, baking powder together and fold into the mixture
-1. Add the creamy mixture and fold in melted butter
-1. Batter will be very thin
-1. Pour into 2 well-greased 9-inch layer cake pans
-1. Bake at 350°F for 30–40 minutes
-1. Invert pans and cool before removing
+1. Preheat oven to 350°F.
+1. Grease two 9-inch layer cake pans well.
+1. Scald the milk (heat until just steaming, not boiling).
+1. Beat the egg yolks and sugar until light colored and very fluffy.
+1. Add the scalded milk and vanilla, beating constantly.
+1. Sift the flour and baking powder together, then add to the creamy mixture.
+1. Gently fold in the melted butter. The batter will be very thin.
+1. Pour into the prepared pans.
+1. Bake for 30–40 minutes.
+1. Turn the pans upside down and let the cakes cool before removing them.
 
 ## Notes From Gran
 
-* Makes a Bundt cake — dust with confectioners sugar
-* Fill pan no more than ⅔ full, use extra for cupcakes
+* Delicious as Bundt cake and dusted with confectioners' sugar - fill pan no more than ⅔ full and use extra for cupcakes.
 
 ## Modern Notes
 
-* This is an egg-yolk-rich sponge cake — a great way to use up yolks if you have leftover whites from another recipe -- Claude (AI)
-* The large number of egg yolks gives a very rich, golden cake -- Claude (AI)
-
+* Pour the hot milk in slowly while beating so the egg yolks do not scramble -- Claude (AI)
+* Sift the flour and sugar before measuring them; sifted flour weighs less per cup -- Claude (AI)
+* Gran suggests making [Pat's 3-Layer Coconut Cake](/book_recipes/159/pats_3_-_layer_coconut_cake.html) at the same time, since it uses 8 egg whites and its frosting uses 3 more -- Claude (AI)

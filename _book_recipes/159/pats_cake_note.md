@@ -18,11 +18,9 @@ categories:
 
 ## Notes From Gran
 
-* This is very similar to what my mother called an "ice cream cake"
-* A good idea to make this as Pat's Butter Sponge which uses 11 egg yolks
+* This is very similar to what my mother called an "ice cream cake".
+* A good time to make this cake would be same time as Pat's butter sponge which uses 11 egg yolks.
 
 ## Modern Notes
 
-* Refers to Pat's 3-Layer Coconut Cake on this same page -- Claude (AI)
-* "Pat's Butter Sponge" appears on page 156 as Butter Sponge Cake -- Claude (AI)
-
+* "This cake" is [Pat's 3-Layer Coconut Cake](/book_recipes/159/pats_3_-_layer_coconut_cake.html) on the same page. The cake and its frosting use 11 egg whites, which leaves exactly the 11 yolks needed for Pat's [Butter Sponge Cake](/book_recipes/156/butter_sponge_cake.html) -- Claude (AI)

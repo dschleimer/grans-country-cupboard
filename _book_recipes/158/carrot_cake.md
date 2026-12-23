@@ -3,38 +3,53 @@ layout: recipe
 page: "158"
 recipe: 158/carrot_cake
 page_order: 2
-from: Josephine D'Anna, Chicago
+from: Josephine Lo Monaca - Chicago
 categories:
   - Machine Transcribed
   - Dessert
   - Cakes
   - Baked
   - Vegetables
+  - Ovo-Lacto Vegetarian
 ---
 # Carrot Cake
 
 ## Ingredients
 
+#### Cake
+
 | Ingredient            | Amount  | Notes |
 | --------------------- | ------- | ----- |
-| Wesson Oil            | 1⅓ Cups | Scant |
+| Wesson Oil            | 1½ Cups | Scant |
+| Sifted Flour          | 3 Cups  | |
 | Sugar                 | 2 Cups  | |
-| Sifted Flour          | 2 Cups  | |
-| Baking Powder         | 1 tsp   | |
-| Baking Soda           | 1 tsp   | |
+| Baking Powder         | 2 tsp   | |
+| Baking Soda           | 2 tsp   | |
 | Cinnamon              | 1 tsp   | |
 | Salt                  | 1 tsp   | |
 | Chopped Walnuts       | ½ Cup   | |
+| Cooked Mashed Carrots | 2 Cups  | |
 | Eggs                  | 4       | |
-| Cooked Mashed Carrots | 4 Cups  | |
+
+#### Frosting
+
+| Ingredient          | Amount | Notes |
+| ------------------- | ------ | ----- |
+| Cream Cheese        |        | |
+| Orange              |        | |
+| Lemon               |        | |
+| Confectioners Sugar |        | |
 
 ## Method
 
-1. Put all ingredients in a mixing bowl and beat 2 minutes — do not sift
-1. Pour into a greased and floured loaf pan
-1. Bake at 350°F for 1½ hours or less
-1. Cool and frost with cream cheese frosting
-1. Refrigerate
+1. Preheat oven to 350°F.
+1. Put all of the cake ingredients in a mixing bowl and beat for 2 minutes at low speed.
+1. Put into an ungreased 10-inch tube pan.
+1. Bake for 1¼ hours or less.
+1. Cool.
+1. Mix the cream cheese, orange, lemon, and confectioners sugar into a frosting.
+1. Frost the cake.
+1. Refrigerate.
 
 ## Notes From Gran
 
@@ -42,7 +57,7 @@ categories:
 
 ## Modern Notes
 
-* This version uses cooked mashed carrots, which gives a smoother, moister cake -- Claude (AI)
-* Wesson Oil is a vegetable oil — any neutral cooking oil will work -- Claude (AI)
 * "Scant" means slightly less than the full measurement -- Claude (AI)
-
+* Wesson is a brand of vegetable oil; any neutral cooking oil works -- Claude (AI)
+* Gran gives no amounts for the frosting. A typical starting point is 8 oz softened cream cheese and 3 cups confectioners sugar, flavored with a little orange and lemon juice and grated rind -- Claude (AI)
+* A tube pan is a deep round pan with a hollow center tube, like an angel food cake pan -- Claude (AI)

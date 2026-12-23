@@ -22,5 +22,4 @@ categories:
 
 ## Modern Notes
 
-* A practical tip from Gran — roasted peanuts are much cheaper than pecans and add a similar crunch -- Claude (AI)
-
+*

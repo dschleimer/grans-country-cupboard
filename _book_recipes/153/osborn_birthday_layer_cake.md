@@ -14,47 +14,62 @@ categories:
 
 ## Ingredients
 
-| Ingredient             | Amount  | Notes |
-| ---------------------- | ------- | ----- |
-| Melted Chocolate Chips | ⅓ Cup   | for batter |
-| Graham Crumbs          | ½ Cup   | For topping |
-| Flaked Coconut         | ½ Cup   | For topping |
-| Melted Butter          | ½ Cup   | For topping |
-| Chopped Nuts           | ½ Cup   | For topping |
-| Chocolate Chips        | ⅓ Cup   | For topping |
-| Butter                 | ½ Cup   | For cake |
-| Sugar                  | 1½ Cups | Plus 2 Tbsp |
-| Eggs                   | 2       | One at a time |
-| Vanilla                | 1 tsp   | |
-| Flour                  | 2 Cups  | |
-| Baking Soda            | 1 tsp   | |
-| Salt                   | 1 tsp   | |
-| Buttermilk             | 1¼ Cups | Or sour cream |
-| Heavy Cream            | 1 Cup   | For frosting |
-| Confectioners Sugar    | 2 Tbsp  | For frosting |
-| Vanilla                | 1 tsp   | For frosting |
+#### Crumb Topping
+
+| Ingredient            | Amount | Notes |
+| --------------------- | ------ | ----- |
+| Graham Cracker Crumbs | ½ Cup  | Or use coconut |
+| Flaked Coconut        | 1 Cup  | Or use graham cracker crumbs |
+| Melted Butter         | ⅓ Cup  | |
+| Chopped Nuts          | ½ Cup  | |
+| Chocolate Chips       | ⅔ Cup  | |
+
+#### Cake
+
+| Ingredient      | Amount           | Notes |
+| --------------- | ---------------- | ----- |
+| Chocolate Chips | ⅓ Cup            | |
+| Butter          | ½ Cup            | |
+| Sugar           | 1½ Cups + 2 Tbsp | |
+| Eggs            | 2                | |
+| Vanilla         | 1 tsp            | |
+| Flour           | 2 Cups           | |
+| Baking Soda     | 1 tsp            | |
+| Salt            | 1 tsp            | |
+| Buttermilk      | 1¼ Cups          | Or use sour cream |
+| Sour Cream      | 1¼ Cups          | Or use buttermilk |
+
+#### Frosting and Filling
+
+| Ingredient           | Amount | Notes |
+| -------------------- | ------ | ----- |
+| Heavy Cream          | 1 Cup  | |
+| Confectioner's Sugar | 2 Tbsp | |
+| Vanilla              | 1 tsp  | |
 
 ## Method
 
-1. Melt ⅓ cup chocolate chips and set aside
-1. Combine graham crumbs, coconut, and ½ cup melted butter for the topping; set aside chopped nuts and ⅓ cup chocolate chips
-1. Cream ½ cup butter with sugar
-1. Add eggs one at a time
-1. Blend in the melted chocolate chips and 1 tsp vanilla
-1. Mix flour, baking soda, and salt together
-1. Add dry ingredients alternately with buttermilk or sour cream, ending with dry ingredients
-1. Pour into 2 greased and floured 9-inch layer pans
-1. Sprinkle the reserved crumb mixture over the batter
-1. Bake at 375°F for 30 minutes or until done
+1. Preheat oven to 375°F
+1. Melt ⅓ cup of chocolate chips and set aside
+1. Grease and flour two 9-inch layer cake pans
+1. For the topping, combine the graham cracker crumbs or coconut with the melted butter, chopped nuts, and ⅔ cup of chocolate chips. Set aside
+1. Cream ½ cup of butter with the sugar (beat them together until light and fluffy)
+1. Add the eggs one at a time, mixing after each
+1. Blend in the melted chocolate chips and 1 tsp of vanilla
+1. Mix the flour, baking soda, and salt together
+1. Add the flour mixture to the batter a little at a time, alternating with the buttermilk or sour cream. Begin and end with the flour mixture
+1. Pour the batter into the pans
+1. Sprinkle the crumb mixture over the batter
+1. Bake for 30 minutes, or until done
 1. Cool on racks
-1. For frosting, whip heavy cream stiff with confectioners sugar and vanilla
-1. Spread between layers and refrigerate until serving
+1. For the frosting, whip the heavy cream until stiff, then stir in the confectioner's sugar and 1 tsp of vanilla
+1. Spread the whipped cream between the layers and on top
+1. Refrigerate until serving
 
 ## Notes From Gran
 
-*
+* Refrigerate until serving
 
 ## Modern Notes
 
-* This is a unique cake with a streusel-like topping baked right into each layer, then filled with whipped cream -- Claude (AI)
-
+* Gran wrote "or" beside the coconut in the list of topping ingredients, so this reads it as a choice between graham cracker crumbs and coconut -- Claude (AI)
