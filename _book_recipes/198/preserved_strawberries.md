@@ -3,7 +3,7 @@ layout: recipe
 page: "198"
 recipe: 198/preserved_strawberries
 page_order: 4
-from: Mrs. Sonia P. Alane, N.J.
+from: Mrs. Louie R. Adams, N.J.
 categories:
   - Machine Transcribed
   - Boiled
@@ -18,25 +18,23 @@ categories:
 
 | Ingredient       | Amount  | Notes |
 | ---------------- | ------- | ----- |
-| Berries          | 1 Quart | Washed, stemmed |
+| Strawberries     | 1 Quart | Washed and stemmed |
 | Granulated Sugar | 2 lbs   | |
 
 ## Method
 
-1. Wash and stem berries
-1. Layer strawberries and granulated sugar in a pot
-1. Set and stand overnight, stirring occasionally
-1. In the morning, bring slowly to a boil
-1. Boil 10 minutes — the berries should boil briskly
-1. Cool before preserving
-1. Do only 1 quart at a time
+1. Wash the berries and remove the stems
+1. Mix the berries with the sugar
+1. Let stand overnight, stirring occasionally
+1. In the morning, boil 10 minutes. The whole surface should be boiling, but slowly
+1. Cool before putting in jars
 
 ## Notes From Gran
 
-*
+* Do only 1 quart at a time
 
 ## Modern Notes
 
-* This is an old-fashioned strawberry preserve — the overnight sugar maceration draws out juices and keeps berries whole -- Claude (AI)
-* Doing only 1 quart at a time ensures even cooking and proper set -- Claude (AI)
-* Store in sterilized jars using proper canning procedures -- Claude (AI)
+* 2 lbs of granulated sugar is about 4½ cups -- Claude (AI)
+* **Canning safety:** Putting cooled preserves in jars with no further processing does not make a safe seal for the pantry. Keep these in the refrigerator or freezer. To store jars at room temperature, use a current tested recipe that fills the jars hot and processes them in a boiling water bath -- Claude (AI)
+* Gran's handwriting for the contributor's first name looks like "Louie". It could also be "Lonie" -- Claude (AI)

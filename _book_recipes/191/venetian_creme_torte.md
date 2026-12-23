@@ -3,7 +3,7 @@ layout: recipe
 page: "191"
 recipe: 191/venetian_creme_torte
 page_order: 1
-from: Ellen Osborn
+from: Ellen Ogden
 categories:
   - Machine Transcribed
   - Dessert
@@ -15,50 +15,70 @@ categories:
 
 ## Ingredients
 
-| Ingredient          | Amount  | Notes |
-| ------------------- | ------- | ----- |
-| Flour               | 2 Cups  | For cake |
-| Cocoa               | ½ Cup   | For cake |
-| Baking Soda         | ½ tsp   | For cake |
-| Salt                | ⅛ tsp   | For cake |
-| Butter              | ½ Cup   | For cake |
-| Vanilla             | 1 tsp   | For cake |
-| Sugar               | 1⅓ Cups | For cake |
-| Eggs                | 3       | Well beaten |
-| Buttermilk          | 1 Cup   | For cake |
-| Sugar               | ½ Cup   | For filling |
-| Cornstarch          | ¼ Cup   | For filling |
-| Salt                | ½ tsp   | For filling |
-| Milk                | 1⅓ Cups | For filling |
-| Heavy Cream         | 1 Cup   | For filling |
-| Butter              | ½ Cup   | For filling |
-| Vanilla             | 1 tsp   | For filling |
-| Confectioners Sugar | ½ Cup   | For filling |
+#### Cake
+
+| Ingredient  | Amount  | Notes |
+| ----------- | ------- | ----- |
+| Flour       | 2 Cups  | |
+| Cocoa       | ½ Cup   | |
+| Baking Soda | ½ tsp   | |
+| Salt        | ⅛ tsp   | |
+| Butter      | ½ Cup   | |
+| Vanilla     | 1 tsp   | |
+| Sugar       | 1⅔ Cups | |
+| Beaten Eggs | 3       | Well beaten |
+| Buttermilk  | 1 Cup   | |
+
+#### Icing
+
+| Ingredient                 | Amount  | Notes |
+| -------------------------- | ------- | ----- |
+| Sugar                      | ½ Cup   | |
+| Flour                      | ½ Cup   | |
+| Salt                       | ½ tsp   | |
+| Milk                       | 1⅔ Cups | |
+| Heavy Cream                | 1 Cup   | |
+| Butter                     | 1 Cup   | |
+| Vanilla                    | 1 tsp   | |
+| Sifted Confectioners Sugar | 1½ Cups | |
 
 ## Method
 
-1. Sift flour, cocoa, baking soda, and salt together
-1. Cream butter, vanilla, and sugar until very fluffy, then add slowly
-1. Add well-beaten eggs to the creamed mixture
-1. Alternately add dry ingredients and buttermilk, beat until smooth
-1. Turn batter into 3 greased 9-inch round cake pans lined with greased wax paper
-1. Bake at 350°F for 18 minutes or until done
-1. Cool 10 minutes, remove from pans, cool completely
-1. Split each cake layer to form 6 layers
-1. For the filling: combine sugar, cornstarch, and salt, then gradually add milk, stirring constantly over heat
-1. Stir in heavy cream and butter
-1. Add vanilla and confectioners sugar, beat until fluffy
-1. Chill the filling, then set over ice water and whip until fluffy
-1. Spread filling between all layers and on top
+#### Cake
+
+1. Preheat oven to 350°F
+1. Line the bottoms of three 9-inch round cake pans with greased wax paper
+1. Sift the flour, cocoa, baking soda, and salt together
+1. Beat the butter, vanilla, and sugar together until very fluffy
+1. Slowly add the well-beaten eggs
+1. Add the flour mixture and the buttermilk alternately, a portion of each at a time
+1. Beat only until smooth
+1. Pour the batter into the pans
+1. Bake 18 minutes or until done
+1. Cool 10 minutes, then remove from the pans and cool completely
+1. Slice each cake horizontally into 2 layers, to make 6 layers
+
+#### Icing
+
+1. Combine the sugar, flour, and salt in a heavy saucepan
+1. Add the milk gradually, stirring constantly
+1. Stir in the heavy cream
+1. Cook over medium heat, stirring constantly, until very thick
+1. Boil 1 minute
+1. Chill until set. To speed this up, set the pan over ice water
+1. With an electric mixer, beat the butter and vanilla until soft
+1. Add half of the confectioners sugar and beat until fluffy
+1. Add the chilled cream mixture alternately with the rest of the confectioners sugar, beating until smooth each time
+1. Spread between the cake layers and on top
 1. Chill before serving
 
 ## Notes From Gran
 
-*
+* Cake: 25 minutes to prepare, 18 minutes to bake
+* Icing: 35 minutes to prepare, 45 minutes to chill
 
 ## Modern Notes
 
-* This is an impressive 6-layer chocolate torte with a rich cream filling -- Claude (AI)
-* Splitting cake layers requires a long serrated knife and a steady hand — chill the cakes first for easier cutting -- Claude (AI)
-* Must be refrigerated due to the cream filling -- Claude (AI)
-
+* The butter goes into the icing after the cooked mixture is cold, not while it is on the stove. If the cooked mixture is still warm it will melt the butter -- Claude (AI)
+* A cake is done when a toothpick poked into the center comes out clean -- Claude (AI)
+* Parchment paper works in place of the greased wax paper -- Claude (AI)

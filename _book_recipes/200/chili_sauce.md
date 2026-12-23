@@ -3,13 +3,15 @@ layout: recipe
 page: "200"
 recipe: 200/chili_sauce
 page_order: 2
-from: Great-Grandmother Marter
+from: Great Grandmother Marter
 categories:
   - Machine Transcribed
   - Sauce
   - Condiment
   - Boiled
   - Vegetables
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Chili Sauce
 
@@ -24,25 +26,24 @@ categories:
 | Vinegar             | 2½ Cups | |
 | Salt                | 3 Tbsp  | Not iodized |
 | Allspice            | 2½ tsp  | |
-| Cinnamon            | ½ tsp   | |
-| Cloves              | ½ tsp   | |
+| Cinnamon            | 3 tsp   | |
+| Nutmeg              | ⅓ tsp   | |
 
 ## Method
 
-1. Scald tomatoes without peeling
-1. Coarse grind tomatoes, peppers, and onions — drain off excess juice if very juicy
-1. Add all other ingredients and boil 1 hour
-1. Boil on medium heat and boil
-1. This is quite sweet and delicious
+1. Skin the tomatoes without scalding them (do not dip them in boiling water to loosen the skins)
+1. Coarsely grind the tomatoes, peppers, and onions
+1. Drain off the excess juice if very juicy
+1. Add the other ingredients and boil 1 hour
+1. Put in jars while hot, and seal
 
 ## Notes From Gran
 
+* This is quite sweet and delicious
 * Do not double quantity
 
 ## Modern Notes
 
-* This is a classic homemade chili sauce — a sweet, spiced tomato condiment used on meatloaf, eggs, and sandwiches -- Claude (AI)
-* Not iodized salt is important for canning — iodized salt can cause darkening -- Claude (AI)
-* From Great-Grandmother Marter's recipe collection -- Claude (AI)
-* Do not double — large batches don't reduce properly -- Claude (AI)
-
+* A food processor, pulsed a few times, can do the job of the grinder. Remove the seeds and stems from the peppers first -- Claude (AI)
+* **Canning safety:** Sealing hot jars with no further processing is no longer considered safe. Keep the sauce in the refrigerator or freezer, or use a current tested chili sauce recipe for canning -- Claude (AI)
+* This is a sweet, spiced tomato relish. It contains no chili peppers -- Claude (AI)

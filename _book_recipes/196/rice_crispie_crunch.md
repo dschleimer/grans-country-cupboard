@@ -7,33 +7,34 @@ from: Eunie
 categories:
   - Machine Transcribed
   - Dessert
-  - Pie
-  - Baked
+  - Snacks
   - Double Boiler
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Rice Crispie Crunch
 
 ## Ingredients
 
-| Ingredient              | Amount | Notes |
-| ----------------------- | ------ | ----- |
-| Small Butterscotch Bits | 1 pkg  | |
-| Peanut Butter           | ½ Cup  | |
-| Rice Crispies           | 3 Cups | |
+| Ingredient        | Amount | Notes |
+| ----------------- | ------ | ----- |
+| Butterscotch Bits | 1 pkg  | Small |
+| Peanut Butter     | ½ Cup  | |
+| Rice Crispies     | 3 Cups | |
+| Butter            |        | For the pan |
 
 ## Method
 
-1. Melt butterscotch bits and peanut butter together in a double boiler
-1. Stir in 3 cups Rice Crispies
-1. Press into a buttered 9×9-inch pan
-1. No baking required
+1. Butter a 9×9-inch pan
+1. Melt the butterscotch bits and peanut butter together in a double boiler (a bowl set over a pan of simmering water)
+1. Stir in the Rice Crispies
+1. Press into the buttered pan
 
 ## Notes From Gran
 
-*
+* No baking
 
 ## Modern Notes
 
-* This is a quick no-bake treat — similar to Rice Krispie treats but with butterscotch and peanut butter instead of marshmallow -- Claude (AI)
-* Can also be dropped by spoonfuls onto wax paper instead of pressed into a pan -- Claude (AI)
-
+* Butterscotch bits are butterscotch baking chips. A small package was about 6 oz, or 1 cup -- Claude (AI)
+* Let it cool until firm before cutting -- Claude (AI)

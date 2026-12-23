@@ -18,10 +18,9 @@ categories:
 
 ## Notes From Gran
 
-* For all pickling use uniodized salt — which tends to darken pickles (iodized darkens)
+* For all pickling use uniodized salt - which tends to darken pickles. (iodized darkens)
 
 ## Modern Notes
 
-* "Uniodized" means non-iodized — pickling salt or kosher salt are the modern equivalents -- Claude (AI)
-* Iodized salt can cause cloudiness in brine and darkening of pickled vegetables -- Claude (AI)
-
+* The wording is easy to misread. It is iodized salt that darkens pickles, so use salt without iodine -- Claude (AI)
+* Pickling or canning salt is the best choice. It is plain fine salt with no iodine or anti-caking agents, which can turn the brine cloudy -- Claude (AI)

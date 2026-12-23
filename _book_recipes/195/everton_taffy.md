@@ -10,6 +10,8 @@ categories:
   - Dessert
   - Snacks
   - Stovetop
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Everton Taffy
 
@@ -20,25 +22,24 @@ categories:
 | Brown Sugar | 1 Cup  | |
 | Water       | ½ Cup  | |
 | Vinegar     | 1 Tbsp | |
-| Butter      | ⅛ lb   | |
+| Butter      | ⅛ lb   | Plus a little for the pan |
 | Vanilla     | 1 tsp  | |
 
 ## Method
 
-1. Boil sugar, water, vinegar, and butter together
-1. Cook until it forms a hard ball when a bit is tested in water
-1. Add vanilla
-1. Pour into a buttered pan
-1. When hard, crack into pieces
+1. Butter a pan
+1. Mix the brown sugar, water, vinegar, and butter in a saucepan
+1. Cook until a bit dropped in cold water forms a hard ball
+1. Add the vanilla
+1. Pour into the buttered pan
+1. When hard, crack the bottom of the pan to break up the candy
 
 ## Notes From Gran
 
-* Pull candy — buttering fingers to keep from sticking
+*
 
 ## Modern Notes
 
-* Everton toffee is a classic English candy from the town of Everton near Liverpool -- Claude (AI)
-* Hard ball stage is 250°F–265°F on a candy thermometer -- Claude (AI)
-* The vinegar prevents crystallization and adds a slight tang -- Claude (AI)
-* Can be pulled while warm for a lighter color and chewier texture, or left to harden for a brittle toffee -- Claude (AI)
-
+* ⅛ lb of butter is ½ stick, or 4 Tbsp -- Claude (AI)
+* Hard ball stage is 250–265°F on a candy thermometer. Candy cooked only this far may stay chewy. For a brittle toffee that cracks, similar recipes cook to about 300°F -- Claude (AI)
+* Everton toffee is a hard butter candy named for the Everton district of Liverpool, England -- Claude (AI)

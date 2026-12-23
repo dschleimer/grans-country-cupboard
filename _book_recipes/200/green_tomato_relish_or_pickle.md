@@ -3,13 +3,15 @@ layout: recipe
 page: "200"
 recipe: 200/green_tomato_relish_or_pickle
 page_order: 1
-from: Bill Adams' Mother
+from: Bill Allen's Mother
 categories:
   - Machine Transcribed
   - Condiment
   - Boiled
   - Overnight Recipe
   - Vegetables
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Green Tomato Relish or Pickle
 
@@ -17,33 +19,32 @@ categories:
 
 | Ingredient     | Amount | Notes |
 | -------------- | ------ | ----- |
-| Green Tomatoes | 1 Peck | Cut |
-| Onions         | 6 lbs  | Fine |
-| Salt           | 1 Cup  | For overnight |
+| Green Tomatoes | 1 Peck | Cut fine |
+| Large Onions   | 6      | Cut fine |
+| Salt           | 1 Cup  | |
 | Sugar          | 2 Cups | |
-| Cloves         | 1 Cup  | |
-| Ginger         | 1 Cup  | |
+| Cloves         | 1 tsp  | |
+| Ginger         | 1 tsp  | |
 | Mustard Seed   | 2 Tbsp | |
 | Celery Seed    | 2 Tbsp | |
 | Vinegar        | 2 Cups | |
 
 ## Method
 
-1. Cut green tomatoes and onions fine
-1. Sprinkle with 1 cup salt overnight
-1. Drain well in the morning
-1. Add sugar, cloves, ginger, mustard seed, and celery seed
-1. Cover with 2 cups vinegar
+1. Cut the green tomatoes and onions fine
+1. Sprinkle with the salt and let stand overnight
+1. In the morning, drain well
+1. Add the sugar, cloves, ginger, mustard seed, and celery seed
+1. Cover with the vinegar
 1. Boil 2 hours
-1. Place in a stone crock with a cover — could also be put in jars
+1. Place in a stone crock with a cover
 
 ## Notes From Gran
 
-*
+* Could also be put in jars
 
 ## Modern Notes
 
-* A peck is about 12–14 lbs of tomatoes — this makes a very large batch -- Claude (AI)
-* Green tomato relish is a classic end-of-season recipe for using unripened tomatoes before frost -- Claude (AI)
-* Store in sterilized jars for long-term preservation -- Claude (AI)
-
+* A peck is ¼ bushel, about 13 lbs of tomatoes -- Claude (AI)
+* **Food safety:** Storing this at room temperature in a crock, or in jars that have not been processed, is no longer considered safe. There is also only a little vinegar for this many tomatoes and onions. Keep it in the refrigerator or freezer, or use a current tested recipe for canning -- Claude (AI)
+* Use salt without iodine. See Gran's [Pickling Note](/book_recipes/200/pickling_note.html) -- Claude (AI)

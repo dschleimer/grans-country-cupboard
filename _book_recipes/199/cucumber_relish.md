@@ -10,28 +10,32 @@ categories:
   - Overnight Recipe
   - Boiled
   - Vegetables
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Cucumber Relish
 
 ## Ingredients
 
-| Ingredient   | Amount | Notes |
-| ------------ | ------ | ----- |
-| Cucumbers    | 12     | |
-| Onions       |        | Cut in small pieces |
-| Salt         |        | For soaking |
-| Brown Sugar  | 1 lb   | |
-| Whole Spices | 2 tsp  | |
-| Cornstarch   |        | To thicken |
+| Ingredient         | Amount  | Notes |
+| ------------------ | ------- | ----- |
+| Cucumbers          | 12      | |
+| Onions             | 6       | |
+| Salt               |         | For the soaking water |
+| Vinegar            | 1 Quart | |
+| Brown Sugar        | 1 lb    | |
+| Mixed Pickle Spice | 2 Tbsp  | |
+| Cornstarch         | 1 Tbsp  | |
 
 ## Method
 
-1. Cut cucumbers and onions in small pieces
-1. Soak overnight in salt water in separate pans
-1. Drain well the next morning
-1. Add brown sugar and whole spices
-1. Cook together for 15 minutes
-1. Pour while hot into sterilized jars
+1. Cut the cucumbers and onions in small pieces
+1. Soak them overnight in salt water, in separate pans
+1. In the morning, drain well
+1. Sterilize the jars
+1. Put the cucumbers and onions in a large pot and add the vinegar, brown sugar, pickle spice, and cornstarch
+1. Cook together 15 minutes
+1. Put in the sterilized jars while hot
 
 ## Notes From Gran
 
@@ -39,7 +43,7 @@ categories:
 
 ## Modern Notes
 
-* This is a simple cucumber relish — great for hot dogs and burgers -- Claude (AI)
-* Soaking overnight in salt water draws out excess moisture for a crisper relish -- Claude (AI)
-* Use pickling cucumbers for the best texture -- Claude (AI)
-
+* **Canning safety:** Filling jars with hot food and sealing them with no further processing is no longer considered safe, and cornstarch is not recommended in home-canned foods because it slows the heat reaching the center of the jar. Keep this relish in the refrigerator -- Claude (AI)
+* Gran does not say how much salt to use for soaking. Her [Sour Gherkins](/book_recipes/203/sour_gherkins.html) recipe uses 1 cup of salt to each gallon of water -- Claude (AI)
+* Mix the cornstarch with a little of the cold vinegar first so it does not make lumps -- Claude (AI)
+* Mixed pickle spice, or pickling spice, is a blend of whole spices sold in the spice aisle -- Claude (AI)

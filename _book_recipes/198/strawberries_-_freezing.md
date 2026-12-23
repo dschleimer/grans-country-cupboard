@@ -17,16 +17,18 @@ categories:
 
 | Ingredient         | Amount | Notes |
 | ------------------ | ------ | ----- |
-| Fresh Strawberries |        | with caps |
+| Fresh Strawberries |        | With caps attached |
 | Sugar              |        | A little |
 
 ## Method
 
-1. Pick local berries with caps attached
+1. Pick fresh berries with the caps (the green leafy tops) attached
 1. Refrigerate as soon as possible
-1. When ready to use, wash the berries gently — do not soak
-1. Remove caps
-1. Use berries whole, sliced, or crushed, adding a little sugar
+1. When ready to use, wash the berries gently. Do not soak them
+1. Remove the caps after washing
+1. Leave the berries whole, slice them, or crush them
+1. Add a little sugar
+1. Freeze
 
 ## Notes From Gran
 
@@ -34,6 +36,4 @@ categories:
 
 ## Modern Notes
 
-* These are instructions for freezing fresh strawberries for later use -- Claude (AI)
-* Spread berries in a single layer on a sheet pan to freeze individually before bagging — prevents clumping -- Claude (AI)
-* Frozen berries keep well for up to a year -- Claude (AI)
+* To keep whole berries from freezing into one lump, freeze them in a single layer on a tray, then move them to a bag or container -- Claude (AI)

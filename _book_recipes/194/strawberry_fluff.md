@@ -14,22 +14,23 @@ categories:
 
 ## Ingredients
 
-| Ingredient          | Amount | Notes |
-| ------------------- | ------ | ----- |
-| Egg Whites          | 2      | |
-| Gran. Sugar         | ½ Cup  | |
-| Frozen Strawberries | 1 pkg  | |
-| Whipped Cream       | ½ Cup  | |
-| Lemon Juice         |        | A few drops |
+| Ingredient           | Amount | Notes |
+| -------------------- | ------ | ----- |
+| Egg White            | 1      | |
+| Granulated Sugar     | ½ Cup  | |
+| Crushed Strawberries | ½ Cup  | |
+| Whipped Cream        | 1 Cup  | |
+| Lemon Juice          |        | A few drops |
+| Ripe Strawberries    |        | For garnish |
 
 ## Method
 
-1. Beat egg whites slightly
-1. Add a few drops of lemon juice, then gradually add sugar and strawberries alternately
-1. Beat until the mixture expands to fill a quart bowl and is very stiff — this takes a while
-1. Fold in whipped cream
+1. Beat the egg white slightly
+1. Add a few drops of lemon juice
+1. Gradually beat in the sugar and crushed strawberries, alternating a little of each, until the mixture expands to fill a quart bowl and is very light and fluffy
+1. Fold in the whipped cream
 1. Pile into parfait glasses and chill thoroughly
-1. Garnish with a ripe strawberry and serve
+1. Garnish each with a ripe strawberry and serve
 
 ## Notes From Gran
 
@@ -37,7 +38,6 @@ categories:
 
 ## Modern Notes
 
-* This is a fruit mousse/fluff — the egg whites expand dramatically when beaten with the sugar and fruit -- Claude (AI)
-* Beat for at least 10–15 minutes for proper volume -- Claude (AI)
-* Note: this uses raw egg whites — use pasteurized eggs if this is a concern -- Claude (AI)
-* Must be served cold -- Claude (AI)
+* The egg white is not cooked. Use a pasteurized egg white, especially for children, pregnant women, older people, or anyone with a weak immune system -- Claude (AI)
+* About ½ cup of liquid cream makes 1 cup whipped -- Claude (AI)
+* Parfait glasses are tall, narrow dessert glasses. Any small glass or dish works -- Claude (AI)

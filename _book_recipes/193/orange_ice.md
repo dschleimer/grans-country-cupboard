@@ -3,7 +3,7 @@ layout: recipe
 page: "193"
 recipe: 193/orange_ice
 page_order: 3
-from: Aunt Edith Sebright
+from: Aunt Edith Gobright
 categories:
   - Machine Transcribed
   - Ovo-Lacto Vegetarian
@@ -15,19 +15,19 @@ categories:
 
 ## Ingredients
 
-| Ingredient | Amount | Notes |
-| ---------- | ------ | ----- |
-| Oranges    | 6      | Squeezed |
-| Lemon      | 1      | Squeezed |
-| Eggs       | 3      | Well beaten |
-| Milk       | 1 Cup  | |
+| Ingredient  | Amount | Notes |
+| ----------- | ------ | ----- |
+| Oranges     | 6      | Juice only |
+| Lemon       | 1      | Juice only |
+| Beaten Eggs | 3      | Well beaten |
+| Sugar       | 1 Cup  | |
 
 ## Method
 
-1. Squeeze the juice from 6 oranges and 1 lemon
-1. Add to 3 well-beaten eggs
-1. Add milk
-1. Mix together and freeze in an ice box tray
+1. Squeeze the juice from the oranges and lemon
+1. Add the juice to the well-beaten eggs
+1. Add the sugar and mix together
+1. Freeze in one ice box tray
 
 ## Notes From Gran
 
@@ -35,7 +35,5 @@ categories:
 
 ## Modern Notes
 
-* This is a simple citrus ice — halfway between a sherbet and a sorbet -- Claude (AI)
-* Stir the mixture a few times during freezing for a smoother texture -- Claude (AI)
-* The eggs give it a creamier consistency than a plain fruit ice -- Claude (AI)
-* Note: this uses raw eggs — use pasteurized eggs if this is a concern -- Claude (AI)
+* An "ice box tray" is a metal ice cube tray with the divider taken out. Any shallow freezer-safe pan works -- Claude (AI)
+* The eggs are not cooked. Use pasteurized eggs, especially for children, pregnant women, older people, or anyone with a weak immune system -- Claude (AI)

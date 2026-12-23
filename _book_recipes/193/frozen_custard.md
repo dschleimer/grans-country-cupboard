@@ -25,24 +25,20 @@ categories:
 
 ## Method
 
-1. Beat eggs and sugar until light and lemon-colored
-1. Scald the milk
-1. Add the sugar slowly to the scalded milk
-1. Add the egg mixture, stirring constantly
-1. Put mixture into a pan and cook slowly to a soft custard, stirring all the time, until it coats the back of a spoon
-1. Cool the custard completely before freezing
-1. Stir in the cream and beat well
+1. Beat the eggs and sugar until very light
+1. Scald the milk (heat until just steaming, not boiling)
+1. Pour the milk slowly over the eggs, beating all the time
+1. Put the mixture into a pan and cook slowly to a soft custard, stirring all the time, until it coats the spoon
+1. Let the mixture cool
+1. Just before freezing, stir in the cream and blend well
 1. Add vanilla to taste
-1. Freeze in an ice cream freezer
-1. Makes a little more than 3 quarts
+1. Freeze
 
 ## Notes From Gran
 
-* 1935
+* This makes a little more than 3 quarts
 
 ## Modern Notes
 
-* This is a rich egg custard frozen dessert — 6 eggs and a quart of cream make it very luxurious -- Claude (AI)
-* The custard must coat the back of a spoon (about 170°F) — do not let it boil or the eggs will curdle -- Claude (AI)
-* Cool completely before adding cream and freezing -- Claude (AI)
-
+* The custard is ready when you can draw a finger across the back of the coated spoon and the line stays clean, at about 170°F. Do not let it boil or the eggs will curdle -- Claude (AI)
+* Gran does not say how to freeze it. An ice cream maker gives a smooth result; if you freeze it in a pan, stir it several times as it hardens -- Claude (AI)
