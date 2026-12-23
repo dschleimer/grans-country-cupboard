@@ -36,9 +36,9 @@ categories:
 1. Bake 35 to 45 minutes
 
 ## Notes From Gran
+
 * Good with Pork Chops
 
 ## Modern Notes
 
-* 
-
+* A can of soup here means a standard can of condensed soup (about 10½ oz) -- Claude (AI)

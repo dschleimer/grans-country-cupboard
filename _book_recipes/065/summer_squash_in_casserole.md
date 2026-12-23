@@ -12,7 +12,7 @@ categories:
   - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
-# Summer Squash in Casserole
+# Summer Squash en Casserole
 
 ## Ingredients
 
@@ -42,9 +42,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* "En casserole" is French for cooked and served in a casserole dish -- Claude (AI)
+* Canned fried onions are the crisp French-fried kind, such as French's. Gran doesn't give a can size -- Claude (AI)

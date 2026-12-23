@@ -14,15 +14,15 @@ categories:
 
 ## Ingredients
 
-| Ingredient            | Amount         | Notes |
-| --------------------- | -------------- | ----- |
-| Tomatoes              | 1 Large can    | |
-| Sharp Cheese Cut Fine | ½ lb           | |
-| Onions                | 5 med          | Sliced Thin |
-| Raw Rice         | 6 Tbsp         | |
-| Hot Water             | ½ cup          | |
-| Stuffed Olives        | 1 Small bottle | Including Juice |
-| Bacon Drippings       | 1 Tbsp         | |
+| Ingredient              | Amount         | Notes |
+| ----------------------- | -------------- | ----- |
+| Tomatoes                | 1 Large can    | |
+| Finely Cut Sharp Cheese | ½ lb           | |
+| Onions                  | 5 med          | Sliced Thin |
+| Raw Rice                | 6 Tbsp         | |
+| Hot Water               | ½ cup          | |
+| Stuffed Olives          | 1 Small bottle | Including Juice |
+| Bacon Drippings         | 1 Tbsp         | |
 
 ## Method
 
@@ -40,5 +40,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A large can of tomatoes today is 28 oz -- Claude (AI)

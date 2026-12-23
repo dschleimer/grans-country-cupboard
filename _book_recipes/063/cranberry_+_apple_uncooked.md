@@ -23,15 +23,16 @@ categories:
 
 ## Method
 
-1. Run Cranberries and apples through a meat grinder
+1. Run cranberries and apples through a meat grinder
 1. Add granulated sugar
 1. Stir frequently for a couple of hours
 1. Cover top with paraffin and keep until used
 
 ## Notes From Gran
+
 * Good
 
 ## Modern Notes
 
-* 
-
+* A food processor, pulsed until finely chopped, can stand in for the meat grinder -- Claude (AI)
+* Sealing jars with paraffin (melted wax) is no longer considered safe, and this relish is never cooked. Keep it covered in the refrigerator, or freeze it, instead of storing it at room temperature -- Claude (AI)

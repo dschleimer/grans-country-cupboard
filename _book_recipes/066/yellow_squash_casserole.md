@@ -8,6 +8,7 @@ categories:
   - Casserole
   - Boiled
   - Baked
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Yellow Squash Casserole
@@ -33,11 +34,12 @@ categories:
 1. Butter baking dish
 1. Wash squash
 1. Cut into chunks
-1. Cook tender
+1. Cook until tender
 1. Drain
 1. Chop Onion and Green Pepper fine
 1. Beat eggs
 1. Add onion, Green Pepper, Mayonnaise, and Parmesan
+1. Add the drained squash
 1. Add Salt and Pepper to taste
 1. Mix well
 1. Put into buttered baking dish
@@ -47,9 +49,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't say how to cook the squash. Boiling or steaming the chunks until a fork goes in easily works. Drain well so the casserole isn't watery -- Claude (AI)
+* "Blue Ribbon" refers to Hellmann's mayonnaise, which has a blue ribbon on its label (sold as Best Foods in the western US) -- Claude (AI)

@@ -29,7 +29,6 @@ categories:
 | Pepper            |        | |
 | Poultry Seasoning |        | |
 
-
 ## Method
 
 1. Preheat oven to 350 °F
@@ -41,9 +40,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* The turkey should already be cooked -- Claude (AI)
+* A can of soup here means a standard can of condensed soup (about 10½ oz) -- Claude (AI)

@@ -10,6 +10,7 @@ categories:
   - Baked
   - Pork
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Sausage + Wild Rice Casserole
@@ -25,6 +26,7 @@ categories:
 | Stewed Tomatoes  | 1 can       | |
 
 ## Method
+
 1. Preheat oven to 350 °F
 1. Cook Wild Rice
 1. Cut up onion
@@ -35,9 +37,9 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* This calls for loose (bulk) sausage, or links with the casings removed. "Medium seasoning" means medium spiciness -- Claude (AI)
+* It is unclear whether the 1 cup of wild rice is measured before or after cooking. Wild rice expands to 3 to 4 times its dry volume -- Claude (AI)

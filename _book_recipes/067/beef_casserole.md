@@ -6,10 +6,12 @@ page_order: 1
 from: Gwen W
 categories:
   - Casserole
-  - Soufflé
-  - Noodles
+  - Pasta
   - Pan Fried
   - Baked
+  - Beef
+  - Meat
+  - Main
   - Human Transcribed
 ---
 # Beef Casserole
@@ -38,15 +40,17 @@ categories:
 1. Brown meat slightly
 1. Add Onions, peppers, and Celery
 1. Steam until tender
-1. Add mushrooms, tomato soup, tomato sauce, cooked Noodles, and Olives
+1. Add mushrooms, tomato soup, tomato sauce, cooked Noodles, and whole Olives
 1. Mix well and transfer to roasting pan
 1. Grate cheese if necessary and put on top of roasting pan
 1. Bake 15 to 20 minutes until cheese is light brown
 
 ## Notes From Gran
+
 * Gran prefers to bake this 1 hour, then add the cheese and bake longer until cheese is light brown.
 
 ## Modern Notes
 
-* 
-
+* A can of soup here means a standard can of condensed soup (about 10½ oz) -- Claude (AI)
+* "Steam until tender" here means to cover the pan and let the vegetables soften in their own moisture -- Claude (AI)
+* Pennsylvania Dutch is a brand of egg noodles. Any egg noodles will work -- Claude (AI)

@@ -6,9 +6,12 @@ page_order: 1
 categories:
   - Vegetables
   - Stuffed Vegetables
-  - Noodles
+  - Pasta
   - Boiled
   - Baked
+  - Beef
+  - Meat
+  - Main
   - Human Transcribed
 ---
 # Noodle + Beef Stuffed Tomato
@@ -35,10 +38,10 @@ categories:
 1. Chop Onion
 1. Brown beef and onions in Mazola Oil
 1. Slice off tops of tomatoes
-1. Scoop out centers of tomatoes, leaving a ½ inch shell and preserving pulp
+1. Scoop out centers of tomatoes, leaving a ½ inch shell and saving the pulp
 1. Add to tomato pulp the noodles, basil, pepper and sherry
 1. Add salt to taste
-1. Combine beef and tomato mixture 
+1. Combine beef and tomato mixture
 1. Fill Tomato shells
 1. Put remaining mixture in bottom of greased baking dish
 1. Put the stuffed tomatoes on top of the tomato mixture in the dish
@@ -46,9 +49,8 @@ categories:
 
 ## Notes From Gran
 
-* 
+*
 
 ## Modern Notes
 
-* 
-
+* Mazola is a brand of corn oil. Any neutral cooking oil will work -- Claude (AI)
