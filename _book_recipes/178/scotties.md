@@ -41,6 +41,6 @@ categories:
 
 ## Modern Notes
 
-* The vanilla measurement is hard to read, because the line above runs into it. It looks like "2 tbsp" but could be "2 tsp". 2 tsp would be a more usual amount for a batch this size -- Claude (AI)
+* 2 Tbsp of vanilla is more than usual for a batch this size, but it is what the recipe calls for -- Claude (AI)
 * Gran doesn't give a pan size. A 9-inch square pan is a reasonable guess -- Claude (AI)
 * ¼ lb of butter is 1 stick, or ½ cup -- Claude (AI)
