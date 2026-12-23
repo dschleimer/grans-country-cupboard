@@ -11,6 +11,7 @@ categories:
   - Sautéed
   - Poultry
   - Meat
+  - Main
   - Human Transcribed
 ---
 # Chicken and Ham Bake
@@ -20,31 +21,33 @@ categories:
 | Ingredient        | Amount                   | Notes |
 | ----------------- | ------------------------ | ----- |
 | Chopped Onion     | ¼ cup                    | |
-| Margarine         | ¼ cup                    | or butter |
-| Parsley flakes    | 2 Tbsp                   | |
-| Black pepper      | ⅛ tsp                    | |
-| Poultry seasoning | ½ tsp                    | See modern notes |
-| Cracker crumbs    | 1 cup                    | |
+| Margarine         | ¼ cup                    | Or butter |
+| Parsley Flakes    | 2 Tbsp                   | |
+| Black Pepper      | ⅛ tsp                    | |
+| Poultry Seasoning | ½ tsp                    | See modern notes |
+| Cracker Crumbs    | 1 cup                    | |
 | Water             | ¼ cup                    | |
 | Egg               | 1                        | |
-| Chicken           | 1½ cup                   | cooked and chopped |
+| Chicken           | 1½ cups                  | Cooked and chopped |
 | Cheese            | ¼ lb cubed + ¼ lb sliced | |
-| Ham               | 6 slices                 | boiled |
+| Ham               | 6 slices                 | Boiled |
 
 ## Method
+
 1. Preheat oven to bake at 350° F.
-2. Sauté onion in margarine or butter.
-3. Add parsley, pepper, poultry seasoning, cracker crumbs, water, egg, chicken, and cubed cheese. Mix well.
-4. Place 1 large spoonful of mixture in center of each slice of ham and fold ham over mixture.
-5. Place stuffed and rolled ham in 6"x 10"x 2" pan.
-6. Cover with foil.
-7. Bake 25 min. Then remove foil.
-8. Lay slices of cheese on center of ham rolls.
-9. Return to oven uncovered for 5 min or until cheese is melted.
-    
+1. Sauté onion in margarine or butter.
+1. Add parsley, pepper, poultry seasoning, cracker crumbs, water, egg, chicken, and cubed cheese. Mix well.
+1. Place 1 large spoonful of mixture in center of each slice of ham and fold ham over mixture.
+1. Place stuffed and rolled ham in 6"x10"x2" pan.
+1. Cover with foil.
+1. Bake 25 min. Then remove foil.
+1. Lay slices of cheese on center of ham rolls.
+1. Return to oven uncovered for 5 min or until cheese is melted.
+
 ## Notes From Gran
+
 * Makes 6 servings.
 
 ## Modern Notes
-* Poultry seasoning is a blend of sage, thyme, marjoram, rosemary, oregano, and nutmeg. 
 
+* Poultry seasoning is a blend of sage, thyme, marjoram, rosemary, oregano, and nutmeg.

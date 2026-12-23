@@ -48,5 +48,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Instant minced onion is dried onion flakes. If using fresh, 2 Tbsp of dried is roughly equal to ½ cup of minced fresh onion. -- Claude (AI)
+* Light cream has about 20% fat. Half-and-half is the closest common substitute. -- Claude (AI)

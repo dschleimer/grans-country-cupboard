@@ -8,7 +8,7 @@ categories:
   - Vegetables
   - Veal
   - Main
-  - Side
+  - Side Dish
   - Stovetop
   - Human Transcribed
 ---
@@ -22,7 +22,7 @@ categories:
 | Margarine                | 2 Tbsp      | |
 | Onion Soup Mix           | 1 envelope  | Lipton's |
 | Apple Juice              | 1 cup       | |
-| White Onions                   | 1 bag       | Frozen  |
+| White Onions             | 1 bag       | Frozen |
 | Quartered White Potatoes | 4           | |
 | Carrots                  | 4 large     | In Pieces |
 | Sliced Parsnips          | 2 medium    | |
@@ -32,7 +32,7 @@ categories:
 ## Method
 
 1. Have the butcher debone and roll a veal shoulder
-1. Brown Veal in margerine on stovetop
+1. Brown Veal in margarine on stovetop
 1. Add Onion soup mix and apple juice
 1. Heat to boiling
 1. Cover and simmer for 2 hours - turning meat twice
@@ -52,5 +52,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Frozen small white onions are usually sold as pearl onions. -- Claude (AI)
+* To avoid lumps, stir the flour into a little cold water before adding it to the pot. -- Claude (AI)

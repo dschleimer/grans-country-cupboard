@@ -8,7 +8,6 @@ categories:
   - Main
   - Chicken
   - Baked
-  - Meat
   - Poultry
   - Human Transcribed
 ---

@@ -8,7 +8,6 @@ categories:
   - Main
   - Chicken
   - Casserole
-  - Meat
   - Stovetop
   - Baked
   - Poultry
@@ -31,7 +30,7 @@ categories:
 | Cream of Chicken Soup  | 1 can  | |
 | Sauterne               | ½ cup  | This is a sweet wine - Use Sauterne or Sherry, not both |
 | Sherry                 | ½ cup  | Use Sauterne or Sherry, not both |
-| Onions                 | 1 bag  | Optional - Frozen |
+| Small White Onions     | 1 bag  | Optional - Frozen |
 
 ## Method
 
@@ -55,5 +54,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Seasoned flour is flour mixed with salt and pepper. Shake the chicken pieces with it in a bag to coat them. -- Claude (AI)
+* In the US in the 1970s, "sauterne" was a generic label for inexpensive white wine, which could be dry or sweet. It was not necessarily the French dessert wine Sauternes. -- Claude (AI)

@@ -5,7 +5,6 @@ recipe: 110/hawaiian_chicken_wings
 page_order: 1
 from: Gwen W
 categories:
-  - Meat
   - Appetizers
   - Finger Food
   - Party Food
@@ -23,7 +22,7 @@ categories:
 | Chicken Wings | 12     | |
 | Butter        | ¼ lb   | |
 | Flour         | 1 cup  | |
-| Ginger        | 1 tsp  | |
+| Ginger        | 2 tsp  | |
 | Salt          | 1 tsp  | |
 | Sesame Seeds  |        | Optional |
 
@@ -43,9 +42,8 @@ categories:
 
 ## Notes From Gran
 
-* Serve hot or Cold
+* Serve hot or cold
 
 ## Modern Notes
 
-* 
-
+*

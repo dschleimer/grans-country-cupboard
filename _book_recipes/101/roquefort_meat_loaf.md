@@ -10,6 +10,8 @@ categories:
   - Baked
   - Stovetop
   - Casserole
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Roquefort Meat Loaf
@@ -38,6 +40,7 @@ categories:
 1. Chop onion, garlic, and celery
 1. Saute chopped vegetables in butter
 1. Remove from heat and add remaining ingredients except hard-boiled eggs
+1. Put the meat mixture in the baking dish
 1. If desired, shell hard-boiled eggs and press into meat mixture in a row in center of baking dish
 1. Bake for 1 hour
 
@@ -47,5 +50,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+*

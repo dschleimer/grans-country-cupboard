@@ -20,7 +20,7 @@ categories:
 | ----------------- | ---------- | ----- |
 | Chickens          | 2          | Cut-up |
 | Cut Up Onion      | 1          | |
-| Season Salt       |            | |
+| Seasoned Salt     |            | |
 | Pepper            |            | |
 | Italian Seasoning |            | |
 | Paprika           |            | |
@@ -40,5 +40,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+*

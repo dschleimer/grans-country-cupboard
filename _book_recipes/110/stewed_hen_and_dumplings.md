@@ -22,7 +22,7 @@ categories:
 | Cut Up Onions | 2      | |
 | Cut Up Celery | 2 ribs | |
 | Salt          |        | |
-| Dumplings     |        | [See Recipe](/book_recipes/185/12_stew_dumplings) |
+| Dumplings     |        | [See Recipe](/book_recipes/185/12_stew_dumplings.html) |
 
 
 ## Method
@@ -32,8 +32,8 @@ categories:
 1. Cut up celery and add
 1. Add salted water
 1. Simmer, covered, until tender 2½ to 3 hours
-1. Prepare dumplings from [Recipe](/book_recipes/185/12_stew_dumplings)
-1. Add dumplings and cook 15 minutes longer
+1. Prepare dumplings from [Recipe](/book_recipes/185/12_stew_dumplings.html)
+1. Add dumplings, cover, and cook 15 minutes longer
 
 ## Notes From Gran
 
@@ -41,5 +41,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A hen is an older, tougher bird, sold today as a stewing hen or stewing chicken, which is why it simmers so long. An ordinary supermarket chicken will be tender in about 1 to 1½ hours. -- Claude (AI)

@@ -8,6 +8,8 @@ categories:
   - Vegetables
   - Boiled
   - Overnight Recipe
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Chestnuts in the Shell

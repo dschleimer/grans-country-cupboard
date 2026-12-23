@@ -8,6 +8,7 @@ categories:
   - Main
   - Veal
   - Sauce
+  - Sautéed
   - Human Transcribed
 ---
 # Veal Scallops with Port
@@ -47,5 +48,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Veal scallops are thin, boneless slices of veal, also sold as scaloppine or cutlets. They have nothing to do with the shellfish. -- Claude (AI)

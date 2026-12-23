@@ -7,27 +7,27 @@ categories:
   - Stovetop
   - Grilled
   - Chicken
-  - Meat
   - Main
   - Poultry
+  - Overnight Recipe
   - Human Transcribed
 ---
 # Deviled Drumsticks
 
 ## Ingredients
 
-| Ingredient           | Amount  | Notes |
-| -------------------- | ------- | ----- |
-| Chicken Legs         | 8       | |
-| Red Wine             | 1 cup   | Mellow |
-| Wine Vinegar         | 2 Tbsp  | |
-| Salt                 | ½ tsp   | |
-| Garlic Salt          | ½ tsp   | |
-| Pepper               | ¼ tsp   | |
-| Brown Sugar          | 2 Tblsp | |
-| Worcestershire Sauce | 1 tsp   | |
-| Catsup               | ½ cup   | |
-| Butter               | 2 Tbsp  | |
+| Ingredient           | Amount | Notes |
+| -------------------- | ------ | ----- |
+| Chicken Legs         | 8      | |
+| Red Wine             | 1 cup  | Mellow |
+| Wine Vinegar         | 2 Tbsp | |
+| Salt                 | ½ tsp  | |
+| Garlic Salt          | ½ tsp  | |
+| Pepper               | ¼ tsp  | |
+| Brown Sugar          | 2 Tbsp | |
+| Worcestershire Sauce | 1 tsp  | |
+| Catsup               | ½ cup  | |
+| Butter               | 2 Tbsp | |
 
 ## Method
 
@@ -45,10 +45,9 @@ categories:
 
 * Serve hot or cold
 * To grill over charcoal
- * add butter to marinade
- * brush often over chicken until done
+   * add butter to marinade
+   * brush often over chicken until done
 
 ## Modern Notes
 
-* 
-
+* If grilling, boil the marinade before brushing it on, since raw chicken has been sitting in it overnight. -- Claude (AI)

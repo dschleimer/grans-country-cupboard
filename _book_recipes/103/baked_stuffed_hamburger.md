@@ -8,7 +8,6 @@ categories:
   - Casserole
   - Main
   - Beef
-  - Sandwich
   - Pork
   - Baked
   - Meat
@@ -18,25 +17,24 @@ categories:
 
 ## Ingredients
 
-| Ingredient              | Amount         | Notes |
-| ----------------------- | -------------- | ----- |
-| Ground Beef             | 1½ lbs         | |
-| Chopped Parsley         | 4 Tbsp         | |
-| Chopped Onions          | 4 Tbsp         | |
-| Salt                    | 1½ tsp + ½ tsp | |
-| Pepper                  | ½ tsp          | |
-| Vegetable Oil           | ¼ cup          | |
-| Bread Crumbs            | 1½ cups        | |
-| Chopped Roasted Peanuts | ¾ cup          | |
-| Pepper                  | Few Grains     | |
-| Water                   | 2 Tbsp         | |
-| Sliced Tomato           |                | |
-| Bacon                   |                | "Bacon curls" |
+| Ingredient              | Amount             | Notes |
+| ----------------------- | ------------------ | ----- |
+| Ground Beef             | 1½ lbs             | |
+| Chopped Parsley         | 4 Tbsp             | |
+| Chopped Onions          | 4 Tbsp             | |
+| Salt                    | 1½ tsp + ½ tsp     | |
+| Pepper                  | ½ tsp + few grains | |
+| Vegetable Oil           | ¼ cup              | |
+| Soft Bread Crumbs       | 1½ cups            | |
+| Chopped Roasted Peanuts | ¾ cup              | |
+| Water                   | 2 Tbsp             | |
+| Sliced Tomato           |                    | |
+| Bacon                   |                    | "Bacon curls" |
 
 ## Method
 
 1. Preheat oven to 350 °F
-1. Chop Parsley, and onions
+1. Chop parsley and onions
 1. Lightly mix together Beef, Parsley, Onions, 1½ tsp salt, ½ tsp pepper, and vegetable oil to make the meat mixture
 1. Chop peanuts
 1. Mix together Bread Crumbs, peanuts, ½ tsp salt, few grains of pepper, and 2 Tbsp water to make the stuffing
@@ -51,5 +49,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Bacon curls are strips of bacon rolled up into loose coils. -- Claude (AI)
+* Soft bread crumbs are made from fresh or slightly stale bread, not the dry crumbs sold in a canister. -- Claude (AI)

@@ -7,7 +7,6 @@ categories:
   - Stovetop
   - Chicken
   - Main
-  - Meat
   - Poultry
   - Human Transcribed
 ---
@@ -15,15 +14,15 @@ categories:
 
 ## Ingredients
 
-| Ingredient               | Amount  | Notes |
-| ------------------------ | ------- | ----- |
+| Ingredient                        | Amount  | Notes |
+| --------------------------------- | ------- | ----- |
 | Boneless Skinless Chicken Breasts | 6       | |
-| Heavy Cream              | 2 cups  | |
-| Eggs                     | 4 yolks | |
-| Salt                     | 2½ tsp  | |
-| White Pepper             | ½ tsp   | |
-| Dry Bread Crumbs         | 1 cup   | |
-| Butter                   | ¼ lb    | |
+| Heavy Cream                       | 2 cups  | |
+| Eggs                              | 4 yolks | |
+| Salt                              | 2½ tsp  | |
+| White Pepper                      | ½ tsp   | |
+| Dry Bread Crumbs                  | 1 cup   | |
+| Butter                            | ¼ lb    | |
 
 ## Method
 
@@ -45,5 +44,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Keep the chicken in the refrigerator while it soaks, since the four soaks add up to 4 hours. -- Claude (AI)

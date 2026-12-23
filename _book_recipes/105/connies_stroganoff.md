@@ -41,7 +41,7 @@ categories:
 1. Cook onions and mushrooms in butter
 1. Add meat and brown
 1. Add salt, pepper, and garlic powder
-1. Add Tomato Paste, Mustard, Worcestershire Sauce, 1 cup Sherry, Maggi's sauce and ½ pint sour cream
+1. Add Tomato Paste, Mustard, Worcestershire Sauce, 1 cup Sherry, Maggi's sauce, baking soda, and ½ pint sour cream
 1. Cover and simmer about 3 hours or until ready to serve
 1. About 20 minutes before serving, add ½ cup sherry and ½ pint of Sour Cream 
 
@@ -51,5 +51,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+*

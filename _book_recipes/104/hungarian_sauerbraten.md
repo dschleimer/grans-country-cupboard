@@ -6,7 +6,7 @@ page_order: 1
 categories:
   - Main
   - Beef
-  - Roast
+  - Stovetop
   - Sauce
   - Gravy
   - Meat
@@ -16,22 +16,23 @@ categories:
 
 ## Ingredients
 
-| Ingredient          | Amount | Notes |
-| ------------------- | ------ | ----- |
-| Boneless Top Round  | 2 lbs  | |
-| Oil                 | 3 Tbsp | |
-| Quartered Onions    | 2      | |
-| Peeled Chopped Carrots      | 2      |  |
-| Cut Up Green Pepper | 1      | |
-| Celery Cut Fine     | 1 rib  | |
-| Quartered Tomato    | 1      | |
-| Bay Leaves          | 4      | |
-| Flour               | 3 Tbsp | |
-| Sugar               | ½ Tbsp | |
-| Mustard             | ½ Tbsp | |
-| Paprika             | ½ Tbsp | |
-| Vinegar             | 3 Tbsp | |
-| Sour Cream          | ½ cup  | |
+| Ingredient             | Amount   | Notes |
+| ---------------------- | -------- | ----- |
+| Boneless Top Round     | 2 lbs    | |
+| Oil                    | 3 Tbsp   | |
+| Quartered Onions       | 2        | |
+| Peeled Chopped Carrots | 2        | |
+| Cut Up Green Pepper    | 1        | |
+| Finely Cut Celery      | 1 rib    | |
+| Quartered Tomato       | 1        | |
+| Bay Leaves             | 4        | |
+| Water                  | To cover | |
+| Flour                  | 3 Tbsp   | |
+| Sugar                  | ½ Tbsp   | |
+| Mustard                | ½ Tbsp   | |
+| Paprika                | ½ Tbsp   | |
+| Vinegar                | 3 Tbsp   | |
+| Sour Cream             | ½ cup    | |
 
 ## Method
 
@@ -59,5 +60,6 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Gran doesn't give a cooking time. A 2 lb piece of top round usually takes 2 to 3 hours at a gentle simmer to become tender. -- Claude (AI)
+* Gran doesn't say whether the mustard is dry or prepared. -- Claude (AI)
+* To avoid lumps, stir the flour into a little cold water before adding it to the pot. -- Claude (AI)
