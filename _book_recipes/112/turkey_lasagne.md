@@ -28,9 +28,9 @@ categories:
 | Sliced Stuffed Olives | ½ cup  | |
 | Chopped Onion         | ⅓ cup  | |
 | Cut Up Green Pepper   | ⅓ cup  | |
-| Parsley               | ¼ cup  | |
-| Cubed Turkey          | 3 cup  | |
-| Cooked Noodles        | 3 cup  | |
+| Cut Up Parsley        | ¼ cup  | |
+| Cubed Turkey          | 3 cups | |
+| Cooked Noodles        | 3 cups | |
 
 ## Method
 
@@ -41,11 +41,11 @@ categories:
 1. Cut up green pepper
 1. Cut up parsley
 1. Cube turkey if not pre-cubed
-1. Mix together mushroom soup, milk, salt and poultry seasoning
-1. Add Cream cheese olives, onion, green pepper, parsley, and turkey
+1. Mix together mushroom soup, milk, salt and poultry seasoning.  This is the soup mixture
+1. Mix together cream cheese, cottage cheese, olives, onion, green pepper, and parsley.  This is the cheese mixture
 1. Place half the noodles into casserole dish
-1. Then half the mixture
-1. Then the other half of the noodles and the other half of the mixture
+1. Then half the cheese mixture, then half the turkey, then half the soup mixture
+1. Repeat the layers with the other half of everything
 1. Bake 30 minutes
 
 ## Notes From Gran
@@ -54,5 +54,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The mushroom soup is condensed cream of mushroom, sold in cans of about 10½ oz -- Claude (AI)

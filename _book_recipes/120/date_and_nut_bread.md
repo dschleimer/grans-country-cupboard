@@ -6,8 +6,9 @@ page_order: 2
 categories:
   - Bread
   - Baked
-  - Side
+  - Side Dish
   - Sweet
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Date and Nut Bread
@@ -33,11 +34,11 @@ categories:
 1. Preheat oven to 325 °F
 1. Cut up dates
 1. Boil 1½ cups water and cover dates in boiling water
-1. Let dates soak for 10 minutes
+1. Let dates soak for 10 minutes, then drain, saving the liquid
 1. Beat eggs until light
-1. Add sugar to eggs and cream together
+1. Add sugar to eggs and beat until fluffy
 1. Mix together sifted flour, baking soda, baking powder, and salt
-1. Add dry ingredients together alternating to egg mixture alternating with liquid from dates
+1. Add dry ingredients to egg mixture, alternating with liquid from dates
 1. Melt butter and add to batter
 1. Add vanilla
 1. Fold in pieces of dates

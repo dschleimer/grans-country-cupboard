@@ -14,15 +14,16 @@ categories:
 
 ## Ingredients
 
-| Ingredient     | Amount   | Notes |
-| -------------- | -------- | ----- |
-| Ground Venison | 1 lb     | |
-| Cold Water     | 2 Tbsp   | |
-| Lemon Juice    | 2 Tbsp   | |
-| Seasoned Salt  |          | |
-| Pepper         |          | |
-| Onion Salt     |          | |
-| Bacon          | 4 strips | |
+| Ingredient     | Amount         | Notes |
+| -------------- | -------------- | ----- |
+| Ground Venison | 1 lb           | |
+| Cold Water     | 2 Tbsp         | |
+| Lemon Juice    | 2 Tbsp         | |
+| Seasoned Salt  |                | |
+| Pepper         |                | |
+| Onion Salt     |                | |
+| Bacon          | 4 strips       | |
+| Butter         | 4 large pieces | One for each patty |
 
 ## Method
 
@@ -40,5 +41,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Cook ground venison to 160°F in the center -- Claude (AI)

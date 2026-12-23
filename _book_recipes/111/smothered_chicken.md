@@ -8,7 +8,6 @@ categories:
   - Main
   - Chicken
   - Sauce
-  - Meat
   - Stovetop
   - Poultry
   - Human Transcribed
@@ -38,7 +37,7 @@ categories:
 1. Remove lid and cook down liquid
 1. Brown chicken in its own fat
 1. Remove chicken pieces as they brown evenly
-1. Add Flour
+1. Add flour, stirring in all the brown pieces from the pan
 1. Add milk
 1. Stir constantly until mixture boils for a few minutes
 
@@ -48,5 +47,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A stewing hen is an older, tougher bird that needs long, slow cooking. An ordinary young chicken will be tender much sooner -- Claude (AI)

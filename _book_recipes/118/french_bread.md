@@ -6,9 +6,10 @@ page_order: 2
 from: Wyoming
 categories:
   - Bread
-  - Side
+  - Side Dish
   - Baked
   - Stovetop
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # French Bread
@@ -22,8 +23,8 @@ categories:
 | Salt        | 1 tsp + ½ tsp         | |
 | Shortening  | 2 Tbsp                | |
 | Flour       | 3½ - 4 cups           | |
-| Yeast       | 1 Cake                | |
-| Eggs        | 2 Whites              | |
+| Yeast Cake  | 1                     | |
+| Egg Whites  | 2                     | Beaten stiff |
 | Cornmeal    |                       | For dusting |
 | Corn Starch | 1½ tsp                | |
 
@@ -31,6 +32,7 @@ categories:
 
 1. Soften yeast cake in ½ cup water
 1. Separate eggs, discarding yolks or using for another purpose
+1. Beat egg whites until stiff
 1. Put ½ cup lukewarm water in large mixing bowl
 1. Add sugar, 1 tsp salt, and shortening
 1. Beat in 1 cup flour
@@ -50,6 +52,7 @@ categories:
 1. Let rise until rounded and light
 1. Preheat oven to 450 °F
 1. Cook cornstarch, ½ tsp salt, and ½ cup cold water until thick and clear
+1. Let the cornstarch mixture cool
 1. Spread on bread
 1. Cut diagonal gashes in bread ½ inch deep
 1. Boil large pan of water
@@ -64,5 +67,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A "yeast cake" is compressed fresh yeast. Substitute 1 packet (2¼ tsp) active dry yeast -- Claude (AI)
+* "Fold in" means to combine gently with a lifting motion so the beaten egg whites keep their air -- Claude (AI)

@@ -15,18 +15,18 @@ categories:
 
 ## Ingredients
 
-| Ingredient     | Amount | Notes |
-| -------------- | ------ | ----- |
-| Pheasant       |        | |
-| Flour          |        | |
-| Butter         | ½ cup  | |
-| Chopped Onions | 2      | |
-| White Dinner Wine     | 2 cups | |
-| Salt           |        | |
-| Pepper         |        | |
-| Garlic Powder  |        | |
-| Cloves         | ¼ tsp  | |
-| Cream          | 1 cup  | |
+| Ingredient        | Amount | Notes |
+| ----------------- | ------ | ----- |
+| Pheasant          |        | |
+| Flour             |        | |
+| Butter            | ½ cup  | |
+| Chopped Onions    | 2      | |
+| White Dinner Wine | 2 cups | |
+| Salt              |        | |
+| Pepper            |        | |
+| Garlic Powder     |        | |
+| Cloves            | ¼ tsp  | |
+| Cream             | 1 cup  | |
 
 ## Method
 

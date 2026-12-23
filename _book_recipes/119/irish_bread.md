@@ -7,7 +7,7 @@ from: Allen
 categories:
   - Bread
   - Baked
-  - Side
+  - Side Dish
   - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---

@@ -43,5 +43,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Cream" means to beat the butter and sugar together until light and fluffy -- Claude (AI)

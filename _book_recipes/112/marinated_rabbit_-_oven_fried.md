@@ -18,7 +18,7 @@ categories:
 | Ingredient      | Amount        | Notes |
 | --------------- | ------------- | ----- |
 | Wine Vinegar    | 2 cups        | |
-| Chopped Parsley | 2 cups        | |
+| Chopped Parsley | 2 Tbsp        | |
 | Chopped Garlic  | 2 cloves      | |
 | Salt            | 2 tsp + extra | |
 | Pepper          | ½ tsp + extra | |
@@ -46,5 +46,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Dredge" means to coat lightly all over, shaking off the excess -- Claude (AI)

@@ -29,7 +29,7 @@ categories:
 
 1. Preheat oven to 350 °F
 1. Mix together all ingredients
-1. Grease and flour pan
+1. Grease and flour loaf pan
 1. Transfer dough to pan
 1. Let rise in pan for 15 minutes
 1. Bake for 40 minutes

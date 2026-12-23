@@ -52,5 +52,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Squab is young pigeon, usually about 1 lb each. Cornish hen is a similar size, but may need longer to cook -- Claude (AI)
+* To make the dough, mix the dry ingredients, cut in the butter with a pastry blender or two knives until crumbly, then stir in the cold water until it holds together -- Claude (AI)

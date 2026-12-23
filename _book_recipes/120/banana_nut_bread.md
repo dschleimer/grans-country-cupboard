@@ -7,8 +7,9 @@ from: Eunie
 categories:
   - Bread
   - Baked
-  - Side
+  - Side Dish
   - Sweet
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Banana Nut Bread
@@ -35,13 +36,13 @@ categories:
 1. Mash bananas
 1. Beat eggs until light and fluffy
 1. Blend bananas, eggs, and vanilla into butter-sugar mix
-1. Add flour, baking soda, and salt
+1. Mix together flour, baking soda, and salt
+1. Add flour mixture and sour cream to the batter, alternating a little of each
 1. Chop pecans if using nuts rather than meal
-1. Add pecans and sour cream alternating
+1. Add pecans
 1. Grease bread pan well and flour
 1. Pour batter into pan
 1. Bake for 1 hour or more until done
-
 
 ## Notes From Gran
 
@@ -50,5 +51,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Cream" means to beat the butter and sugar together until light and fluffy -- Claude (AI)

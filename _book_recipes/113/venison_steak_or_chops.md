@@ -11,16 +11,16 @@ categories:
   - Stovetop
   - Human Transcribed
 ---
-# Venison Steak or Chops
+# Venison Steaks or Chops
 
 ## Ingredients
 
-| Ingredient           | Amount | Notes |
-| -------------------- | ------ | ----- |
-| Venison              |        | |
-| Red Wine             |        | Dinner Wine |
-| Italian Bread Crumbs |        | |
-| Butter               |        | |
+| Ingredient                 | Amount | Notes |
+| -------------------------- | ------ | ----- |
+| Venison                    |        | |
+| Red Wine                   |        | Dinner Wine |
+| Italian Style Bread Crumbs |        | |
+| Butter                     |        | |
 
 ## Method
 
@@ -36,5 +36,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Marinate in the refrigerator, not at room temperature -- Claude (AI)

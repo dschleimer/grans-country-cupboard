@@ -17,11 +17,11 @@ categories:
 
 | Ingredient        | Amount        | Notes |
 | ----------------- | ------------- | ----- |
-| Dove Breasts      | 24           | |
+| Dove Breasts      | 24            | |
 | Butter            | 1 cup or more | |
-| White Dinner Wine | 1½ cups       |  |
-| Chopped Onion             | ½ cup  | |
-| Chopped Scallions         | ½ cup  | |
+| White Dinner Wine | 1½ cups       | |
+| Chopped Onion     | ½ cup         | |
+| Chopped Scallions | ½ cup         | |
 | Chopped Celery    | 3 Tbsp        | with leaves |
 | Salt              | ½ tsp         | |
 | Pepper            | ½ tsp         | |
@@ -32,7 +32,7 @@ categories:
 1. Chop onions and scallions
 1. Chop celery with leaves
 1. Saute breasts in butter for 5-7 minutes or until lightly browned
-1. Add wine, onion, scallions, celery salt and pepper
+1. Add wine, onion, scallions, celery, salt, and pepper
 1. Cover and simmer 20 minutes
 1. Add Italian seasoning and simmer uncovered for 20 minutes more
 
