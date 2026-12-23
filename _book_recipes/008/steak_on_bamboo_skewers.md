@@ -11,6 +11,9 @@ categories:
   - Kebab
   - Finger Food
   - Grilled
+  - Beef
+  - Meat
+  - Overnight Recipe
   - Human Transcribed
 ---
 # Steak on Bamboo Skewers
@@ -22,7 +25,7 @@ categories:
 | Soy Sauce       | ½ cup   | |
 | Sherry          | ¼ cup   | |
 | Crushed Garlic  | 1 Clove | |
-| Ginger          | 1tbsp   | Powdered ginger per original recipe |
+| Ginger          | 1 Tbsp  | Powdered ginger per original recipe |
 | Top round steak |         | Should be a thin rather than thick cut of steak |
 | Bamboo Skewers  |         | |
 
@@ -36,6 +39,10 @@ categories:
 
 ## Notes From Gran
 
+*
+
 ## Modern Notes
 Original recipe says to "Barbeque on hibachi" which I believe is using Hibachi as a genericized trademark for a charcoal briquette grill.  I interpret this to mean any flame grill would work, and assume most readers will have a propane rather than charcoal briquette grill.  --David S
 
+* Soak bamboo skewers in water for about 30 minutes before use so they don't burn on the grill. -- Claude (AI)
+* Gran gives no grilling time. Thin strips cook quickly, typically a couple of minutes per side over high heat. -- Claude (AI)

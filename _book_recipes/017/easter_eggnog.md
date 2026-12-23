@@ -43,5 +43,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* The eggs in this drink are never cooked. Pasteurized eggs are the safer choice, especially for children, pregnant women, older people and anyone with a weakened immune system. -- Claude (AI)
+* "Rich cream" most likely means heavy (whipping) cream. -- Claude (AI)

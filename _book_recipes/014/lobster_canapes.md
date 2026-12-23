@@ -10,6 +10,8 @@ categories:
   - Party Food
   - Finger Food
   - Deep Fried
+  - Lobster
+  - Seafood
   - Human Transcribed
 ---
 # Lobster Canapes
@@ -20,7 +22,7 @@ categories:
 | ------------ | ------ | ----- |
 | Lobster Meat | ¾ lb   | Cooked and Ground |
 | Minced Onion | 2 Tbsp | |
-| Eggs  | 2      | |
+| Eggs         | 2      | |
 | Salt         | ½ tsp  | |
 | Black Pepper |        | Freshly Ground |
 | Corn Meal    | ¾ cup  | Yellow Corn Meal |
@@ -30,7 +32,7 @@ categories:
 1. Cook and grind lobster if making from fresh
 1. Mince onion
 1. Beat eggs
-1. Combine all ingredients and mix well
+1. Combine all ingredients except corn meal and mix well
 1. Shape into balls
 1. Roll in corn meal
 1. Fry in a basket for 3 minutes
@@ -42,4 +44,3 @@ categories:
 ## Modern Notes
 
 * 
-

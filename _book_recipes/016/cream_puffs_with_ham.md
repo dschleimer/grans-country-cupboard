@@ -9,6 +9,8 @@ categories:
   - Party Food
   - Finger Food
   - Baked
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Cream Puffs with Ham
@@ -41,5 +43,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Chili sauce here means the mild, chunky, ketchup-like tomato sauce, not a hot Asian-style chili sauce. -- Claude (AI)
+* Ripe olives are the ordinary black olives sold in cans. -- Claude (AI)

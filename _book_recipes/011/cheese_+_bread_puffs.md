@@ -12,6 +12,7 @@ categories:
   - Ovo-Lacto Vegetarian
   - Double Boiler
   - Chilled
+  - Baked
   - Human Transcribed
 ---
 # Cheese + Bread Puffs
@@ -32,7 +33,7 @@ categories:
 1. Beat egg whites to stiff peaks and add to cooled cheese mixture
 1. Cube bread
 1. Dip cubed bread into Cheese + Egg white mixture
-1. Freeze cheese-covered bread cubes until ready to use
+1. Refrigerate or freeze cheese-covered bread cubes until ready to use
 1. Preheat oven to 450°F
 1. Bake for 10 minutes
 
@@ -41,5 +42,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A double boiler is a pan or bowl set over a pot of simmering water, which melts the cheese gently without scorching it. -- Claude (AI)
+* "Stiff peaks" means the egg whites stand straight up when the beater is lifted out. -- Claude (AI)

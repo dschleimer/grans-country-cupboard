@@ -9,6 +9,8 @@ categories:
   - Snacks
   - Party Food
   - No Cook
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Bacon, Celery, Cheese Balls
@@ -17,7 +19,7 @@ categories:
 
 | Ingredient            | Amount   | Notes |
 | --------------------- | -------- | ----- |
-| Crisp Bacon Bits            | ½ cup    |  |
+| Crisp Bacon Bits      | 1 cup    | |
 | Finely Chopped Celery | ½ cup    | |
 | Apple Diced Fine      | ½ medium | |
 | Cream Cheese          | 3 oz     | 3 oz used to be a standard "small" brick of Cream Cheese |

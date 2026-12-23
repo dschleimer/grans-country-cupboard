@@ -3,11 +3,14 @@ layout: recipe
 page: "015"
 recipe: 015/deviled_ham_+_cheese_spread
 page_order: 3
+from: Elizabeth McGinley Barmeyer
 categories:
   - Appetizers
   - Party Food
   - Spread
   - No Cook
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Deviled Ham + Cheese Spread
@@ -30,5 +33,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Deviled ham is finely ground, seasoned ham sold in small cans. Underwood is the best-known brand. -- Claude (AI)

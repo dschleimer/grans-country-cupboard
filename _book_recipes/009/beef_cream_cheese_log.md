@@ -8,6 +8,8 @@ categories:
   - Party Food
   - No Cook
   - Chilled
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Beef Cream Cheese Log
@@ -39,4 +41,4 @@ categories:
 
 ## Modern Notes
 * The original recipe appears to describe the dried beef as "finely snipped" which I interpret as chopped.  My assumption here is that Gran wrote down the recipe as she had it elsewhere.  -- David S
-
+* Dried beef is thin-sliced, salted, air-dried beef, sold in small jars or packets. Gran gives no amount; use enough to coat the log. -- Claude (AI)

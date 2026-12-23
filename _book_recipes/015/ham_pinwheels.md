@@ -11,6 +11,8 @@ categories:
   - Finger Food
   - No Cook
   - Chilled
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Ham Pinwheels
@@ -38,5 +40,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Roll up as jelly roll" means to start at one edge and roll the slice into a tight log, so that each cut piece shows a spiral. -- Claude (AI)
+* Roquefort is a strong, salty French blue cheese made from sheep's milk. Let the cheeses and butter soften first so they blend and spread easily. -- Claude (AI)

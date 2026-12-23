@@ -8,10 +8,12 @@ categories:
   - Appetizers
   - Snacks
   - Party Food
-  - Dips
+  - Dip
   - Spread
   - No Cook
   - Chilled
+  - Crab
+  - Seafood
   - Human Transcribed
 ---
 # Crab Meat Spread
@@ -31,11 +33,10 @@ categories:
 | Mayonnaise          | 4 Tbsp | |
 | Lemon Juice         | 1 tsp  | |
 | Eggs                | 3      | Optional - Hard Boiled and Chopped |
-| Curry            | ½ tsp | Optional
-
+| Curry               | ½ tsp  | Optional |
 
 ## Method
-1. Combine
+1. Combine all ingredients, including the eggs and curry if using
 1. Refrigerate 1 hour
 
 ## Notes From Gran
@@ -44,4 +45,3 @@ categories:
 ## Modern Notes
 
 * 
-

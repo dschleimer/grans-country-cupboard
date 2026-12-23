@@ -7,8 +7,10 @@ categories:
   - Appetizers
   - Snacks
   - Party Food
-  - Dips
+  - Dip
   - No Cook
+  - Shrimp
+  - Seafood
   - Human Transcribed
 ---
 # Shrimp Dip
@@ -17,13 +19,13 @@ categories:
 
 | Ingredient           | Amount | Notes |
 | -------------------- | ------ | ----- |
-| Cream Cheese         | 8 oz   |  |
-| Sour Cream           | ½ Qt   |  |
+| Cream Cheese         | 8 oz   | |
+| Sour Cream           | ½ Qt   | |
 | Shrimp               | 1 can  | Recipe calls for a 5 oz can, though it appears to be sold as 6oz cans today |
-| Catsup               | 1 Tbsp |  |
-| Worcestershire Sauce | ½ tsp  |  |
-| Chopped Onions       | 1 Tbsp |  |
-| Salt                 | Pinch  |  |
+| Catsup               | 1 Tbsp | |
+| Worcestershire Sauce | ½ tsp  | |
+| Chopped Onions       | 1 Tbsp | |
+| Salt                 | Pinch  | |
 | Mayonnaise           |        | For consistency |
 
 ## Method
@@ -36,5 +38,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* ½ quart of sour cream is 2 cups, a 16 oz tub. -- Claude (AI)

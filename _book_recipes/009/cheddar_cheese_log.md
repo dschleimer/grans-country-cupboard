@@ -20,7 +20,7 @@ categories:
 | -------------------- | ------ | ----- |
 | Cream Cheese         | 8 oz   | |
 | Sharp Cheddar        | 1 lb   | |
-| Grated Onion         | 1 tsp  | |
+| Grated Onion         | 1 Tbsp | |
 | Worcestershire Sauce | 1 tsp  | |
 | Paprika              | ½ tsp  | |
 | Parsley              |        | For outside of log |
@@ -39,6 +39,7 @@ categories:
 
 ## Notes From Gran
 
+*
+
 ## Modern Notes
 * The original recipe just says to prepare in the same manner as the previous recipe for balls.  I guessed some in writing this down as a complete recipe.  You may need to adjust the outer layer.  --David S
-

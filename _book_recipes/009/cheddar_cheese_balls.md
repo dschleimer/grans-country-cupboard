@@ -20,7 +20,7 @@ categories:
 | -------------------- | ------ | ----- |
 | Cream Cheese         | 8 oz   | |
 | Sharp Cheddar        | 1 lb   | |
-| Grated Onion         | 1 tsp  | |
+| Grated Onion         | 1 Tbsp | |
 | Worcestershire Sauce | 1 tsp  | |
 | Paprika              | ½ tsp  | |
 | Parsley              |        | For outside of balls |
@@ -44,4 +44,3 @@ categories:
 
 ## Modern Notes
 * The Parsley, Ground nuts, and Dried Beef are for the outside of the balls.  It seems likely you could use only some of them, omit one of the options, and try out other options.  --David S
-

@@ -35,5 +35,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A "cake of ice" is a large solid block. It melts more slowly than cubes and waters the drink down less. You can make one by freezing water in a loaf pan or bowl. -- Claude (AI)
+* Rhine wine is white wine from the Rhine region of Germany, often Riesling. "Extra dry" on a Champagne label is slightly sweeter than "brut". -- Claude (AI)

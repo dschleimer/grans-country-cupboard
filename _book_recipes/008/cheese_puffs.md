@@ -9,6 +9,8 @@ categories:
   - Party Food
   - Cheese
   - Baked
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
   - Human Transcribed
 ---
 # Cheese Puffs
@@ -36,5 +38,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* "Cream butter" means beat softened butter until it is smooth and fluffy. -- Claude (AI)
+* The ½" size and the yield of 36 are both clear in the original, but they don't match: this much dough makes far more than 36 balls at ½". For about 36, roll them closer to 1". -- Claude (AI)

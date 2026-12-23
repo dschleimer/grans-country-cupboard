@@ -32,5 +32,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Cream of coconut is a thick, sweetened product such as Coco López. It is not the same as coconut cream, which is unsweetened. -- Claude (AI)

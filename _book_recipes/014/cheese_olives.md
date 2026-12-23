@@ -19,8 +19,8 @@ categories:
 | -------------------- | ----------- | ----- |
 | Bacon + Cheese       | 1 small jar | Best guess is that this refers to commercial cheese spread with bacon in it |
 | Butter               | 4 tbsp      | |
-| Tabasco Sauce        |             | |
-| Worcestershire Sauce |             | |
+| Tabasco Sauce        | Dash        | |
+| Worcestershire Sauce | Dash        | |
 | Flour                | ¾ cup       | |
 | Olives               |             | |
 
@@ -41,4 +41,3 @@ categories:
 ## Modern Notes
 
 * 
-

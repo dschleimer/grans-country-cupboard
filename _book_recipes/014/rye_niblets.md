@@ -9,20 +9,22 @@ categories:
   - Party Food
   - Finger Food
   - Baked
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Rye Niblets
 
 ## Ingredients
 
-| Ingredient                  | Amount    | Notes |
-| --------------------------- | --------- | ----- |
-| Grated Sharp Cheddar Cheese | ½ lb      | |
-| Chopped Green Pepper        | ½ large   | |
-| Minced Onion                | 1 Medium  | |
-| Bacon                       | 10 slices | Crisp - Crumbled |
-| Mayonnaise                  | 3 Tbsp    | |
-| Rye Bread                   |           | Recipe calls for "party rye bread" - see Modern note below |
+| Ingredient           | Amount    | Notes |
+| -------------------- | --------- | ----- |
+| Grated Sharp Cheese  | ½ lb      | |
+| Chopped Green Pepper | ½ large   | |
+| Minced Onion         | 1 Medium  | |
+| Bacon                | 10 slices | Crisp - Crumbled |
+| Mayonnaise           | 3 Tbsp    | |
+| Rye Bread            |           | Recipe calls for "party rye bread" - see Modern note below |
 
 ## Method
 1. Preheat oven to 475 °F

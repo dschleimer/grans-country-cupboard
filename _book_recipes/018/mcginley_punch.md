@@ -38,5 +38,6 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A "cake of ice" is a large solid block. It melts more slowly than cubes and waters the drink down less. You can make one by freezing water in a loaf pan or bowl. -- Claude (AI)
+* Applejack is an American apple brandy. Grenadine is a sweet red syrup. -- Claude (AI)
+* A "part" can be any measure you like, as long as you use the same one throughout. Gran does not say what batch size the quart of soda or ginger ale is meant for, so add it to taste. -- Claude (AI)

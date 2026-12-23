@@ -9,6 +9,8 @@ categories:
   - Spread
   - No Cook
   - Chilled
+  - Shrimp
+  - Seafood
   - Human Transcribed
 ---
 # Shrimp Olive Spread

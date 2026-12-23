@@ -9,6 +9,8 @@ categories:
   - Party Food
   - Meatballs
   - Pan Fried
+  - Beef
+  - Meat
   - Human Transcribed
 ---
 # Party Meat Balls
@@ -24,7 +26,7 @@ categories:
 | Grated Onion | 1 Tbsp | |
 | Ginger       | ¼ tsp  | |
 | Salt         | 1 tsp  | |
-| Pepper       | ⅛ ts   | |
+| Pepper       | ⅛ tsp  | |
 | Ground Chuck | 1 lb   | |
 | Butter       | 2 Tbsp | For skillet |
 
@@ -39,6 +41,7 @@ categories:
 ## Notes From Gran
 * Pre-heat serving dish and plate balls onto hot dish
 * Serve plain or with sauce
+* Makes 30 meat balls
 
 ## Modern Notes
 * She suggests serving these with sauce, but does not appear to have a suitable sauce in the cookbook.  I'd really like to know what kind of sauce she meant by that.  -- David S

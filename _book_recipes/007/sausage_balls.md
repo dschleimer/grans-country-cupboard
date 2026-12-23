@@ -9,6 +9,8 @@ categories:
   - Party Food
   - Meatballs
   - Baked
+  - Pork
+  - Meat
   - Human Transcribed
 ---
 # Sausage Balls
@@ -18,7 +20,7 @@ categories:
 | Ingredient           | Amount | Notes |
 | -------------------- | ------ | ----- |
 | Prepared Biscuit Mix | 3 cups | |
-| Hot or Mild Sausage  | 1 lb   | |
+| Sausage              | 1 lb   | Hot or mild |
 | Grated Sharp Cheese  | ½ lb   | |
 
 ## Prepare in Advance
@@ -35,8 +37,10 @@ categories:
 
 ## Notes From Gran
 * Serve Hot
+* Makes 100 balls
 
 ## Modern Notes
 
 Is the 3 cups of biscuit mix measured before or after mixing it?  Presumably before but unclear --David S
 
+* Prepared biscuit mix is a boxed mix such as Bisquick. -- Claude (AI)

@@ -36,5 +36,5 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* A jigger is usually 1½ oz (3 Tbsp). -- Claude (AI)
+* White creme de menthe is the clear version of the mint liqueur. It tastes the same as the green one. -- Claude (AI)

@@ -39,5 +39,4 @@ categories:
 
 ## Modern Notes
 
-* 
-
+* Orgeat is a sweet almond syrup, sold with cocktail mixers. It contains almonds, so check for nut allergies. -- Claude (AI)
