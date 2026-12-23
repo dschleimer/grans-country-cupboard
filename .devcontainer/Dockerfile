@@ -3,7 +3,7 @@ FROM node:24-bookworm
 ARG TZ
 ENV TZ="$TZ"
 ENV LANG="en_US.UTF-8"
-ENV LC_ALL "en_US.UTF-8"
+ENV LC_ALL="en_US.UTF-8"
 
 
 ARG CLAUDE_CODE_VERSION=latest
