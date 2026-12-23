@@ -14,27 +14,31 @@ categories:
 
 ## Ingredients
 
-| Ingredient      | Amount | Notes |
-| --------------- | ------ | ----- |
-| Fruit Cocktail  | 1 can  | 1 lb 13 oz, or sliced peaches or apricot halves, drained |
-| Flour           | ¼ Cup  | For custard |
-| Sugar           | ¼ Cup  | For custard |
-| Sour Cream      | 1 Cup  | For custard |
-| Vanilla         | 1 tsp  | For custard |
-| Eggs            | 2      | For custard |
-| Flour           | ¾ Cup  | For streusel |
-| Brown Sugar     | ½ Cup  | For streusel |
-| Softened Butter | ¼ Cup  | For streusel |
-| Cinnamon        | ½ tsp  | For streusel |
+| Ingredient      | Amount    | Notes |
+| --------------- | --------- | ----- |
+| Fruit Cocktail  | 1 can     | 1 lb 13 oz (29 oz) |
+| Sliced Peaches  | 1 can     | Alternative to fruit cocktail |
+| Apricot Halves  | 1 can     | Alternative to fruit cocktail |
+| Flour           | ¼ + ¾ Cup | |
+| Sugar           | ¼ Cup     | |
+| Sour Cream      | 1 Cup     | |
+| Vanilla         | 1 tsp     | |
+| Eggs            | 2         | |
+| Brown Sugar     | ½ Cup     | For topping |
+| Softened Butter | ¼ Cup     | For topping |
+| Cinnamon        | ½ tsp     | For topping |
+| Whipped Cream   |           | For serving |
 
 ## Method
 
-1. Drain the fruit and arrange in an ungreased 9-inch square pan
-1. Mix ¼ cup flour, ¼ cup sugar, sour cream, vanilla, and eggs together
-1. Pour the custard mixture over the fruit
-1. Mix ¾ cup flour, brown sugar, softened butter, and cinnamon together for the streusel topping
-1. Sprinkle the streusel on top before baking
-1. Bake at 350°F for 30–40 minutes until golden and set
+1. Preheat oven to 350°F
+1. Drain the can of fruit (fruit cocktail, sliced peaches, or apricot halves)
+1. Arrange the fruit in an ungreased 9-inch square pan
+1. Mix ¼ cup flour with the sugar, sour cream, vanilla, and eggs
+1. Pour over the fruit
+1. For the topping, mix ¾ cup flour with the brown sugar, softened butter, and cinnamon until crumbly
+1. Sprinkle the topping over the custard mixture
+1. Bake for 30–40 minutes until golden brown and puffy
 1. Serve warm with whipped cream
 
 ## Notes From Gran
@@ -43,6 +47,4 @@ categories:
 
 ## Modern Notes
 
-* This is a versatile dessert — Gran notes it works with fruit cocktail, sliced peaches, or apricot halves -- Claude (AI)
-* The sour cream custard layer gives it a tangy richness under the crunchy streusel top -- Claude (AI)
-
+* Streusel is a crumbly topping of flour, sugar, and butter -- Claude (AI)

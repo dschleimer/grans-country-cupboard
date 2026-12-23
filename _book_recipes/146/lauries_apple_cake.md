@@ -22,18 +22,21 @@ categories:
 | Baking Soda    | 2 tsp  | |
 | Cinnamon       | 1 tsp  | |
 | Nutmeg         | ¼ tsp  | |
-| Salt           | ⅓ tsp  | |
+| Salt           | ½ tsp  | |
 | Eggs           | 3      | |
 | Chopped Apples | 4 Cups | |
-| Nuts           | 1 Cup  | |
+| Chopped Nuts   | 1 Cup  | |
 
 ## Method
 
-1. Cream butter and sugar together
-1. Add flour, baking soda, cinnamon, nutmeg, and salt
-1. Add eggs and mix well
-1. Stir in chopped apples and nuts
-1. Bake in a large loaf pan at 350°F for 40 minutes
+1. Preheat oven to 350°F
+1. Grease a large loaf pan
+1. Cream the butter and sugar (beat them together until light and fluffy)
+1. Beat in the eggs
+1. Mix the flour, baking soda, cinnamon, nutmeg, and salt together, then stir them into the butter mixture
+1. Stir in the chopped apples and nuts
+1. Pour the batter into the pan
+1. Bake for 40 minutes
 
 ## Notes From Gran
 
@@ -41,6 +44,7 @@ categories:
 
 ## Modern Notes
 
-* This is a dense, fruit-heavy cake — 4 cups of apples makes it very moist -- Claude (AI)
-* A loaf pan gives it a bread-like shape that slices well -- Claude (AI)
-
+* Gran gave only the ingredients, the pan, and the baking time and temperature. The mixing steps are the usual ones for this kind of cake -- Claude (AI)
+* This is far too much batter for a standard 9×5-inch loaf pan. Gran's "large loaf pan" was probably a big, shallow rectangular one; a 9×13-inch pan is a good modern choice -- Claude (AI)
+* ½ lb of butter is 1 cup (2 sticks) -- Claude (AI)
+* Test with a toothpick in the center, and bake longer if it doesn't come out clean -- Claude (AI)

@@ -3,14 +3,14 @@ layout: recipe
 page: "146"
 recipe: 146/applesauce_cake
 page_order: 2
-from: Sally Noyse, Rangeley, Maine
+from: Sally Noyes - Rangeley, Maine
 categories:
   - Machine Transcribed
   - Dessert
   - Cakes
-  - Sauce
-  - Condiment
   - Baked
+  - Vegetarian
+  - Ovo-Lacto Vegetarian
 ---
 # Applesauce Cake
 
@@ -30,20 +30,19 @@ categories:
 
 ## Method
 
-1. Mix flour, sugar, cocoa, baking soda, and salt together in a bowl
-1. Make 3 holes in the dry mixture and put vinegar in one, vanilla in one, and cooking oil in one
-1. Add 1 cup applesauce and stir well
-1. Pour into a greased square pan
-1. Bake at 350°F for 45 minutes
-1. Serve warm with whipped cream
+1. Preheat oven to 350°F
+1. Grease a square pan
+1. Mix the flour, sugar, cocoa, baking soda, and salt together in a bowl
+1. Make 3 holes in the dry mixture. Put the vinegar in one, the vanilla in another, and the cooking oil in the third
+1. Add the applesauce and stir well
+1. Pour the batter into the pan
+1. Bake for 45 minutes
 
 ## Notes From Gran
 
-*
+* Serve warm with whipped cream
 
 ## Modern Notes
 
-* This is a "wacky cake" or "crazy cake" variation — no eggs or butter needed, making it naturally dairy-free -- Claude (AI)
-* The vinegar reacts with the baking soda for leavening -- Claude (AI)
-* The "three holes" method was a popular Depression-era technique for mixing wet ingredients into dry without dirtying extra bowls -- Claude (AI)
-
+* Gran doesn't give the size of the square pan. An 8-inch or 9-inch pan suits this amount of batter; start checking early if you use the larger one -- Claude (AI)
+* This is a "wacky cake": it has no eggs, milk, or butter. The vinegar and applesauce react with the baking soda to make it rise, so get it into the oven soon after mixing -- Claude (AI)

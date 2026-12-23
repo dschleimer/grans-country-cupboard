@@ -3,7 +3,7 @@ layout: recipe
 page: "142"
 recipe: 142/ice_-_box_pudding
 page_order: 1
-from: Sit Davis
+from: Lib Davis
 categories:
   - Machine Transcribed
   - Dessert
@@ -15,23 +15,25 @@ categories:
 
 ## Ingredients
 
-| Ingredient              | Amount | Notes |
-| ----------------------- | ------ | ----- |
-| Sweet Chocolate         | ½ lb   | |
-| Confectioners Sugar     | 4 Tbsp | |
-| Evaporated Milk         | 4 Tbsp | Or heavy cream |
-| Egg Yolks               | 3      | Well beaten |
-| Beaten Stiff Egg Whites | 3      | |
-| Lady Fingers            |        | Split |
+| Ingredient          | Amount | Notes |
+| ------------------- | ------ | ----- |
+| Sweet Chocolate     | ½ lb   | |
+| Confectioners Sugar | 4 Tbsp | |
+| Evaporated Milk     | 4 Tbsp | |
+| Heavy Cream         | 4 Tbsp | Alternative to evaporated milk |
+| Separated Eggs      | 3      | |
+| Split Lady Fingers  |        | |
 
 ## Method
 
-1. Melt the sweet chocolate
-1. Add confectioners sugar and evaporated milk (or heavy cream)
+1. Melt the chocolate over low heat
+1. Stir in the confectioners sugar and the evaporated milk or heavy cream
 1. Remove from the stove
-1. Add the well-beaten egg yolks and mix
-1. Fold in the stiffly beaten egg whites
-1. Pour over split lady fingers in a dish
+1. Beat the egg yolks well and stir them into the chocolate
+1. With clean beaters, beat the egg whites until stiff
+1. Gently fold the egg whites into the chocolate mixture
+1. Arrange the split lady fingers in a dish
+1. Pour the chocolate mixture over the lady fingers
 1. Refrigerate for 24 hours
 
 ## Notes From Gran
@@ -40,7 +42,8 @@ categories:
 
 ## Modern Notes
 
-* This is a classic icebox dessert — the chocolate mousse-like mixture sets around the lady fingers as it chills -- Claude (AI)
-* This contains raw egg whites — use pasteurized eggs if food safety is a concern -- Claude (AI)
-* "Sweet chocolate" is semi-sweet baking chocolate, such as Baker's German's Sweet Chocolate -- Claude (AI)
-
+* The eggs are not cooked, so use pasteurized eggs if that is a concern -- Claude (AI)
+* Sweet chocolate is a dark baking chocolate with more sugar than semi-sweet, such as Baker's German's Sweet Chocolate. Semi-sweet also works but will be less sweet -- Claude (AI)
+* Lady fingers are small, finger-shaped sponge cakes. Gran does not say how many to use. Use enough to cover the bottom of the dish -- Claude (AI)
+* Chocolate scorches easily. A double boiler, or a bowl set over simmering water, is the safest way to melt it -- Claude (AI)
+* "Ice-box" is an old word for refrigerator -- Claude (AI)

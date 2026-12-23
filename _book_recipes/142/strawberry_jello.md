@@ -3,7 +3,7 @@ layout: recipe
 page: "142"
 recipe: 142/strawberry_jello
 page_order: 3
-from: Elna L.
+from: Edna L.
 categories:
   - Machine Transcribed
   - Chilled
@@ -25,13 +25,13 @@ categories:
 
 ## Method
 
-1. Dissolve 2 packages strawberry Jello in 2 cups boiling water
-1. Add crushed pineapple and frozen strawberries, mashing and mixing
+1. Stir the Jello into the boiling water until dissolved
+1. Mix in the crushed pineapple and frozen strawberries
 1. Divide the mixture in half
-1. Pour the first half into a mold or dish and let it set
-1. Spread 1 pint sour cream on the set layer
-1. Pour the remaining half of the Jello mixture on top
-1. Chill until fully set
+1. Pour one half into a dish and refrigerate until set
+1. Spread the sour cream over the set layer
+1. Pour the other half of the Jello mixture on top
+1. Refrigerate until set
 
 ## Notes From Gran
 
@@ -39,6 +39,6 @@ categories:
 
 ## Modern Notes
 
-* This is a layered Jello salad with a sour cream middle — a classic mid-century party dish -- Claude (AI)
-* The frozen strawberries help the Jello set faster while adding fruit -- Claude (AI)
-
+* Gran does not give package sizes. The standard small box of Jello is 3 oz, and small cans of crushed pineapple are about 8 oz. Frozen strawberries were commonly sold in packages of about 10 oz, often sliced and sweetened -- Claude (AI)
+* Gran does not say whether to drain the pineapple -- Claude (AI)
+* While the first layer sets, keep the other half at room temperature so that it stays pourable. It should not be hot when poured, or it will melt the layers below -- Claude (AI)

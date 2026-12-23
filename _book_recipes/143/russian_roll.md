@@ -10,6 +10,7 @@ categories:
   - Chilled
   - Cakes
   - Eggs
+  - Double Boiler
 ---
 # Russian Roll
 
@@ -18,6 +19,7 @@ categories:
 | Ingredient                 | Amount | Notes |
 | -------------------------- | ------ | ----- |
 | Gelatin                    | 1 Tbsp | |
+| Cold Water                 |        | Amount as directed on the gelatin box |
 | Scalded Milk               | 2 Cups | |
 | Beaten Egg Yolks           | 3      | |
 | Sugar                      | ½ Cup  | |
@@ -25,20 +27,22 @@ categories:
 | Vanilla                    | 1 tsp  | |
 | Whipping Cream             | 1 Cup  | |
 | Angel Food Cake            | 1      | |
-| Pecans                     |        | For garnish |
-| Cut Up Maraschino Cherries |        | for garnish |
+| Pecan Meal                 |        | For topping |
+| Cut Up Maraschino Cherries |        | For topping |
 
 ## Method
 
-1. Dissolve gelatin in cold water as directed on the package
-1. Add hot scalded milk, salt, and sugar
-1. Pour slowly over beaten egg yolks, stirring constantly
-1. Cook gently until slightly thickened
-1. Cool until the mixture begins to set
-1. Whip the cream stiff and fold in along with vanilla
-1. Split an angel food cake in half horizontally
-1. Spread the cream mixture between the layers and on top
-1. Garnish lightly with pecans and cut-up maraschino cherries
+1. Dissolve the gelatin in cold water as directed on the box
+1. Scald the milk (heat until just steaming, not boiling)
+1. Add the hot milk, salt, and sugar to the gelatin and stir until dissolved
+1. Pour slowly onto the beaten egg yolks, stirring constantly
+1. Cook in a double boiler for 10 minutes, stirring
+1. Remove from the heat, stir in the vanilla, and let cool
+1. Whip the cream until stiff
+1. When the gelatin mixture begins to set, fold in the whipped cream
+1. Split the angel food cake into two layers
+1. Spread the mixture between the layers and on top
+1. Cover lightly with pecan meal and cut up maraschino cherries
 1. Refrigerate a couple of hours before serving
 
 ## Notes From Gran
@@ -47,6 +51,7 @@ categories:
 
 ## Modern Notes
 
-* This is a Bavarian cream filling used to fill and frost an angel food cake — a light, elegant dessert -- Claude (AI)
-* The gelatin sets the cream so it holds its shape when the cake is sliced -- Claude (AI)
-
+* Gran lists vanilla but does not say when to add it. Stirring it in after cooking keeps the most flavor -- Claude (AI)
+* This uses unflavored gelatin. One ¼ oz envelope is a little less than 1 Tbsp and is normally softened in ¼ cup of cold water -- Claude (AI)
+* A double boiler is a pan that sits over another pan of simmering water. A heatproof bowl set over a pan of simmering water also works -- Claude (AI)
+* Pecan meal is finely ground pecans. You can make it by pulsing pecans in a food processor. Stop before they turn to paste -- Claude (AI)

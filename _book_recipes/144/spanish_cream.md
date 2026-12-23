@@ -10,6 +10,7 @@ categories:
   - Dessert
   - Chilled
   - Eggs
+  - Gelatin Dessert
 ---
 # Spanish Cream
 
@@ -27,23 +28,27 @@ categories:
 
 ## Method
 
-1. Soak gelatin in ½ cup of the milk for 10 minutes
-1. Scald the remaining milk
-1. Beat egg yolks well and slowly pour the hot milk over them, stirring
-1. Add sugar and salt, then return to the double boiler
-1. Cook until the mixture coats a spoon
-1. Remove from stove and add the soaked gelatin, stirring to dissolve
-1. When partially cool, fold in stiffly beaten egg whites and vanilla
-1. Turn into individual molds first dipped in cold water
+1. Soak the gelatin in ½ cup of the milk for 10 minutes
+1. Scald the remaining 2½ cups of milk in the top of a double boiler (heat until just steaming, not boiling)
+1. Beat the egg yolks well
+1. Slowly pour the hot milk onto the egg yolks, stirring constantly
+1. Add the sugar and salt
+1. Return to the double boiler and cook, stirring, until the mixture thickens
+1. Remove from the stove and stir in the gelatin until dissolved
+1. Let cool partially
+1. Beat the egg whites until stiff, then fold them in
+1. Stir in the vanilla
+1. Dip individual molds in cold water, then fill them with the mixture
 1. Chill until set
 1. Serve with whipped cream
 
 ## Notes From Gran
 
-* Use more gelatin if a large mold is used
+* Use more gelatin if 1 large mold is used
 
 ## Modern Notes
 
-* Spanish cream is a classic molded custard dessert — the egg whites create a light, two-toned effect when set, with a clear layer on top and creamy layer on the bottom -- Claude (AI)
-* Dipping molds in cold water helps the custard release cleanly -- Claude (AI)
-
+* The egg whites are not cooked, so use pasteurized eggs if that is a concern -- Claude (AI)
+* This uses unflavored gelatin. Half of a ¼ oz envelope is a little over 1 tsp. A whole envelope normally sets about 2 cups of liquid firmly, so expect a very soft set. Use more for a dessert that holds its shape when turned out of the mold -- Claude (AI)
+* A double boiler is a pan that sits over another pan of simmering water. A heatproof bowl set over a pan of simmering water also works -- Claude (AI)
+* Wetting the molds helps the cream slide out when it is unmolded -- Claude (AI)
