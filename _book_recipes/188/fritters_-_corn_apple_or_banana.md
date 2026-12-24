@@ -48,4 +48,3 @@ categories:
 
 * Gran doesn't say how long to fry. A few minutes, turning once, is typical. Drain on paper towels -- Claude (AI)
 * Any fat suited to frying will do, such as vegetable oil or shortening -- Claude (AI)
-* The number of eggs is written over a correction on Gran's page. It reads as 2 -- Claude (AI)
