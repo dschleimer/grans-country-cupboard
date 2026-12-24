@@ -17,7 +17,7 @@ categories:
 
 | Ingredient          | Amount    | Notes |
 | ------------------- | --------- | ----- |
-| Confectioners Sugar | 1 Box     | |
+| Confectioners Sugar | 1 lb      | The recipe called for 1 box, which was 1 lb |
 | Evaporated Milk     | 1 Can     | Small |
 | Chocolate           | 2 Squares | |
 | Butter              | ⅛ lb      | Plus a little for the pan |
@@ -42,7 +42,7 @@ categories:
 
 ## Modern Notes
 
-* A box of confectioners (powdered) sugar is 1 lb -- Claude (AI)
+* Confectioners sugar is also called powdered sugar -- Claude (AI)
 * A small can of evaporated milk is 5 oz today -- Claude (AI)
 * A square of baking chocolate was 1 oz. Gran does not say which kind, but baking squares were usually unsweetened -- Claude (AI)
 * ⅛ lb of butter is ½ stick, or 4 Tbsp -- Claude (AI)
