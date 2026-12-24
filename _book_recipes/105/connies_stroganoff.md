@@ -24,7 +24,7 @@ categories:
 | Tomato Paste         | 2 Tbsp        | |
 | Prepared Mustard     | 1 Tbsp        | |
 | Worcestershire Sauce | 2 Tbsp        | |
-| Sherry               | 1 cup + ½ cup | Dry Sherry |
+| Sherry               | 1 cup + ½ cup | Dry Sherry - See modern notes |
 | Maggi Sauce          | Dash          | Maggi is a brand of seasonings and sauces |
 | Baking Soda          | ¾ tsp         | |
 | Sour Cream           | ½ + ½ pint    | |
@@ -51,4 +51,4 @@ categories:
 
 ## Modern Notes
 
-*
+* It is not clear whether the recipe uses 1 cup or 1½ cups of sherry in total. The ingredient list says 1 cup, but the instructions add ½ cup near the end without saying whether it is part of that cup. It is read here as extra, for 1½ cups. To use only 1 cup, add ½ cup at the start and ½ cup near the end -- Claude (AI)
