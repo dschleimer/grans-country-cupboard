@@ -20,7 +20,7 @@ categories:
 | -------------- | ------ | ----- |
 | Cream Cheese   | 8 oz   | |
 | Butter         | ⅛ lb   | ½ stick |
-| Powdered Sugar | 1 lb   | About 4 cups. The recipe called for 1 box, which was 1 lb |
+| Powdered Sugar | 1 lb   | |
 | Vanilla        | 1 tsp  | |
 
 ## Method
