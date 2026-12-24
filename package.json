@@ -1,11 +1,11 @@
 {
   "devDependencies": {
-    "wrangler": "^4.49.1"
+    "wrangler": "^4.177.0"
   },
   "dependencies": {
-    "@octokit/core": "^7.0.3",
-    "@types/node": "^24.3.0",
-    "octokit": "^5.0.3",
+    "@octokit/core": "^7.0.8",
+    "@types/node": "^26.6.12",
+    "octokit": "^5.0.7",
     "octokit-plugin-create-pull-request": "^6.0.1"
   }
 }

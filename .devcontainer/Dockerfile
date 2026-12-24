@@ -1,4 +1,10 @@
-FROM node:24-bookworm
+# Debian's own Ruby packages lag well behind upstream, so take Ruby from the
+# official image. Keep RUBY_VERSION in sync with .ruby-version, which Cloudflare
+# Pages reads, and keep both images on the same Debian release.
+ARG RUBY_VERSION=4.0.10
+FROM ruby:${RUBY_VERSION}-trixie AS ruby
+
+FROM node:26-trixie
 
 ARG TZ
 ENV TZ="$TZ"
@@ -34,7 +40,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   && apt-get clean && rm -rf /var/lib/apt/lists/*
 
 
-# Install project dependencies: Ruby, Python, and image processing
+# Install project dependencies: Python, image processing, and gem build tools
 RUN apt-get update && apt-get install -y --no-install-recommends \
   build-essential \
   imagemagick \
@@ -43,10 +49,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
   python-is-python3 \
   python3 \
   python3-yaml \
-  ruby-full \
   zlib1g-dev \
-  && apt-get clean && rm -rf /var/lib/apt/lists/* \
-  && gem install bundler
+  && apt-get clean && rm -rf /var/lib/apt/lists/*
+
+# Ruby, including its bundled Bundler
+COPY --from=ruby /usr/local/ /usr/local/
+RUN ldconfig && ruby --version && bundle --version
 
 # Gem install path writable by the node user
 ENV BUNDLE_PATH=/home/node/.bundle
@@ -72,7 +80,7 @@ RUN mkdir -p /workspace /home/node/.claude && \
 
 WORKDIR /workspace
 
-ARG GIT_DELTA_VERSION=0.18.2
+ARG GIT_DELTA_VERSION=0.25.0
 RUN ARCH=$(dpkg --print-architecture) && \
   wget "https://github.com/dandavison/delta/releases/download/${GIT_DELTA_VERSION}/git-delta_${GIT_DELTA_VERSION}_${ARCH}.deb" && \
   sudo dpkg -i "git-delta_${GIT_DELTA_VERSION}_${ARCH}.deb" && \
@@ -93,7 +101,7 @@ ENV EDITOR=emacs
 ENV VISUAL=emacs
 
 # Default powerline10k theme
-ARG ZSH_IN_DOCKER_VERSION=1.2.0
+ARG ZSH_IN_DOCKER_VERSION=1.2.1
 RUN sh -c "$(wget -O- https://github.com/deluan/zsh-in-docker/releases/download/v${ZSH_IN_DOCKER_VERSION}/zsh-in-docker.sh)" -- \
   -p git \
   -p fzf \
