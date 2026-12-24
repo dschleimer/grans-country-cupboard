@@ -46,8 +46,9 @@ categories:
 1. Boil some water
 1. Add Croutons to celery and onions
 1. Add enough boiling water to mix together the celery, onions, and croutons
-1. Spread vegetables in baking dish
-1. Spread meat on top of vegetables
+1. Flatten the meat in a baking dish
+1. Spread the vegetable filling over the middle of the meat
+1. Push the meat up and over the filling to enclose it, and shape it into a loaf
 1. Bake at 450 °F for a few minutes
 1. Reduce temperature to 250 °F and bake for 2 hours
 1. Add gravy just before serving
@@ -58,6 +59,6 @@ categories:
 
 ## Modern Notes
 
-* The recipe first says "Spread meat with" followed by talking about cooking the onions and celery.  It then says to "push meat over filling".  Based on the heating instructions apparently being set up to sear the meat, I assumed it would need to be on the outside when cooking so you should layer the vegetables/croutons and the meat in the baking dish, with the meat on top.  Please let me know how this works, or doesn't --David S
+* The instructions for putting the loaf together are brief: "Spread meat with" the onion and celery mixture, then "Push meat over filling". They are read here as a stuffed loaf, with the filling enclosed in the meat. Layering the meat on top of the filling should work too -- Claude (AI)
 * Franco-American was a brand of canned foods, including gravies. Any canned or homemade mushroom gravy will do -- Claude (AI)
 * Ground beef, veal, and pork should reach 160 °F in the center -- Claude (AI)
