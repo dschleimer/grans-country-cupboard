@@ -24,9 +24,9 @@ categories:
 | Baking Powder             | 1 tsp  | |
 | Salt                      | 1 tsp  | |
 | Melted Butter             | 1 tsp  | |
-| Drained Whole Kernel Corn | 1 Cup  | |
-| Sliced Apples             |        | Use instead of corn |
-| Quartered Bananas         |        | Use instead of corn |
+| Drained Whole Kernel Corn | 1 Cup  | Pick one: corn, apples, or bananas |
+| Sliced Apples             |        | Pick one: corn, apples, or bananas |
+| Quartered Bananas         |        | Pick one: corn, apples, or bananas |
 | Fat                       |        | For frying |
 
 ## Method
