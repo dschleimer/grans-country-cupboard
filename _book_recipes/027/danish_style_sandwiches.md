@@ -27,21 +27,21 @@ categories:
 
 ## Ingredients
 
-| Bread              | Toppings               |                               | |
-| ------------------ | ---------------------- | ----------------------------- | ----- |
-| Rye Bread          | Ham Slice              | Liederkranz Cheese            | Onion (slice) |
-| Rye Bread          | Roast Beef             | (thin slice) Roquefort Cheese | (Sliced) Olives |
-| Rye Bread          | Cheese Spread          | Radish (sliced thin)          | |
-| Pumpernickel Bread | Cream Cheese           | (dab) Caviar                  | |
-| Pumpernickel Bread | Cream Cheese           | (slice) Smoked Salmon         | (a few) Capers |
-| Whole Wheat Bread  | Cream Cheese           | Sardine                       | Watercress |
-| Whole Wheat Bread  | Pimento Cheese (slice) | Shrimp                        | (bit of) Pimento |
-| Whole Wheat Bread  | Cream Cheese           | (slice of) Cucumber           | |
-| White Bread        | American Cheese        | (slice of) Egg                | Paprika |
-| White Bread        | American Cheese        | (slice of) Egg                | Olive (slice) |
-| White Bread        | Pimento Cheese         | Anchovy (fillet)              | |
-| White Bread        | Marinated Mushroom     | Pimento (strips)              | |
-| White Bread        | Pimento Cheese         | (slice of) Egg                | (ripe) Olive (strips) |
+| Bread              | Toppings                |                       | |
+| ------------------ | ----------------------- | --------------------- | ----- |
+| Rye Bread          | Ham Slice               | Liederkranz Cheese    | Onion (slice) |
+| Rye Bread          | Roast Beef (thin slice) | Roquefort Cheese      | (Sliced) Olives |
+| Rye Bread          | Cheese Spread           | Radish (sliced thin)  | |
+| Pumpernickel Bread | Cream Cheese            | (dab) Caviar          | |
+| Pumpernickel Bread | Cream Cheese            | (slice) Smoked Salmon | (a few) Capers |
+| Whole Wheat Bread  | Cream Cheese            | Sardine               | Watercress |
+| Whole Wheat Bread  | Pimento Cheese (slice)  | Shrimp                | (bit of) Pimento |
+| Whole Wheat Bread  | Cream Cheese            | (slice of) Cucumber   | |
+| White Bread        | American Cheese         | (slice of) Egg        | Paprika |
+| White Bread        | American Cheese         | (slice of) Egg        | Olive (slice) |
+| White Bread        | Pimento Cheese          | Anchovy (fillet)      | |
+| White Bread        | Marinated Mushroom      | Pimento (strips)      | |
+| White Bread        | Pimento Cheese          | (slice of) Egg        | (ripe) Olive (strips) |
 
 ## Notes From Gran
 
@@ -49,5 +49,4 @@ categories:
 
 ## Modern Notes
 
-* It's unclear if thin slice is meant to apply to the roast beef or Roquefort Cheese in the second toppings list.  The original is missing a comma and I could see it as either.  I assumed deli meat would always be sliced thin, whereas Cheese might not be able applied it to the cheese. --David S
 * Liederkranz is a soft, strong-smelling American cheese similar to Limburger. It is hard to find now; Limburger is the closest substitute -- Claude (AI)
