@@ -37,4 +37,3 @@ categories:
 
 * 2 lbs of granulated sugar is about 4½ cups -- Claude (AI)
 * **Canning safety:** Putting cooled preserves in jars with no further processing does not make a safe seal for the pantry. Keep these in the refrigerator or freezer. To store jars at room temperature, use a current tested recipe that fills the jars hot and processes them in a boiling water bath -- Claude (AI)
-* Gran's handwriting for the contributor's first name looks like "Louie". It could also be "Lonie" -- Claude (AI)

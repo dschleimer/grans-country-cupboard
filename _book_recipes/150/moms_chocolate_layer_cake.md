@@ -56,4 +56,3 @@ categories:
 * Gran wrote "beat whites stiff and add yolks (beaten + added last)". This could also mean folding in the whites first and then the yolks -- Claude (AI)
 * Gran doesn't give the size of the pans. This is a generous amount of batter for two pans, so use 9-inch ones and don't fill them more than about ⅔ full -- Claude (AI)
 * Gran doesn't say which soft chocolate icing she used. Her [Soft Icing - No Cooking](/book_recipes/171/soft_icing_-_no_cooking.html), made with the optional cocoa, is one possibility -- Claude (AI)
-* The spelling of the surname "Trievel" is a best reading of the handwriting -- Claude (AI)

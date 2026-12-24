@@ -42,4 +42,3 @@ categories:
 * Hard sauce is usually an uncooked mixture of butter and sugar. This version is a cooked, pourable sauce -- Claude (AI)
 * Add the boiling water slowly while stirring so that it doesn't scramble the egg -- Claude (AI)
 * Gran wrote this recipe directly under the [Steamed Batter Pudding](/book_recipes/145/steamed_batter_pudding.html), which she serves with hard sauce -- Claude (AI)
-* The name could also be read "Mrs. See", but the capital letter matches the way Gran writes L elsewhere -- Claude (AI)
